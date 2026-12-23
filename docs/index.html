@@ -1586,12 +1586,12 @@ out.gain.value=0;out.connect(ctx.destination);src=loop(false);const backing=loop
 }catch(e){stop();$('state').textContent='再生できません。ブラウザの音声設定を確認してください。'}}
 presets.forEach(([name],i)=>button($('pres'),name,()=>build(i)))
 $('model').onchange=()=>build(0);$('raw').onclick=()=>{raw=true;update()};$('wet').onclick=()=>{raw=false;update()};$('mix').onclick=()=>{mix=!mix;update()};$('vol').oninput=update
-document.querySelectorAll('[data-song]').forEach(b=>b.onclick=()=>{
+document.addEventListener('DOMContentLoaded',()=>document.querySelectorAll('[data-song]').forEach(b=>b.onclick=()=>{
 const [artist,title,,,gains]=[["King Gnu","白日","余白と低音の両立","指で短く切る音と伸ばす音を分ける。低音を足す前に休符を録音で確認。","0,2,0"],["ずっと真夜中でいいのに。","秒針を噛む","細かい音の粒","指を弦に浅く当て、コンプは強い音にだけ。速い部分で一音ずつ聞こえるか試す。","-1,3,2"],["東京事変","群青日和","ギターに隠れない芯","ブリッジ寄りで弾き、軽く歪ませる。荒れすぎたら原音を増やす。","0,4,1"],["ヨルシカ","ただ君に晴れ","軽い立ち上がり","クリーンで8分音符の終わりをそろえる。弦の擦れが気になれば高域を戻す。","-1,2,2"],["Mrs. GREEN APPLE","青と夏","サビで音程を残す","低い音を長くしすぎず、ドラムに合わせる。中域の有無を聴き比べる。","0,3,1"],["ONE OK ROCK","完全感覚Dreamer","歪みの中の輪郭","ピックで均等に刻む。歪みは原音半分から試し、キックの頭を残す。","1,3,2"],["マキシマム ザ ホルモン","恋のメガラバ","打音と低音の対比","強い打音で入力が割れないか確認。低音が薄ければ歪みを減らす。","3,-2,3"],["結束バンド","青春コンプレックス","リフの切れ","休符で両手を使って消音。歪みを少し足し、低い弦の音程が残るか確認。","0,3,3"],["RADWIMPS","前前前世","速いフレーズの明瞭さ","クリーンから始め、伸ばしすぎた音を短く。中域を足して小さい音を聴く。","-1,3,1"],["BUMP OF CHICKEN","天体観測","歌を支える太さ","指弾きとピックを録り比べ、ギターとぶつからない長さを選ぶ。","2,1,0"]][+b.dataset.song]
 $('model').selectedIndex=0;build(0)
 $('sliders').querySelectorAll('input').forEach((r,i)=>{r.value=gains.split(',')[i];r.oninput()})
 $('hint').textContent=artist+'「'+title+'」練習例。再生すると共通の合成フレーズが流れます。'
-location.hash='lab'})
+location.hash='lab'}))
 window.addEventListener('hashchange',stop);window.addEventListener('pagehide',stop);document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});build(0)
 })()
 </script>
