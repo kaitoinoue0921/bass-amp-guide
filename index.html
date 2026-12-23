@@ -1,3 +1,4 @@
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ベースアンプ道場</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=JetBrains+Mono:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <style>
@@ -184,9 +185,9 @@ code,.m{font-family:var(--mono);font-size:.92em}
 </header>
 
 <div class="quick" aria-label="いま困っていること">
-  <span class="quick-h">いま困っている</span>
+  <a href="#lab">▶ 音作りを試す</a><span class="quick-h">いま困っている</span>
   <a href="#form-pain">指や手首が痛い</a>
-  <a href="#trouble">音が出ない・割れる</a>
+  <a href="#check">音のトラブル診断</a>
   <a href="#digital">音が電子音っぽい</a>
   <a href="#rm-stuck">伸びが止まった</a>
   <a href="#fx-first">何を買えばいい</a>
@@ -209,7 +210,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
   <section class="group" id="cat-first">
     <div class="group-h"><b>Start here</b><h2>まず知りたいこと</h2></div>
     <div class="rows">
-      <a href="#fx-first"><h3>エフェクターは何を買えばいいか</h3><p>ペダルチューナー、マルチ、パワーサプライ、ボード。合計5万円くらい</p></a>
+      <a href="#lab"><h3>音作りを試す</h3><p>部室のアンプ2機種でEQを聴き比べる</p></a><a href="#check"><h3>音のトラブル診断</h3><p>音が出ない・割れる・ノイズなど7症状</p></a><a href="#fx-first"><h3>エフェクターは何を買えばいいか</h3><p>ペダルチューナー、マルチ、パワーサプライ、ボード。合計5万円くらい</p></a>
       <a href="#cable"><h3>シールドは何がいいか</h3><p>長さ、プラグの形、おすすめの1本</p></a>
       <a href="#tone"><h3>音作りの基礎</h3><p>つまみを触る順番と、困ったときの早見表</p></a>
       <a href="#pa"><h3>PAと返し</h3><p>返しは自分が納得するまで上げてもらう</p></a>
@@ -737,7 +738,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
 </div>
 
 <!-- ============ CLUB ROOM ============ -->
-<div class="page" data-page="club" hidden>
+<div class="page" data-page="club" hidden><div class="dojo"><a href="#lab">▶ つまみを動かしてEQを聴き比べる</a></div>
 <header class="pagehead"><div class="eyebrow">Our Gear</div><h1>部室のアンプ</h1><p class="lead">部室にある2組を、実物の写真つきで。他のページは一般論、ここだけは「この個体」の話。</p></header>
 
 <section id="club-a">
@@ -862,7 +863,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
   <p style="font-size:14px;color:var(--mute)">周波数はあくまで目安。アンプごとに中心周波数は違う。</p>
 </section>
 
-<section id="trouble">
+<section id="trouble"><a href="#check">質問に答えて原因を探す →</a>
   <h2>困ったとき</h2>
   <div class="tbl"><table>
     <thead><tr><th>症状</th><th>まず確認すること</th></tr></thead>
@@ -1473,6 +1474,116 @@ code,.m{font-family:var(--mono);font-size:.92em}
 </section>
 </div>
 
+<style>
+.dojo{max-width:850px;margin:24px auto;padding:0 16px 48px}
+.dojo .desk{background:#172520;color:#f5faf6;border-radius:16px;padding:clamp(14px,3vw,28px);margin:14px 0}
+.dojo button,.dojo select{font:inherit;font-weight:700;background:#f8faf6;color:#172520;border:1px solid #abbab2;border-radius:9px;padding:9px 12px;min-height:44px;margin:3px;cursor:pointer;max-width:100%}
+.dojo button[aria-pressed=true],.dojo .go{background:#ffd074;color:#222;border-color:#ffd074}
+.dojo .desk label{display:block;margin:12px 0;font:600 14px monospace}
+.dojo input{width:100%;accent-color:#ffd074;min-height:24px;margin:0}
+.dojo output{float:right}.dojo svg{display:block;width:100%;height:104px}
+.dojo .scale{display:flex;justify-content:space-between;font:12px monospace;color:#cee1d6}
+.dojo .note{padding:12px 0;line-height:1.7}
+.dojo a{display:inline-block;margin:8px 14px 8px 0;text-decoration:underline}
+.dojo button:focus-visible{outline:3px solid #61b7fa}
+</style>
+<div class="page" data-page="lab" hidden>
+<div class="dojo">
+<div class="eyebrow">Bass Dojo / Sound Lab</div>
+<h1>音作りを試す</h1>
+<div class="note">小さな音量から再生しよう。「抜けを出す」を選び、同じフレーズのまま原音と交互に聴いてみて。部室の機種を参考にした簡易EQです。音は合成で、実機の録音や回路の再現ではありません。</div>
+<div class="desk">
+<select id="modelB" aria-label="アンプの種類"><option>Ampeg SVT-3 PRO</option><option>TC Electronic RH450</option></select>
+<div id="presB"></div>
+<svg viewBox="0 0 600 104" preserveAspectRatio="none" aria-label="EQの周波数特性。中央線が0 dB" role="img"><path d="M0 52H600 M0 12H600 M0 92H600 M150 0V104 M300 0V104 M450 0V104" stroke="#486058"/><polyline id="curveB" stroke="#ffd074" stroke-width="3" fill="none"/></svg>
+<div class="scale"><span>40 Hz</span><span>160</span><span>640</span><span>2.56k</span><span>10k</span></div>
+<div id="slidersB"></div>
+<div id="freqB"></div>
+<div class="note" id="hintB" aria-live="polite"></div>
+<button class="go" id="playB">▶ 再生</button><button id="rawB" aria-pressed="false">原音</button><button id="wetB" aria-pressed="true">調整後</button><button id="mixB" aria-pressed="false">伴奏を加える</button>
+<label>音量<input type="range" id="volB" min="0" max="100" value="25"></label>
+<div id="stateB" role="status"></div>
+</div>
+<a href="#club">部室の実機を見る</a><a href="#tone">音作りの基礎</a><a href="#check">トラブル診断</a>
+</div></div>
+<div class="page" data-page="check" hidden><div class="dojo">
+<div class="eyebrow">Bass Dojo / Sound Check</div><h1>音のトラブル診断</h1>
+<div class="note">どんな症状？　ケーブルを抜き差しする前は音量を下げてミュートしよう。部室のスピーカー配線は触らず、判断に迷ったら先輩やスタッフに相談してね。</div>
+<div id="issuesB"></div><div class="desk" id="answerB" aria-live="polite"></div>
+<a href="#trouble">早見表へ</a><a href="#pa">PAと返し</a><a href="#lab">音作りを試す</a>
+</div></div>
+<script>
+(()=>{
+const $=id=>document.getElementById(id+'B'),press=(b,on)=>b.setAttribute('aria-pressed',String(on))
+function button(parent,title,fn){const b=document.createElement('button');b.textContent=title;b.onclick=fn;parent.append(b);return b}
+const issues=[
+['音が出ない',['チューナーは反応する？',['チューナーかアンプのMUTEが点灯している？','音量を下げてミュートを解除し、少しずつ戻そう。','エフェクターを外してベースをアンプのINPUTへ直結。鳴れば一台ずつ戻そう。'],'ベースの音量とシールドを確認。アクティブなら電池も確認しよう。']],
+['音が割れる',['弱く弾いても割れる？','エフェクターを外して比較。直結でも割れたら、入力ゲインやアクティブベースの電池を確認。','強く弾いたときに入力が過大かも。GAINを少し下げて同じ強さで比較しよう。']],
+['ブーンと鳴る',['ベースの向きを変えると減る？','照明や電源アダプターから離れて、ノイズの少ない向きを探そう。','予備のシールドで直結して比較。続く場合はスタッフに相談しよう。']],
+['低音がこもる',['壁から離れてもこもる？','低域のブーストを戻し、250〜500 Hz付近を少し下げて聴き比べよう。','立つ場所によって低音の聞こえ方が変わるよ。部屋の中央でも確認しよう。']],
+['バンドに埋もれる',['一人で弾くと聞こえる？','伴奏ありで800 Hz付近を少し上げて比較。ギターとも音量を相談しよう。','本体の音量とアンプの入力を確認。音が出なければ「音が出ない」へ。']],
+['一弦だけ小さい',['開放弦でも小さい？','同じ強さで各弦を弾き、弦の状態とピックアップとの距離を比較。調整は先輩と相談しよう。','フレットのすぐ手前を押さえて再確認。特定の位置だけなら場所を記録して楽器店へ。']],
+['返しが聞こえない',['ステージ上のアンプからは聞こえる？','「自分の足元の返しにベースを少しください」とPAに伝えて、全員で再確認。','PAにベース信号が届いているか確認してもらい、ミュートとDIまでの経路を点検しよう。']]]
+const box=$('answer')
+function ask(item,prev){box.replaceChildren();const t=document.createElement('div');t.className='note';t.textContent=typeof item==='string'?item:item[0];box.append(t)
+if(Array.isArray(item))['はい','いいえ'].forEach((x,i)=>button(box,x,()=>ask(item[i+1],()=>ask(item,prev))))
+if(prev)button(box,'一つ戻る',prev)}
+issues.forEach(([name,q])=>{const b=button($('issues'),name,()=>{for(const el of $('issues').children)press(el,el===b);ask(q)})})
+$('issues').firstChild.click()
+let ctx,src,out,band,dry,wet,filters=[],values=[],hz=[],preset=0,raw=false,mix=false
+const tc=()=>$('model').selectedIndex===1
+const presets=[['フラット','全帯域が0 dB。ここから一つずつ動かそう。'],['太くする','低い音の余韻に注目。スマホでは低音が聞き取りにくいことがあります。'],['抜けを出す','伴奏を入れて音程の聞き取りやすさを比較しよう。'],['輪郭を出す','弾き始めのカチッとした音に注目。'],['ドンシャリ','低音と高音を強調。伴奏の中で中域がどう聞こえるか試そう。']]
+function update(){
+press($('raw'),raw);press($('wet'),!raw);press($('mix'),mix)
+Array.from($('pres').children).forEach((b,i)=>press(b,i===preset))
+const points=Array.from({length:241},(_,i)=>[i*2.5,40*256**(i/240)])
+const rate=ctx?ctx.sampleRate:48000
+const curves=hz.map((f,i)=>{
+const w=2*Math.PI*f/rate,a=Math.sin(w)/2,A=10**(values[i]/40)
+if(filters[i]){filters[i].frequency.value=f;filters[i].gain.setTargetAtTime(values[i],ctx.currentTime,.008)}
+return x=>{const u=2*Math.PI*x/rate,d=(Math.cos(u)-Math.cos(w))**2,k=(a*Math.sin(u))**2;return 10*Math.log10((d+k*A*A)/(d+k/(A*A)))}})
+$('curve').setAttribute('points',points.map(([x,f])=>x+','+(52-(raw?0:curves.reduce((s,c)=>s+c(f),0))*2.4)).join(' '))
+if(ctx&&out)for(const [node,v] of [[dry,+raw],[wet,+!raw],[band,+mix],[out,$('vol').value/220]])node.gain.setTargetAtTime(v,ctx.currentTime,.012)
+}
+function build(i){
+preset=i;raw=false;hz=tc()?[280,400,800,1600]:[50,800,5000]
+values=(tc()?[[0,0,0,0],[6,1,0,0],[0,-2,6,0],[0,0,1,7],[5,-3,-4,5]]:[[0,0,0],[7,0,0],[0,6,0],[0,0,8],[6,-5,6]])[i]
+$('hint').textContent=presets[i][1]
+$('sliders').replaceChildren();$('freq').replaceChildren()
+hz.forEach((f,j)=>{
+const l=document.createElement('label'),r=document.createElement('input'),v=document.createElement('output')
+r.type='range';r.min=-9;r.max=9;r.value=values[j];v.textContent=values[j]+' dB'
+l.append((tc()?['BASS','LO-MID','HI-MID','TREBLE']:['BASS','MIDRANGE','TREBLE'])[j]+' ',v,r);$('sliders').append(l)
+r.oninput=()=>{values[j]=+r.value;v.textContent=r.value+' dB';preset=-1;raw=false;$('hint').textContent=hz[j]+' Hz付近を調整中。中央が0 dBです。';update()}
+if(tc()||j!==1)l.firstChild.textContent+=f+' Hz'
+})
+if(!tc()){let s=document.createElement('select');s.setAttribute('aria-label','中域の周波数');[220,450,800,1600,3000].forEach(f=>s.add(new Option(f+' Hz',f)));s.value=800;s.onchange=()=>{hz[1]=+s.value;preset=-1;raw=false;$('hint').textContent='MIDRANGEを上げて周波数を切り替えよう。';update()};$('freq').append('FREQUENCY ',s)}
+if(ctx&&out)connectEQ();update()
+}
+function connectEQ(){src.disconnect();filters.forEach(n=>n.disconnect());src.connect(dry);let last=src;filters=hz.map(()=>{const n=ctx.createBiquadFilter();n.type='peaking';n.Q.value=1;last.connect(n);last=n;return n});last.connect(wet)}
+function loop(back){
+const rate=ctx.sampleRate,b=ctx.createBuffer(1,rate*4,rate),d=b.getChannelData(0)
+for(let j=0;j<16;j++){
+const f=[55,55,82.41,110,65.41,65.41,98,130.81,43.65,87.31,65.41,87.31,49,73.42,98,73.42][j]
+for(let i=0;i<rate/4;i++){
+const t=i/rate,p=2*Math.PI*t*f;let y=0
+if(back){const z=2*Math.PI*t*[220,261.63,174.61,196][j>>2];y=.085*(Math.sin(z)+Math.sin(1.5*z)+Math.sin(3*z))*Math.exp(-5*t)+(j%2?0:.22*Math.sin(360*t-6*Math.exp(-38*t))*Math.exp(-20*t))+.04*Math.sin(54021*t)*Math.exp(-55*t)}
+else for(let h=1;h<=Math.min(120,16000/f);h++)y+=.24*Math.sin(p*h)*Math.exp(-(5+h*.65)*t)/h**.94
+d[j*rate/4+i]=y*Math.min(1,t*650,(.25-t)*100)*(j%2?.74:1)
+}}
+const n=ctx.createBufferSource();n.buffer=b;n.loop=true;return n}
+function stop(){if(ctx)ctx.close();ctx=null;out=null;filters=[];$('play').textContent='▶ 再生'}
+$('play').onclick=async()=>{if(ctx)return stop();try{
+ctx=new (window.AudioContext||window.webkitAudioContext)();const active=ctx;await ctx.resume();if(active!==ctx)return
+out=ctx.createGain();dry=ctx.createGain();wet=ctx.createGain();band=ctx.createGain()
+for(const n of [dry,wet,band]){n.gain.value=0;n.connect(out)}
+out.gain.value=0;out.connect(ctx.destination);src=loop(false);const backing=loop(true);backing.connect(band);connectEQ();update();const when=ctx.currentTime+.03;src.start(when);backing.start(when);$('play').textContent='■ 停止';$('state').textContent=''
+}catch(e){stop();$('state').textContent='再生できません。ブラウザの音声設定を確認してください。'}}
+presets.forEach(([name],i)=>button($('pres'),name,()=>build(i)))
+$('model').onchange=()=>build(0);$('raw').onclick=()=>{raw=true;update()};$('wet').onclick=()=>{raw=false;update()};$('mix').onclick=()=>{mix=!mix;update()};$('vol').oninput=update
+window.addEventListener('hashchange',stop);window.addEventListener('pagehide',stop);document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});build(0)
+})()
+</script>
 <footer>
 <p style="margin-bottom:8px">値段は2026年10月ごろの相場の目安。通販サイトでの確認はしていないので、買う前に最新の価格を見る。</p>
   <p id="backlink" hidden><a href="#home">← ページ一覧に戻る</a></p>
@@ -1487,8 +1598,8 @@ code,.m{font-family:var(--mono);font-size:.92em}
   var $=function(id){return document.getElementById(id)};
 
   // --- page router ---
-  var pages=['home','form','roadmap','video','slap','bass','amp','club','tone','digital','fx','board','gear','pa','players'];
-  var catOf={form:'cat-play',roadmap:'cat-play',video:'cat-play',slap:'cat-play',club:'cat-amp',tone:'cat-amp',digital:'cat-amp',amp:'cat-amp',bass:'cat-gear',fx:'cat-gear',board:'cat-gear',gear:'cat-gear',pa:'cat-stage',players:'cat-stage'};
+  var pages=['home','lab','check','form','roadmap','video','slap','bass','amp','club','tone','digital','fx','board','gear','pa','players'];
+  var catOf={lab:'cat-amp',check:'cat-amp',form:'cat-play',roadmap:'cat-play',video:'cat-play',slap:'cat-play',club:'cat-amp',tone:'cat-amp',digital:'cat-amp',amp:'cat-amp',bass:'cat-gear',fx:'cat-gear',board:'cat-gear',gear:'cat-gear',pa:'cat-stage',players:'cat-stage'};
   var pageEls={};
   pages.forEach(function(p){pageEls[p]=document.querySelector('.page[data-page="'+p+'"]')});
   var navLinks=$('navlinks').querySelectorAll('a');
