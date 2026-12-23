@@ -1,13 +1,13 @@
 <title>ベースアンプ道場</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=JetBrains+Mono:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Dela+Gothic+One&display=swap">
 <style>
 :root{
   --bg:#eceee9; --panel:#f8f9f6; --ink:#161d19; --mute:#5a655e; --line:#cfd5cc;
   --accent:#d4451c; --accent-ink:#ffffff; --hartke:#b8860b; --tc:#1f6f8b; --ok:#2b7a4b; --warn:#b3261e;
   --knob:#1c2320; --knob-ink:#eceee9;
-  --disp:"Dela Gothic One","Zen Kaku Gothic New",sans-serif;
-  --body:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --disp:"Dela Gothic One","BIZ UDPGothic",sans-serif;
+  --body:"BIZ UDPGothic","Hiragino Sans","Noto Sans JP",sans-serif;
+  --mono:"BIZ UDPGothic","Hiragino Sans",sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#121614; --panel:#1b211e; --ink:#e8ece6; --mute:#9aa69d; --line:#2f3833;
@@ -20,23 +20,23 @@
   --knob:#0b0e0d; --knob-ink:#e8ece6;
 }
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8;margin:0;padding-inline:16px}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.8;margin:0;padding-inline:16px}
 .wrap{max-width:860px;margin-inline:auto;padding-block:0 96px}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 
 .topnav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;column-gap:20px;row-gap:6px;padding-block:12px;margin-inline:calc(-1*max(16px,(100% - 828px)/2));padding-inline:max(16px,(100% - 828px)/2)}
-.topnav .brand{font-family:var(--disp);font-size:15px;text-decoration:none;color:var(--ink);margin-right:auto;white-space:nowrap}
-.topnav .links{display:flex;flex-wrap:wrap;column-gap:16px;row-gap:4px;font-family:var(--mono);font-size:12px}
+.topnav .brand{font-family:var(--disp);font-size:16px;text-decoration:none;color:var(--ink);margin-right:auto;white-space:nowrap}
+.topnav .links{display:flex;flex-wrap:wrap;column-gap:16px;row-gap:4px;font-family:var(--mono);font-size:13px}
 .topnav .links a{text-decoration:none;color:var(--mute);padding:4px 0}
 .topnav .links a:hover{color:var(--accent)}
 .topnav .links a[aria-current=page]{color:var(--accent)}
 
 .page[hidden]{display:none}
 .pagehead{padding-block:40px 20px}
-.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 h1{font-family:var(--disp);font-weight:400;font-size:clamp(28px,7vw,52px);line-height:1.2;margin:8px 0 14px;text-wrap:balance}
-.lead{max-width:34em;color:var(--mute);font-size:17px;margin:0}
+.lead{max-width:34em;color:var(--mute);font-size:18px;margin:0}
 h2{font-family:var(--disp);font-weight:400;font-size:clamp(22px,5vw,30px);line-height:1.3;margin:0 0 8px;text-wrap:balance}
 h3{font-size:18px;margin:0 0 4px}
 section{padding-block:40px 8px;scroll-margin-top:64px}
@@ -46,46 +46,46 @@ p{max-width:38em;margin:0 0 1em}
 
 
 .quick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-block:4px 8px}
-.quick-h{font-family:var(--mono);font-size:12px;color:var(--mute);margin-right:4px}
-.quick a{font-size:14px;padding:6px 12px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.quick-h{font-family:var(--mono);font-size:13px;color:var(--mute);margin-right:4px}
+.quick a{font-size:15px;padding:6px 12px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .quick a:hover{border-color:var(--accent);color:var(--accent)}
 .groups{display:grid;gap:8px;margin-block:8px}
 .group{padding-block:24px 0}
 .group-h{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:12px;border-top:4px solid var(--ink);padding-top:10px;margin-bottom:12px}
-.group-h b{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.14em;text-transform:uppercase;order:2}
+.group-h b{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.14em;text-transform:uppercase;order:2}
 .group-h h2{font-size:clamp(20px,4.6vw,26px);margin:0}
 .rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px}
 .rows a{display:block;min-width:0;background:var(--panel);border:1px solid var(--line);padding:12px 14px;text-decoration:none;color:var(--ink)}
 .rows a:hover{border-color:var(--accent)}
-.rows h3{font-size:16px;margin:0 0 2px}
-.rows p{margin:0;font-size:13px;line-height:1.6;color:var(--mute);max-width:none}
+.rows h3{font-size:17px;margin:0 0 2px}
+.rows p{margin:0;font-size:14px;line-height:1.6;color:var(--mute);max-width:none}
 .stage{border-top:1px solid var(--line);padding-block:20px 12px}
 .stage:first-child{border-top:0;padding-top:0}
 .stage-h{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:14px;margin-bottom:6px}
-.stage-h b{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent-ink);background:var(--accent);padding:1px 10px;white-space:nowrap}
+.stage-h b{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--accent-ink);background:var(--accent);padding:1px 10px;white-space:nowrap}
 .stage-h h2{font-size:clamp(19px,4.4vw,24px);margin:0}
 .stage .check{max-width:38em}
 #backlink a{color:var(--accent)}
 
 .chain{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-block:20px}
 .chain>div{background:var(--panel);border:1px solid var(--line);padding:16px}
-.chain b{font-family:var(--mono);font-size:12px;color:var(--accent);display:block;letter-spacing:.08em}
+.chain b{font-family:var(--mono);font-size:13px;color:var(--accent);display:block;letter-spacing:.08em}
 .chain h3{margin-block:4px}
-.chain p{font-size:14px;line-height:1.7;margin:0;color:var(--mute)}
+.chain p{font-size:15px;line-height:1.7;margin:0;color:var(--mute)}
 .svgbox{overflow-x:auto;background:var(--panel);border:1px solid var(--line);padding:12px}
 dl.terms{display:grid;gap:0;margin:0;border-top:1px solid var(--line)}
 dl.terms>div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding-block:14px;border-bottom:1px solid var(--line)}
 dl.terms dt{font-weight:700}
-dl.terms dt small{display:block;font-family:var(--mono);font-weight:400;font-size:11px;color:var(--mute)}
-dl.terms dd{margin:0;font-size:15px}
+dl.terms dt small{display:block;font-family:var(--mono);font-weight:400;font-size:13px;color:var(--mute)}
+dl.terms dd{margin:0;font-size:16px}
 @media(max-width:560px){dl.terms>div{grid-template-columns:1fr;gap:2px}}
 .tool{background:var(--panel);border:1px solid var(--line);padding:20px;margin-block:20px}
 .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:16px}
-.row label{display:flex;flex-direction:column;font-family:var(--mono);font-size:12px;color:var(--mute);gap:4px}
-select,input[type=number]{font:inherit;font-family:var(--mono);font-size:15px;padding:8px 10px;background:var(--bg);color:var(--ink);border:1px solid var(--line);min-width:120px}
-.result{font-family:var(--mono);font-size:15px;display:grid;gap:6px}
+.row label{display:flex;flex-direction:column;font-family:var(--mono);font-size:13px;color:var(--mute);gap:4px}
+select,input[type=number]{font:inherit;font-family:var(--mono);font-size:16px;padding:8px 10px;background:var(--bg);color:var(--ink);border:1px solid var(--line);min-width:120px}
+.result{font-family:var(--mono);font-size:16px;display:grid;gap:6px}
 .result .big{font-size:28px;font-weight:600}
-.pill{display:inline-block;padding:2px 10px;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--accent-ink)}
+.pill{display:inline-block;padding:2px 10px;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent-ink)}
 .pill.ok{background:var(--ok)}.pill.ng{background:var(--warn)}.pill.mid{background:var(--hartke)}
 .brand-blk{border-top:4px solid var(--c);padding-top:14px;margin-block:20px}
 .brand-blk.h{--c:var(--hartke)}.brand-blk.t{--c:var(--tc)}.brand-blk.a{--c:var(--accent)}
@@ -94,7 +94,7 @@ select,input[type=number]{font:inherit;font-family:var(--mono);font-size:15px;pa
 .brand-blk li{margin-bottom:.4em}
 .panel{background:var(--knob);color:var(--knob-ink);padding:18px 16px 14px;margin-block:16px;overflow-x:auto}
 .panel .strip{display:flex;gap:10px;min-width:max-content;align-items:flex-end}
-.panel button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 8px;width:72px;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.04em;border:1px solid transparent}
+.panel button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 8px;width:72px;text-align:center;font-family:var(--mono);font-size:13px;letter-spacing:.04em;border:1px solid transparent}
 .panel button[aria-pressed=true]{border-color:var(--accent);background:rgba(255,255,255,.06)}
 .panel button:focus-visible{outline:3px solid var(--accent)}
 .knob{width:44px;height:44px;border-radius:50%;border:2px solid var(--knob-ink);position:relative}
@@ -113,22 +113,22 @@ ol.steps li::before{content:counter(s);font-family:var(--mono);font-weight:600;c
 .goal li{padding:4px 0}
 .check{padding:0;margin:0}
 .eq{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-.eq button{font:inherit;font-family:var(--mono);font-size:13px;padding:8px 12px;background:var(--bg);color:var(--ink);border:1px solid var(--line);cursor:pointer}
+.eq button{font:inherit;font-family:var(--mono);font-size:14px;padding:8px 12px;background:var(--bg);color:var(--ink);border:1px solid var(--line);cursor:pointer}
 .eq button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .warnbox{border-left:6px solid var(--warn);background:var(--panel);padding:14px 16px;margin-block:20px;max-width:40em}
 .warnbox b{color:var(--warn)}
 details.more{margin-block:12px;max-width:44em}
-details.more>summary{cursor:pointer;font-size:14px;color:var(--mute);padding:6px 0;list-style-position:inside}
+details.more>summary{cursor:pointer;font-size:15px;color:var(--mute);padding:6px 0;list-style-position:inside}
 details.more>summary:hover{color:var(--accent)}
 details.more[open]>summary{color:var(--ink)}
-details.more:not(.big)>p{font-size:14px;color:var(--mute);margin:4px 0 0}
-details.more.big>summary{font-size:16px;font-weight:700;color:var(--ink);border:1px solid var(--line);background:var(--panel);padding:10px 14px}
+details.more:not(.big)>p{font-size:15px;color:var(--mute);margin:4px 0 0}
+details.more.big>summary{font-size:17px;font-weight:700;color:var(--ink);border:1px solid var(--line);background:var(--panel);padding:10px 14px}
 details.more.big>:first-child+*{margin-top:10px}
 .photo{margin:20px 0;max-width:640px}
 .photo img{display:block;width:100%;height:auto;border:1px solid var(--line)}
-.photo figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.photo figcaption{font-size:14px;color:var(--mute);margin-top:6px}
 .photo.sm{max-width:420px}
-.photo .credit,.figs .credit{display:block;font-size:11px;line-height:1.5;color:var(--mute);margin-top:2px}
+.photo .credit,.figs .credit{display:block;font-size:12px;line-height:1.5;color:var(--mute);margin-top:2px}
 .photo figcaption b{color:var(--ink)}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-block:20px;max-width:760px}
 .figs .photo{margin:0;max-width:none;min-width:0}
@@ -139,27 +139,27 @@ details.more.big>:first-child+*{margin-top:10px}
 .split>div>:first-child{margin-top:0}
 @media(max-width:640px){.split{grid-template-columns:1fr}}
 .pcard .player{display:block;width:100%;aspect-ratio:16/9;border:0;margin-bottom:12px;background:var(--knob)}
-.pcard .playbtn{font:inherit;font-size:13px;margin-top:10px;margin-right:10px;padding:6px 12px;background:var(--accent);color:var(--accent-ink);border:0;cursor:pointer}
+.pcard .playbtn{font:inherit;font-size:14px;margin-top:10px;margin-right:10px;padding:6px 12px;background:var(--accent);color:var(--accent-ink);border:0;cursor:pointer}
 .tbl{overflow-x:auto}
-table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-family:var(--mono);font-size:12px;color:var(--mute);font-weight:400}
+th{font-family:var(--mono);font-size:13px;color:var(--mute);font-weight:400}
 
 .pgroup{margin-block:28px}
 .pgroup h3{font-family:var(--disp);font-weight:400;font-size:22px;margin-bottom:4px}
 .pgroup .sub{margin-bottom:14px}
 .pcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .pcard{background:var(--panel);border:1px solid var(--line);padding:16px}
-.pcard .name{display:block;font-size:16px;font-weight:700;margin-bottom:2px}
-.pcard .role{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.05em;display:block;margin-bottom:8px}
-.pcard p{margin:0;font-size:14px;color:var(--mute);max-width:none}
-.pcard .watch{display:inline-block;margin-top:10px;font-size:13px;color:var(--accent);text-underline-offset:3px}
+.pcard .name{display:block;font-size:17px;font-weight:700;margin-bottom:2px}
+.pcard .role{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.05em;display:block;margin-bottom:8px}
+.pcard p{margin:0;font-size:15px;color:var(--mute);max-width:none}
+.pcard .watch{display:inline-block;margin-top:10px;font-size:14px;color:var(--accent);text-underline-offset:3px}
 .pcard .pshot{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;margin-bottom:12px;border:1px solid var(--line)}
-.pcard .credit{display:block;margin-top:8px;font-size:11px;line-height:1.5;color:var(--mute)}
+.pcard .credit{display:block;margin-top:8px;font-size:12px;line-height:1.5;color:var(--mute)}
 .pcard.tbd{border-style:dashed}
 .pcard.tbd .role{color:var(--mute)}
 
-footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 code,.m{font-family:var(--mono);font-size:.92em}
 </style>
 
@@ -167,8 +167,8 @@ code,.m{font-family:var(--mono);font-size:.92em}
 
 <nav class="topnav" aria-label="サイト内移動">
   <a class="brand" href="#home" aria-label="ベースアンプ道場 ホーム"><svg viewBox="0 0 38 30" aria-hidden="true"><path fill="#ff8038" d="M1 23L9 7h6L7 23zm10 0L19 7h6l-8 16zm10 0L29 7h6l-8 16z"/></svg>BASS DOJO</a>
+  <a class="homelink" href="https://kaitoinoue0921.github.io/">← 小さな実験室</a>
   <div class="links" id="navlinks">
-    <a href="https://kaitoinoue0921.github.io/">← 小さな実験室</a>
     <a href="#cat-play">演奏する</a>
     <a href="#cat-amp">アンプと音作り</a>
     <a href="#cat-gear">機材を選ぶ</a>
@@ -203,11 +203,16 @@ code,.m{font-family:var(--mono);font-size:.92em}
 <circle cx="-77" cy="117" r="5" fill="url(#bdsteel)"/><path stroke="#111" d="M-80 117h6"/><circle cx="77" cy="117" r="5" fill="url(#bdsteel)"/><path stroke="#111" d="M74 117h6"/></g></g></svg><div class="eyebrow">Bass Dojo / Field Guide</div><h1>ベースアンプ<span>道場</span></h1><p class="lead">部室での音作りから<br>初めてのライブまで。</p><label class="bdsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></svg><input id="sitesearch" type="search" placeholder="機材名や悩みを検索（例：サンズ）" aria-label="ページを探す"></label></header>
 <div class="bdresults"><span id="bdtarget"></span><p id="searchnone" hidden>見つからない。短い言葉に変えるか、<a href="#check">トラブル診断</a>や<a href="#faq">初心者の100問</a>から探す。</p></div>
 <div class="bdjumps"><a href="#pedals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18H5zM9 7h.1M15 7h.1M8 11h8v6H8z"/></svg><div><small>PEDALS</small>エフェクター図鑑</div></a><a href="#lab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4M6 6v12M10 2v20M14 8v8M18 4v16M22 10v4"/></svg><div><small>SOUND LAB</small>音作りを試す</div></a><a href="#check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 1 18 0 9 9 0 1 1-18 0M1 12h6l2-5 4 10 2-5h8"/></svg><div><small>SOUND CHECK</small>トラブル診断</div></a></div>
-<div class="quick" aria-label="いま困っていること"><span class="quick-h">すぐ調べる</span><a href="#faq">初心者の100問</a><a href="#tools">メトロノーム</a><a href="#sound">試聴・耳トレ</a><a href="#compare">機種比較・配線</a><a href="#songs">曲別EQ</a><a href="#club">部室のアンプ</a><a href="#trouble">音が出ない</a><a href="#pa">返しが聞こえない</a><a href="#form-pain">指や手首が痛い</a></div><div class="bdnews"><b>NEW 新しい情報</b><ul>
+<div class="quick" aria-label="いま困っていること"><span class="quick-h">すぐ調べる</span><a href="#faq">初心者の100問</a><a href="#tools">メトロノーム</a><a href="#sound">試聴・耳トレ</a><a href="#board-wire">つなぎ方</a><a href="#songs">曲別EQ</a><a href="#club">部室のアンプ</a><a href="#check-none">音が出ない</a><a href="#pa">返しが聞こえない</a><a href="#form-pain">指や手首が痛い</a></div><div class="bdnews"><b>NEW 新しい情報</b><ul>
+<li><time>12/23</time><span>文字を読みやすい書体に変え、全体に大きくした</span></li>
+<li><time>12/23</time><span><a href="#care">弦交換</a>に、長さの決め方や巻き方の図を追加</span></li>
+<li><time>12/23</time><span><a href="#check">トラブル診断</a>を12症状に増やし、直し方まで出るようにした</span></li>
+<li><time>12/23</time><span>エフェクターのページを、<a href="#fx">最初の1台</a>から読む形に整理</span></li>
+</ul><details><summary>前のお知らせ</summary><ul>
 <li><time>12/23</time><span>トップの検索が、全ページの本文から探せるようになった</span></li>
 <li><time>12/23</time><span><a href="#tools">メトロノームと指板の練習</a>を追加</span></li>
 <li><time>12/23</time><span><a href="#faq">初心者の100問</a>に「わかった」のチェックを追加</span></li>
-</ul></div>
+</ul></details></div>
 <nav class="groups" aria-label="ページ一覧">
 <section class="group" id="levels">
   <div class="group-h"><b>Level</b><h2>あなたのレベルは？</h2></div>
@@ -223,7 +228,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
     <div class="group-h"><b>Start here</b><h2>まず知りたいこと</h2></div>
     <div class="rows">
       <a href="#faq"><h3>初心者の100問</h3><p>調弦・奏法・録音・ライブ。わかった問にチェックを付けられる</p></a>
-      <a href="#fx-first"><h3>エフェクターは何を買えばいいか</h3><p>まず一台で始める方法と、一式そろえる場合の例</p></a>
+      <a href="#fx"><h3>エフェクターは何を買えばいいか</h3><p>まず読むページ。1台で始める方法から</p></a>
       <a href="#cable"><h3>シールドは何がいいか</h3><p>長さ、プラグの形、おすすめの1本</p></a>
     </div>
   </section>
@@ -244,7 +249,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
     <div class="rows">
       <a href="#tone"><h3>音作りの基礎</h3><p>つまみを触る順番と、困ったときの早見表</p></a>
       <a href="#lab"><h3>音作りを試す</h3><p>部室のアンプ2機種でEQを聴き比べる</p></a>
-      <a href="#check"><h3>音のトラブル診断</h3><p>音が出ない・割れる・ノイズなど7症状</p></a>
+      <a href="#check"><h3>音のトラブル診断</h3><p>音が出ない・割れる・ノイズなど12症状</p></a>
       <a href="#songs"><h3>10曲で試す音作り</h3><p>好きなバンドからEQを選ぶ</p></a>
       <a href="#club"><h3>部室のアンプ</h3><p>SVT-3 PRO＋4.5XL と RH450 の実物ガイド</p></a>
       <a href="#digital"><h3>音が電子音っぽいとき</h3><p>弦、手元、GAIN、エフェクター、アンプの順に原因を探す</p></a>
@@ -255,13 +260,12 @@ code,.m{font-family:var(--mono);font-size:.92em}
   <section class="group" id="cat-gear">
     <div class="group-h"><b>Gear</b><h2>機材を選ぶ</h2></div>
     <div class="rows">
-      <a href="#pedals"><h3>エフェクター図鑑</h3><p>コンプ・歪み・マルチ・電源・配線を調べる</p></a>
-      <a href="#compare"><h3>定番12機種の比較と配線図</h3><p>つまみの設定例、予算別のつなぎ方</p></a>
       <a href="#sound"><h3>エフェクター試聴と耳トレ</h3><p>11種類の音を比較して復習</p></a>
       <a href="#bass"><h3>ベースの種類</h3><p>パッシブとアクティブ、プレベ・ジャズベ・ハムバッカー</p></a>
-      <a href="#fx"><h3>マルチエフェクター</h3><p>最初の1台、エフェクトの種類、つなぐ順番</p></a>
-      <a href="#board"><h3>一気に揃えるなら</h3><p>チューナー、コンプ、プリアンプ、MS-60B、ブースター</p></a>
-      <a href="#care"><h3>弦交換と手入れ</h3><p>必要な道具と交換の6手順</p></a>
+      <a href="#fx"><h3>エフェクター 1：最初の1台</h3><p>マルチの選び方、つなぐ順番、電源の見方</p></a>
+      <a href="#board"><h3>エフェクター 2：一気に揃えるなら</h3><p>役割ごとの選び方、予算別のつなぎ方</p></a>
+      <a href="#pedals"><h3>エフェクターの辞書：図鑑</h3><p>種類・機種ごとの働きと、最初の設定を調べる</p></a>
+      <a href="#care"><h3>弦交換と手入れ</h3><p>必要な道具と、図で見る交換の6手順</p></a>
       <a href="#gear"><h3>シールド・ブランド・ストラップ・ボード</h3><p>シールド選び、有名ブランド、ストラップ選び、ボードの組み方</p></a>
     </div>
   </section>
@@ -388,7 +392,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
     <div><dt>弦の太さ<small>細めもある</small></dt><dd>細めの弦に替えると、音は少し軽くなるが手は楽になる。</dd></div>
   </dl>
   <figure class="photo sm"><img data-img="action" alt="作業台に寝かせたベースのヘッドのあたりを、工具で調整しているところ" width="600" height="450"><figcaption>弦の高さは、ブリッジのねじとネックの反りで決まる。自分で回さず、先輩か楽器店に見てもらう。写真はネックの反りを直しているところ。<small class="credit">写真: Roadside Guitars／CC BY-SA 2.0（<a href="https://commons.wikimedia.org/wiki/File:Ben_Adjusting_Truss_Rods_on_RIC_4003_Bass.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure>
-  <p style="margin-top:16px;font-size:14px;color:var(--mute)">※ここに書いたのは一般的な目安。痛みが続くときは、自分で判断せず医療機関にかかる。</p>
+  <p style="margin-top:16px;font-size:15px;color:var(--mute)">※ここに書いたのは一般的な目安。痛みが続くときは、自分で判断せず医療機関にかかる。</p>
 </section>
 </div>
 
@@ -464,7 +468,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
     <div class="pcard autoplayer"><span class="name">右手</span><span class="role">指弾き・約10分</span><a class="watch" href="https://www.youtube.com/watch?v=dctbM_Y5UzM" target="_blank" rel="noopener">観る：【毎日9分】右手がめちゃくちゃ動くようになる練習</a></div>
     <div class="pcard autoplayer"><span class="name">リズム</span><span class="role">リズム練習・約14分</span><a class="watch" href="https://www.youtube.com/watch?v=ng2ayPKS1ss" target="_blank" rel="noopener">観る：【毎日13分】一緒にリズム練習</a></div>
   </div>
-  <p style="font-size:14px;color:var(--mute)">ほかの動画は <a href="https://www.youtube.com/@mutsumi8623/videos" target="_blank" rel="noopener">【ムツミ】Mutsumi のチャンネル</a> へ。</p>
+  <p style="font-size:15px;color:var(--mute)">ほかの動画は <a href="https://www.youtube.com/@mutsumi8623/videos" target="_blank" rel="noopener">【ムツミ】Mutsumi のチャンネル</a> へ。</p>
   <dl class="terms">
     <div><dt>右手<small>指弾き</small></dt><dd><a href="https://bassmagazine.jp/notes/202305-mutsumi1/" target="_blank" rel="noopener">毎日やりたい指弾きの筋トレ</a>（ベース・マガジン連載 第1回）。</dd></div>
     <div><dt>左手<small>フィンガリング</small></dt><dd><a href="https://bassmagazine.jp/notes/202309-mutsumi/" target="_blank" rel="noopener">毎日やりたい左手フィンガリングの筋トレ</a>（同じ連載、TAB譜つき）。</dd></div>
@@ -484,7 +488,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
       <tr><th>4弦（太い）</th><td><b>E</b></td><td>F</td><td>F♯</td><td>G</td><td>G♯</td><td>A</td><td>A♯</td><td>B</td><td>C</td><td>C♯</td><td>D</td><td>D♯</td><td><b>E</b></td></tr>
     </tbody>
   </table></div>
-  <p style="margin-top:12px;font-size:14px;color:var(--mute)">TAB譜と同じ向きで、上が細い弦。0 は開放弦。A♯ は B♭ と同じ音で、ほかの ♯ も同じように ♭ で書かれることがある。</p>
+  <p style="margin-top:12px;font-size:15px;color:var(--mute)">TAB譜と同じ向きで、上が細い弦。0 は開放弦。A♯ は B♭ と同じ音で、ほかの ♯ も同じように ♭ で書かれることがある。</p>
   <dl class="terms">
     <div><dt>C=ド<small>読み方</small></dt><dd>C・D・E・F・G・A・B が ド・レ・ミ・ファ・ソ・ラ・シ。</dd></div>
     <div><dt>1フレット=半音<small>並び方</small></dt><dd>E と F、B と C の間だけ隣どうし。ほかは間に ♯ が1つ入る。</dd></div>
@@ -668,7 +672,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
   </div>
   <div class="svgbox">
   <svg viewBox="0 0 760 120" width="760" height="120" role="img" aria-label="信号の流れ：ベース、シールド、プリアンプ、パワーアンプ、スピーカーケーブル、キャビネット">
-    <g font-family="JetBrains Mono, monospace" font-size="12" fill="currentColor">
+    <g font-family="BIZ UDPGothic, sans-serif" font-size="12" fill="currentColor">
       <rect x="4" y="30" width="100" height="50" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="54" y="60" text-anchor="middle">BASS</text>
       <line x1="104" y1="55" x2="164" y2="55" stroke="currentColor" stroke-width="1.5"/><text x="134" y="46" text-anchor="middle" font-size="10">シールド</text>
       <rect x="164" y="30" width="110" height="50" fill="none" stroke="var(--accent)" stroke-width="2"/><text x="219" y="60" text-anchor="middle">PREAMP</text>
@@ -785,7 +789,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
   <details class="more"><summary>この数字の出どころ（押すと開く）</summary><p>※SVT-3 PRO の数字は Ampeg 公式の取扱説明書、4.5XL の数字は複数の販売店の仕様表で確認した（2026年10月）。念のため背面ラベルも一度見て、違っていたら直す。</p></details>
 
   <h3 style="margin-top:28px">つまみの役割（クリックして確認）</h3>
-  <p style="font-size:14px;color:var(--mute)">前面パネルの左から右の順（公式の取扱説明書どおり）。四角いのは押しボタン。</p>
+  <p style="font-size:15px;color:var(--mute)">前面パネルの左から右の順（公式の取扱説明書どおり）。四角いのは押しボタン。</p>
   <div class="panel"><div class="strip" id="strip-a"></div></div>
   <div class="knobinfo" id="info-a" aria-live="polite"></div>
 
@@ -881,7 +885,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
     <div class="eq" role="group" aria-label="帯域" id="eq"></div>
     <div id="eq-info" aria-live="polite"></div>
   </div>
-  <p style="font-size:14px;color:var(--mute)">周波数はあくまで目安。アンプごとに中心周波数は違う。</p>
+  <p style="font-size:15px;color:var(--mute)">周波数はあくまで目安。アンプごとに中心周波数は違う。</p>
 </section>
 
 <section id="trouble"><a href="#check">質問に答えて原因を探す →</a>
@@ -1017,8 +1021,9 @@ code,.m{font-family:var(--mono);font-size:.92em}
 </div>
 
 <div class="page" data-page="fx" hidden>
-<header class="pagehead"><div class="eyebrow">Gear</div><h1>マルチエフェクター</h1><p class="lead">複数のエフェクトを1台にまとめた機材。足元のスイッチで踏み替えて使う、アンプの音色を拡張する道具。</p></header>
-<section id="fx-first"><div class="quick"><a href="#pedals">エフェクター図鑑で機種を比較</a></div>
+<header class="pagehead"><div class="eyebrow">Gear</div><h1>最初の1台</h1><p class="lead">エフェクターは、まずここから。複数のエフェクトを1台にまとめた「マルチ」を選ぶ。</p></header>
+<nav class="fxguide" aria-label="エフェクターの読む順"><a href="#fx" aria-current="page">最初の1台<small>何から買うか</small></a><a href="#board">一気に揃えるなら<small>役割ごとに1台ずつ</small></a><a href="#pedals">エフェクター図鑑<small>種類・機種・配線を調べる</small></a></nav>
+<section id="fx-first">
   <h2>最初の1台はどれがいい？</h2>
   <p class="sub">ペダルチューナーと、ZOOM B2 FOUR などのマルチ。電源とボードまで入れて、合計で5万円くらいの設備投資をしてほしい。</p>
   <div class="figs">
@@ -1076,36 +1081,10 @@ code,.m{font-family:var(--mono);font-size:.92em}
     <figure class="photo"><img data-img="fx_chorus" alt="水色の BOSS のコンパクトエフェクター CE-2" width="420" height="560"><figcaption><b>コーラス</b> BOSS CE-2<small class="credit">写真: Kuriosatempel（撮影 Johan Rosén）／CC BY-SA 4.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_CE-2_Chorus.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure>
     <figure class="photo"><img data-img="fx_oct" alt="茶色い BOSS のコンパクトエフェクター OC-3" width="420" height="560"><figcaption><b>オクターバー</b> BOSS OC-3<small class="credit">写真: Kuriosatempel／CC BY-SA 4.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_OC-3_Super_Octave.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure>
     <figure class="photo"><img data-img="fx_loop" alt="赤い BOSS のコンパクトエフェクター RC-1" width="420" height="560"><figcaption><b>ルーパー</b> BOSS RC-1<small class="credit">写真: Kuriosatempel（撮影 Johan Rosén）／CC BY-SA 4.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_RC-1_Loop_Station.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure>
-  </div><h3>代表的なエフェクトの種類</h3>
-  <dl class="terms">
-    <div><dt>コンプレッサー<small>compressor</small></dt><dd>音の粒を揃え、弱い音を持ち上げる。かけっぱなしにして常に薄く使うベーシストも多い。かけすぎると音の強弱がなくなる。</dd></div>
-    <div><dt>オーバードライブ<small>/ディストーション</small></dt><dd>音を歪ませる。ベースでは原音に薄く混ぜて存在感やザラつきを足す使い方が定番。かけすぎると輪郭がぼやける。</dd></div>
-    <div><dt>コーラス<small>chorus</small></dt><dd>音を揺らして重ねることで、広がりと厚みを出す。バラードやフュージョン系のフレーズで映える。</dd></div>
-    <div><dt>オクターバー<small>octaver</small></dt><dd>弾いた音の1オクターブ下や上を重ねる。シンセベースのような音や、迫力を足したいフレーズで使う。</dd></div>
-    <div><dt>プリアンプ/EQ<small>preamp</small></dt><dd>音色の土台を作る、帯域を整える機能。DI出力を内蔵している機種も多く、ライン録音やPAへの音質にも関わる。</dd></div>
-    <div><dt>チューナー<small>tuner</small></dt><dd>内蔵チューナー。踏むと自動でミュートされる機種が多く、ステージ上でも音を出さずにチューニングできる。</dd></div>
-    <div><dt>ルーパー<small>looper</small></dt><dd>弾いたフレーズを録音して重ねる機能。練習や一人での作曲、ライブでの一発芸的な使い方もされる。</dd></div>
-  </dl>
+  </div><h3>1つずつの働き</h3><p>どんな音になるか、どう使うかは図鑑にまとめた。</p><div class="quick"><a href="#pedal-0-3">チューナー</a><a href="#pedal-0-4">コンプレッサー</a><a href="#pedal-0-5">プリアンプ/EQ</a><a href="#pedal-0-6">オーバードライブ</a><a href="#pedal-0-10">オクターバー</a><a href="#pedal-0-11">コーラス</a><a href="#pedal-0-17">ルーパー</a><a href="#sound">音を聴き比べる</a></div>
 
   <h3 style="margin-top:28px">つなぐ順番の基本</h3>
-    <div class="svgbox">
-  <svg viewBox="0 0 780 90" width="780" height="90" role="img" aria-label="接続順の例：ベース、チューナー、コンプレッサー、歪み系、モジュレーション、アンプ">
-    <g font-family="JetBrains Mono, monospace" font-size="11" fill="currentColor">
-      <rect x="4" y="24" width="86" height="42" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="47" y="49" text-anchor="middle">BASS</text>
-      <line x1="90" y1="45" x2="120" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="120" y="24" width="94" height="42" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="167" y="49" text-anchor="middle">TUNER</text>
-      <line x1="214" y1="45" x2="244" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="244" y="24" width="94" height="42" fill="none" stroke="var(--accent)" stroke-width="2"/><text x="291" y="49" text-anchor="middle">COMP</text>
-      <line x1="338" y1="45" x2="368" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="368" y="24" width="94" height="42" fill="none" stroke="var(--accent)" stroke-width="2"/><text x="415" y="49" text-anchor="middle">DRIVE</text>
-      <line x1="462" y1="45" x2="492" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="492" y="24" width="120" height="42" fill="none" stroke="var(--accent)" stroke-width="2"/><text x="552" y="49" text-anchor="middle">MOD / CHORUS</text>
-      <line x1="612" y1="45" x2="642" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="642" y="24" width="130" height="42" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="707" y="49" text-anchor="middle">AMP</text>
-    </g>
-  </svg>
-  </div>
-  <p>基本形は <b>チューナー → コンプ → 歪み → コーラスなど → アンプ</b>。</p>
+    <div class="route"><b class="">ベース</b> → <b class="">チューナー</b> → <b class="x">コンプ</b> → <b class="x">歪み</b> → <b class="x">コーラスなど</b> → <b class="">アンプ</b></div>
   <p>絶対のルールではない。電源や配線の都合で入れ替えてよい。</p>
 
   <h3 style="margin-top:28px">アンプとの繋ぎ方</h3>
@@ -1121,6 +1100,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
 <!-- ============ BOARD SET ============ -->
 <div class="page" data-page="board" hidden>
 <header class="pagehead"><div class="eyebrow">Gear</div><h1>一気に揃えるなら</h1><p class="lead">マルチ1台で始めるのではなく、最初から足元を一式そろえる場合の考え方。役割ごとに1台ずつ選んでいく。</p></header>
+<nav class="fxguide" aria-label="エフェクターの読む順"><a href="#fx">最初の1台<small>何から買うか</small></a><a href="#board" aria-current="page">一気に揃えるなら<small>役割ごとに1台ずつ</small></a><a href="#pedals">エフェクター図鑑<small>種類・機種・配線を調べる</small></a></nav>
 
 <section id="board-all">
   <h2>そろえる6つの役割</h2>
@@ -1138,25 +1118,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
       <tr><th>電源・ボード・ケーブル</th><td>全体をまとめて動かす</td><td>—</td></tr>
     </tbody>
   </table></div>
-  <div class="svgbox" style="margin-top:20px">
-  <svg viewBox="0 0 800 90" width="800" height="90" role="img" aria-label="接続順：ベース、チューナー、コンプ、プリアンプ、MS-60B、ブースター、DIまたはアンプ">
-    <g font-family="JetBrains Mono, monospace" font-size="11" fill="currentColor">
-      <rect x="4" y="24" width="70" height="42" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="39" y="49" text-anchor="middle">BASS</text>
-      <line x1="74" y1="45" x2="94" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="94" y="24" width="84" height="42" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="136" y="49" text-anchor="middle">TUNER</text>
-      <line x1="178" y1="45" x2="198" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="198" y="24" width="84" height="42" fill="none" stroke="var(--accent)" stroke-width="2"/><text x="240" y="49" text-anchor="middle">COMP</text>
-      <line x1="282" y1="45" x2="302" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="302" y="24" width="94" height="42" fill="none" stroke="var(--accent)" stroke-width="2"/><text x="349" y="49" text-anchor="middle">PREAMP</text>
-      <line x1="396" y1="45" x2="416" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="416" y="24" width="94" height="42" fill="none" stroke="var(--accent)" stroke-width="2"/><text x="463" y="49" text-anchor="middle">MS-60B</text>
-      <line x1="510" y1="45" x2="530" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="530" y="24" width="100" height="42" fill="none" stroke="var(--accent)" stroke-width="2"/><text x="580" y="49" text-anchor="middle">BOOSTER</text>
-      <line x1="630" y1="45" x2="650" y2="45" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="650" y="24" width="144" height="42" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="722" y="49" text-anchor="middle">DI / AMP</text>
-    </g>
-  </svg>
-  </div>
+  <div class="route"><b class="">ベース</b> → <b class="">チューナー</b> → <b class="x">コンプ</b> → <b class="x">プリアンプ</b> → <b class="x">MS-60B</b> → <b class="x">ブースター</b> → <b class="">DI か アンプ</b></div>
   <p style="margin-top:20px">ブースターは最後。歪みの前に置くと、音量ではなく歪みが増える。プリアンプの XLR からPAに送るときだけ、プリアンプを最後にしてブースターをその直前に置く。</p>
 </section>
 
@@ -1243,6 +1205,15 @@ code,.m{font-family:var(--mono);font-size:.92em}
   <p>複数台をまとめて給電したいときはパワーサプライを検討する。出力が独立したアイソレートタイプがノイズに強い。MS-60B は電流を多く使うので、各出力の A（mA）が足りるかを確認する。見方は <a href="#fx-first">最初の1台</a> の注意書きへ。ボードとケーブルは <a href="#gear">シールド・ブランド・ストラップ・ボード</a> へ。</p>
   <p>新品でそろえると、サンズでおよそ13万〜17万円、ダークグラスだと2〜3万円上がる。買い足すなら チューナー → プリアンプ → コンプ → MS-60B → ブースター の順。</p>
   <details class="more"><summary>価格について（押すと開く）</summary><p>※プリアンプと MS-60B+ の価格は2026年10月に通販サイトで確認した新品・税込の値段。合計は残りの機材をおおよその相場で足した目安なので、必ず楽器店で試奏し、値段は買う前に確認する。</p></details>
+</section>
+
+<section id="board-wire">
+  <h2>予算別のつなぎ方と、電源の配線</h2>
+  <p>矢印は音声の向き。予算は手持ち品を使う場合の目安で、実売価格の合計ではない。</p><div class="tool"><strong>1万円以内</strong><div class="route"><b>ベース</b> → <b>アンプ</b></div>クリップ式で調弦。まず予備のシールドを確保。</div><div class="tool"><strong>2万円</strong><div class="route"><b>ベース</b> → <b>入門マルチ</b> → <b>アンプ</b></div>チューナー内蔵なら一台にまとめる。</div><div class="tool"><strong>3万円</strong><div class="route"><b>ベース</b> → <b>マルチ</b> → <b>アンプ</b></div>ケースと指定アダプターも予算に含める。</div><div class="tool"><strong>5万円</strong><div class="route"><b>ベース</b> → <b>チューナー</b> → <b>マルチ</b> → <b>アンプ</b></div>無音で調弦してからパッチを切り替える。</div><div class="tool"><strong>10万円</strong><div class="route"><b>ベース</b> → <b>チューナー</b> → <b>コンプ</b> → <b>プリアンプ</b> → <b>アンプ</b></div>音量差と音色を別々に調整する。</div><div class="tool"><strong>15万円以上</strong><div class="route"><b>ベース</b> → <b>チューナー</b> → <b>コンプ</b> → <b>歪み</b> → <b>コーラス</b> → <b>DI</b></div>DIのTHRUからアンプへ、XLR出力からPAへ。端子の有無を確認。</div>
+
+  <h3 style="margin-top:28px">電源は、音の線とは別につなぐ</h3>
+  <div class="route"><b>電源の独立出力1</b> → <b>チューナーの電源端子</b></div><div class="route"><b>電源の独立出力2</b> → <b>コンプの電源端子</b></div><div class="route"><b>電源の独立出力3</b> → <b>マルチの電源端子</b></div>
+  <p><a href="#pedal-2-1">つなぐ前に、電圧と極性を確かめる →</a></p>
 </section>
 
 <section id="board-research">
@@ -1500,10 +1471,10 @@ code,.m{font-family:var(--mono);font-size:.92em}
 .dojo .desk{background:#172520;color:#f5faf6;border-radius:16px;padding:clamp(14px,3vw,28px);margin:14px 0}
 .dojo button,.dojo select{font:inherit;font-weight:700;background:#f8faf6;color:#172520;border:1px solid #abbab2;border-radius:9px;padding:9px 12px;min-height:44px;margin:3px;cursor:pointer;max-width:100%}
 .dojo button[aria-pressed=true],.dojo .go{background:#ffd074;color:#222;border-color:#ffd074}
-.dojo .desk label{display:block;margin:12px 0;font:600 14px monospace}
+.dojo .desk label{display:block;margin:12px 0;font:600 15px var(--body)}
 .dojo input{width:100%;accent-color:#ffd074;min-height:24px;margin:0}
 .dojo output{float:right}.dojo svg{display:block;width:100%;height:104px}
-.dojo .scale{display:flex;justify-content:space-between;font:12px monospace;color:#cee1d6}
+.dojo .scale{display:flex;justify-content:space-between;font:13px var(--body);color:#cee1d6}
 .dojo .note{padding:12px 0;line-height:1.7}
 .dojo a{display:inline-block;margin:8px 14px 8px 0;text-decoration:underline}
 .dojo button:focus-visible{outline:3px solid #61b7fa}
@@ -1529,7 +1500,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
 </div></div>
 <div class="page" data-page="check" hidden><div class="dojo">
 <div class="eyebrow">Bass Dojo / Sound Check</div><h1>音のトラブル診断</h1>
-<div class="note">どんな症状？　ケーブルを抜き差しする前は音量を下げてミュートする。部室のスピーカー配線は触らず、判断に迷ったら先輩やスタッフに相談する。</div>
+<div class="note">症状を選び、「はい・いいえ」で答えると原因と直し方が出る。ケーブルを抜き差しする前は音量を下げてミュートする。部室のスピーカー配線は触らず、判断に迷ったら先輩やスタッフに相談する。</div>
 <div id="issuesB"></div><div class="desk" id="answerB" aria-live="polite"></div>
 <a href="#trouble">早見表へ</a><a href="#pa">PAと返し</a><a href="#lab">音作りを試す</a>
 </div></div>
@@ -1537,20 +1508,89 @@ code,.m{font-family:var(--mono);font-size:.92em}
 (()=>{
 const $=id=>document.getElementById(id+'B'),press=(b,on)=>b.setAttribute('aria-pressed',String(on))
 function button(parent,title,fn){const b=document.createElement('button');b.textContent=title;b.onclick=fn;parent.append(b);return b}
+const T=(t,d,...l)=>({t,d,l}),Q=(q,h,y,n)=>({q,h,y,n})
 const issues=[
-['音が出ない',['チューナーは反応する？',['チューナーかアンプのMUTEが点灯している？','音量を下げてミュートを解除し、少しずつ戻す。','エフェクターを外してベースをアンプのINPUTへ直結。鳴れば一台ずつ戻す。'],'ベースの音量とシールドを確認。アクティブなら電池も確認する。']],
-['音が割れる',['弱く弾いても割れる？','エフェクターを外して比較。直結でも割れたら、入力ゲインやアクティブベースの電池を確認。','強く弾いたときに入力が過大かも。GAINを少し下げて同じ強さで比較する。']],
-['ブーンと鳴る',['ベースの向きを変えると減る？','照明や電源アダプターから離れて、ノイズの少ない向きを探す。','予備のシールドで直結して比較。続く場合はスタッフに相談する。']],
-['低音がこもる',['壁から離れてもこもる？','低域のブーストを戻し、250〜500 Hz付近を少し下げて聴き比べる。','立つ場所によって低音の聞こえ方が変わる。部屋の中央でも確認する。']],
-['バンドに埋もれる',['一人で弾くと聞こえる？','伴奏ありで800 Hz付近を少し上げて比較。ギターとも音量を相談する。','本体の音量とアンプの入力を確認。音が出なければ「音が出ない」へ。']],
-['一弦だけ小さい',['開放弦でも小さい？','同じ強さで各弦を弾き、弦の状態とピックアップとの距離を比較。調整は先輩と相談する。','フレットのすぐ手前を押さえて再確認。特定の位置だけなら場所を記録して楽器店へ。']],
-['返しが聞こえない',['ステージ上のアンプからは聞こえる？','「自分の足元の返しにベースを少しください」とPAに伝えて、全員で再確認。','PAにベース信号が届いているか確認してもらい、ミュートとDIまでの経路を点検する。']]]
+['none','音が出ない',Q('ベースをチューナーにつなぐと、反応する？','弦を1本だけ鳴らす。ペダル型でも、アンプ内蔵のチューナーでもよい。',
+ Q('エフェクターを外して、アンプに直結すると鳴る？','音量を下げてからつなぎ替え、少しずつ戻す。',
+  T('エフェクターのどこかで止まっている',['直結の状態から、1台ずつ足していく。','足して音が消えた1台の、電源・ミュート・音量・IN と OUT の向きを見る。','問題がなければ、その前後の短いケーブルを替える。'],['#fx-first','電源の見方']),
+  Q('MUTE が点灯している？ または RH450 にヘッドホンが挿さっている？','SVT-3 PRO は PEAK/MUTE ランプを見る。',
+   T('アンプが消音になっている',['MASTER を下げる。','MUTE を解除し、ヘッドホンを抜く。','MASTER を少しずつ戻す。'],['#club','部室のアンプ']),
+   Q('GAIN を上げて強く弾くと、PEAK などのランプが光る？','先に MASTER をゼロにしておく。',
+    T('音は入口まで来ている。出口側を見る',['MASTER をゼロから少しずつ上げる。','だめなら MASTER をゼロに戻し、電源を切る。','電源が切れてから、スピーカーケーブルが両端まで挿さっているか確かめる。','真空管アンプは、スピーカーをつながずに電源を入れない。'],['#power','電源の入れ方・切り方']),
+    T('音がアンプに入っていない',['シールドが INPUT に奥まで挿さっているか見る。','別のシールドに替える。','GAIN がゼロになっていないか見る。'],['#club','部室のアンプ'])))),
+ Q('別のシールドに替えると、反応する？','部室の予備を借りる。',
+  T('シールドの断線',['そのシールドは外して、目印を付ける。','予備を1本、いつも持っておく。'],['#cable','シールドの選び方']),
+  T('ベース本体の問題',['ベースの音量つまみを全部上げる。','アクティブなら電池を新しくする。','ピックアップの切替スイッチを動かす。','直らなければ、ジャックや配線を楽器店で見てもらう。'],['#bass','パッシブとアクティブ'])))],
+['clip','音が割れる',Q('弱く弾いても割れる？','同じ弦、同じ場所で弾き比べる。',
+ Q('エフェクターを外しても割れる？','音量を下げてから直結する。',
+  Q('ベースはアクティブ？','電池が入っているベースがアクティブ。',
+   T('電池切れを疑う',['新しい電池に替える。','変わらなければ GAIN を下げる。','それでも割れるなら別のアンプで鳴らし、ベースとアンプのどちらが原因か分ける。'],['#bass','パッシブとアクティブ']),
+   T('アンプかスピーカーの問題',['GAIN と EQ を下げて弾く。','別のベースでも割れるなら、使うのをやめて先輩に伝える。'],['#club','部室のアンプ'])),
+  T('エフェクターで歪んでいる',['1台ずつオフにして、原因の1台を探す。','その1台の入力や Level を下げる。','電池や電源の容量が足りているか見る。'],['#fx-first','電源の見方'])),
+ T('強く弾いたとき、入力が大きすぎる',['GAIN を、強く弾いてランプがたまに光るところまで下げる。','足りない音量は MASTER で上げる。','出力の大きいベースで下げきれなければ、-15dB などのボタンを押す。'],['#tone','音作りの基礎']))],
+['hum','ブーンと鳴る',Q('弦に触ると、小さくなる？','金属のブリッジに触ってもよい。',
+ Q('ベースの向きを変えると、大きさが変わる？','その場で体ごと回ってみる。',
+  T('ピックアップが周りの電気を拾っている',['照明、電源アダプター、パソコン、アンプから離れる。','ノイズの小さい向きで弾く。','ジャズベは、2つの音量を同じにすると小さくなることが多い。'],['#bass','ピックアップの違い']),
+  T('シールドか、電源まわり',['別のシールドに替える。','エフェクターを外して比べる。','アンプの電源を、別のコンセントから取る。'],['#cable','シールドの選び方'])),
+ Q('シールドをベースから抜くと、止まる？','MASTER を下げてから抜く。抜いた先には触らない。',
+  T('ベース本体の問題',['別のベースで比べる。','そのベースだけなら、配線を楽器店で見てもらう。'],['#bass','ベースの種類']),
+  T('ベースより後ろが原因',['エフェクターを1台ずつ外す。','電源を分け合っているなら、1台ずつ専用のアダプターで試す。','アンプに何もつながなくても鳴るなら、先輩に伝える。'],['#pedal-2-3','電源とノイズ'])))],
+['crackle','ガリガリ・プツプツ鳴る',Q('シールドを軽く動かすと鳴る？','根元を持って、少しだけ揺らす。',
+ T('シールドか、挿し口の接触',['別のシールドに替える。','替えても鳴るなら、ジャックのゆるみ。無理に回さず相談する。'],['#ask-99','ジャックが緩んだら']),
+ T('つまみかスイッチの接触',['音量を下げて、つまみを1つずつゆっくり回す。','音がする場所を書き留める。','続くなら、掃除や交換を楽器店に頼む。']))],
+['boom','低音がこもる',Q('アンプから3歩離れても、こもる？','壁や部屋の角からも離れる。',
+ Q('BASS を真ん中に戻しても、こもる？','ULTRA LO はオフにする。',
+  T('250〜500Hz が多い',['中低域を少し下げる。','まだこもるなら、800Hz 付近を少し足す。','弦が古いと高音が減る。いつ替えたか思い出す。'],['#lab','EQを聴き比べる']),
+  T('低音の上げすぎ',['BASS は真ん中から始める。','足りないと感じたら、先に MASTER を上げてみる。'],['#tone','音作りの基礎'])),
+ T('立つ場所の影響',['アンプを壁や角から離す。','聞こえ方は場所で変わるので、離れたメンバーにも聞いてもらう。']))],
+['buried','バンドに埋もれる',Q('ドラムと2人だけなら聞こえる？','同じフレーズ、同じ設定で比べる。',
+ T('ギターや鍵盤と、音の高さが重なっている',['800Hz 付近を少し足す。','ギターの低音を少し減らせないか相談する。','全員が音量を上げる前に、一度みんなで下げる。'],['#lab','EQを聴き比べる']),
+ Q('低音と高音を上げた設定にしている？','いわゆるドンシャリ。1人で弾くと良い音に聞こえる。',
+  T('中域が足りない',['EQ を全部真ん中に戻す。','中域を少し足す。','ULTRA LO を切る。'],['#tone','音作りの基礎']),
+  T('音量か、弾き方',['MASTER を少し上げる。','ブリッジ寄りで弾いて、輪郭を出す。','コンプを強くかけているなら弱める。'],['#form-right','右手の位置'])))],
+['string','1本の弦だけ小さい',Q('開放弦でも小さい？','4本を同じ強さで順に弾く。',
+ Q('弦が古い、またはその弦だけ替えた？','さびや、くすみを見る。',
+  T('弦の問題',['4本を同じ種類の新しい弦にそろえる。'],['#care','弦交換の手順']),
+  T('ピックアップとの距離',['先に、弾く強さと指の当たり方をそろえて録音する。','それでも小さければ、ピックアップの高さを先輩か楽器店に見てもらう。'])),
+ T('押さえ方か、フレット',['フレットの金属のすぐ手前を押さえ直す。','同じ場所だけ小さいなら、何弦の何フレットかを書いて楽器店へ。'],['#form-left','左手の位置']))],
+['buzz','弦がビビる・ペチペチ鳴る',Q('弱く弾くと止まる？','同じ音を、強く・弱くで比べる。',
+ T('弾く力が強すぎる',['音量はアンプで上げて、指の力を抜く。','弦を下に押し込まず、横へ抜く。'],['#form-right','右手']),
+ Q('決まったフレットだけで鳴る？','4本とも、1フレットずつ確かめる。',
+  T('そのフレットか、弦高',['フレットのすぐ手前を押さえ直す。','直らなければ、弦とフレットの番号を書いて楽器店へ。']),
+  T('ネックの反りか、弦高',['チューニングを合わせてから、もう一度確かめる。','ネックは自分で回さず、楽器店で見てもらう。'],['#ask-97','反りの見方'])))],
+['howl','ハウリングする',Q('「ボー」と低い音？','「キーン」と高い音なら「いいえ」。',
+ T('低音が回っている',['アンプの正面から外れる。','弾いていない弦を、両手で止める。','音量を少し下げ、次に BASS を少し下げる。'],['#tone','音作りの基礎']),
+ T('歪みか高音が大きすぎる',['歪みの量を下げる。','TREBLE を少し下げる。','ベースをアンプに向けない。','ボーカルマイクの音なら、PA に伝える。'],['#pa','PAと返し']))],
+['stop','アンプがすぐ止まる',Q('焦げたにおいや煙がある？','少しでもあれば「はい」。',
+ T('すぐ電源を切る',['電源を切り、触れるならコンセントを抜く。','もう一度入れない。','先輩かスタッフに伝えて、修理に出す。']),
+ Q('本体が熱い、または通気口がふさがっている？','上に物や布が載っていないか見る。',
+  T('熱くなって止まった',['MASTER を下げて電源を切る。','通気口を空けて、冷めるまで待つ。','くり返すなら、使うのをやめて先輩に伝える。']),
+  T('スピーカーの組み合わせか、電源',['電源を切ってから、キャビのΩがアンプの最小負荷以上か計算する。','スピーカー用のケーブルを使っているか見る。','別のコンセントで試す。','直らなければ使わない。ヒューズは自分で替えない。'],['#calc','Ω計算機'])))],
+['monitor','返しが聞こえない',Q('ステージ上のアンプからは、聞こえる？','自分の位置で確かめる。',
+ T('返しにベースを足してもらう',['「ベースの返しを、もう少し大きめにいただけますか」と PA に伝える。','全員で音を出して、もう一度確かめる。','足りなければ、もう一度頼む。'],['#pa','PAと返し']),
+ T('アンプか、DI までの問題',['先に「音が出ない」を調べる。','アンプが鳴ったら、PA にベースの音が届いているか聞く。'],['#check-none','「音が出ない」を調べる']))],
+['thin','音がシャリシャリ・薄い',Q('エフェクターを全部外しても、薄い？','音量を下げてから直結する。',
+ Q('弦を張り替えたばかり？','新しい弦は高音が強い。',
+  T('新しい弦の音',['数日弾くと落ち着く。','それまでは TREBLE を少し下げる。'],['#dg-strings','弦の話']),
+  T('弾く位置と EQ',['ネック寄りで弾いてみる。','TREBLE と BRIGHT を戻す。','中低域を少し足す。'],['#dg-order','調べる順番'])),
+ T('エフェクターで薄くなっている',['1台ずつ戻して、薄くなる1台を探す。','Blend や Mix で原音を増やす。'],['#dg-fx','エフェクターでの直し方']))]
+]
 const box=$('answer')
-function ask(item,prev){box.replaceChildren();const t=document.createElement('div');t.className='note';t.textContent=typeof item==='string'?item:item[0];box.append(t)
-if(Array.isArray(item))['はい','いいえ'].forEach((x,i)=>button(box,x,()=>ask(item[i+1],()=>ask(item,prev))))
-if(prev)button(box,'一つ戻る',prev)}
-issues.forEach(([name,q])=>{const b=button($('issues'),name,()=>{for(const el of $('issues').children)press(el,el===b);ask(q)})})
-$('issues').firstChild.click()
+let now=null
+function ask(i,path){
+const [,name,root]=issues[i];let n=root;path.forEach(a=>n=a?n.y:n.n);now=i
+box.replaceChildren()
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;box.append(e);return e}
+el('div','ckstep',name+'　›　'+(n.q?'質問 '+(path.length+1):'結果'))
+if(n.q){el('h2','',n.q);el('p','ckhint',n.h)
+button(box,'はい',()=>ask(i,[...path,true])).className='go';button(box,'いいえ',()=>ask(i,[...path,false])).className='go'}
+else{el('h2','',n.t);const o=el('ol','ckdo');n.d.forEach(s=>{const l=document.createElement('li');l.textContent=s;o.append(l)})
+n.l.forEach(([h,t])=>{const a=el('a','',t+' →');a.href=h})}
+if(path.length){const d=el('div','ckback');button(d,'← 1つ戻る',()=>ask(i,path.slice(0,-1)));button(d,'最初から',()=>ask(i,[]))}}
+function pick(i){[...$('issues').children].forEach((b,j)=>press(b,i===j));ask(i,[])}
+issues.forEach(([id,name],i)=>{const b=button($('issues'),name,()=>{pick(i);if(innerWidth<680)box.scrollIntoView({block:'nearest'})});b.id='check-'+id})
+const fromHash=()=>{const i=issues.findIndex(x=>'#check-'+x[0]===location.hash);if(i>=0)pick(i)}
+pick(0);addEventListener('hashchange',fromHash);fromHash()
 let ctx,src,out,band,dry,wet,filters=[],values=[],hz=[],preset=0,raw=false,mix=false
 const tc=()=>$('model').selectedIndex===1
 const presets=[['フラット','全帯域が0 dB。ここから一つずつ動かす。'],['太くする','低い音の余韻に注目。スマホでは低音が聞き取りにくいことがある。'],['抜けを出す','伴奏を入れて音程の聞き取りやすさを比較する。'],['輪郭を出す','弾き始めのカチッとした音に注目。'],['ドンシャリ','低音と高音を強調。伴奏の中で中域がどう聞こえるか試す。']]
@@ -1613,23 +1653,23 @@ window.addEventListener('hashchange',stop);window.addEventListener('pagehide',st
 </script>
 <style>
 #pedals{max-width:850px;margin:24px auto 56px}
-#pedals input{width:100%;font:inherit;font-size:16px;padding:13px;border:1px solid var(--mute);border-radius:10px;background:var(--panel);color:var(--ink)}
+#pedals input{width:100%;font:inherit;font-size:17px;padding:13px;border:1px solid var(--mute);border-radius:10px;background:var(--panel);color:var(--ink)}
 #pedals details{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin:9px 0;overflow-wrap:anywhere}
 #pedals summary{cursor:pointer;padding:14px 16px;font-weight:700;line-height:1.55}
-#pedals summary span{display:block;font-size:14px;color:var(--mute);font-weight:500}
+#pedals summary span{display:block;font-size:15px;color:var(--mute);font-weight:500}
 #pedals .tips{padding:0 16px 17px;line-height:1.8}
 #pedals .tips a{display:inline-block;padding:7px 14px 0 0;text-decoration:underline}
 #pedals [hidden]{display:none!important}
 #pedals button{color:var(--ink);font:inherit;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:9px 13px;margin:6px 3px 0 0}
 #pedals button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 </style>
-<div class="page" data-page="pedals" hidden><div id="pedals"><div class="quick"><a href="#compare">12機種比較・配線図</a><a href="#sound">試聴・耳トレ</a><a href="#faq">100問</a></div>
+<div class="page" data-page="pedals" hidden><div id="pedals">
 <div class="eyebrow">Bass Dojo / Pedals</div><h1>エフェクター図鑑</h1>
-<p>初めてなら「まず何を買う？」から。機種別の設定は練習用の提案。音量を下げてから、ひとつずつ変える。</p>
+<nav class="fxguide" aria-label="エフェクターの読む順"><a href="#fx">最初の1台<small>何から買うか</small></a><a href="#board">一気に揃えるなら<small>役割ごとに1台ずつ</small></a><a href="#pedals" aria-current="page">エフェクター図鑑<small>種類・機種・配線を調べる</small></a></nav><p>分からない言葉や機種を調べるページ。機種別の設定は練習用の提案。音量を下げてから、ひとつずつ変える。</p>
 <input type="search" id="pedalQuery" aria-label="機種・悩みを検索" placeholder="例：サンズ、音が細い、9V、MS60B">
 <div id="pedalTags"><button aria-pressed="true">すべて</button><button aria-pressed="false">選び方と図鑑</button><button aria-pressed="false">機種別ガイド</button><button aria-pressed="false">配線・電源と実践</button></div>
 <p id="pedalCount" role="status"></p>
-<div class="pSet"><h2>選び方と図鑑</h2><details id="pedal-0-0"><summary>初めてのエフェクター<span>まず何を買う？ アンプ直でもいい？</span></summary><div class="tips"><strong>チューニングできて、必要な音がアンプで作れるなら直結で始める。</strong><p>まず一曲通して録音する。困るのが音量差ならコンプ、サビの迫力なら歪み、曲ごとの切り替えならマルチを借りて比較。</p><a href="#fx-first">関連ガイド →</a><a href="#pedal-0-0">この項目へのリンク</a></div></details><details id="pedal-0-1"><summary>マルチとコンパクト<span>どっちが安く済む？</span></summary><div class="tips"><strong>試したい音が多いならマルチ。決まった一音をすぐ調整したいなら単体ペダル。</strong><p>本体のほか、電源・短い接続ケーブル・ケースも含めて比較。ライブで隣の音色に一踏みで移れるか確認する。</p><a href="#board-rest">関連ガイド →</a><a href="#pedal-0-1">この項目へのリンク</a></div></details><details id="pedal-0-2"><summary>ギター用ペダル<span>ベースにつないでいい？</span></summary><div class="tips"><strong>楽器入力対応なら使えるものが多い。低い音が細くならないかを確認する。</strong><p>4弦開放と高いフレーズを交互に弾く。歪ませると低音だけ消えるなら原音を混ぜられる機種を試す。</p><a href="#tone">関連ガイド →</a><a href="#pedal-0-2">この項目へのリンク</a></div></details><details id="pedal-0-3"><summary>チューナー<span>クリップ式とペダル式の違いは？</span></summary><figure class="photo"><img loading="lazy" data-img="bosstuner" alt="暗いステージの床に置かれた BOSS のペダルチューナー。画面に F と表示されている" width="624" height="640"><figcaption><b>BOSS のチューナー</b> 暗いステージでも表示が読める。<small class="credit">写真: kate fisher／CC BY 2.0（切り抜き）（<a href="https://commons.wikimedia.org/wiki/File:The_xx_foot_pedal_during_performance_at_Brighton_Komedia_in_March_2010_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><strong>荷物を減らすならクリップ式。曲間に無音で合わせたいならミュート付きペダル。</strong><p>基準ピッチをバンドで合わせ、他の弦を止めて一音ずつ。合わせた後はミュート解除を忘れずに。</p><a href="#board-tuner">関連ガイド →</a><a href="#pedal-0-3">この項目へのリンク</a></div></details><details id="pedal-0-4"><summary>コンプレッサー・コンプ<span>指弾きの音量差に必要？</span></summary><figure class="photo"><img loading="lazy" data-img="fx_comp" alt="青い BOSS のコンパクトエフェクター CS-3" width="420" height="560"><figcaption><b>コンプレッサー</b> BOSS CS-3<small class="credit">写真: Kuriosatempel（撮影 Johan Rosén）／CC BY-SA 4.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_CS-3_Compression_Sustainer.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><strong>強い音の飛び出しを抑える。弱い音が抜けるときは、先に左右の指の当たり方を確認。</strong><p>Thresholdは効き始め、Ratioは圧縮の強さ。Attackを遅くすると出だしが残りやすい。Releaseは戻る速さ。強く弾いた時だけ少し効かせ、次の音が引っ込むなら戻りを速くする。</p><a href="#board-comp">関連ガイド →</a><a href="#pedal-0-4">この項目へのリンク</a></div></details><details id="pedal-0-5"><summary>プリアンプとDI<span>どちらもPAに送れる？</span></summary><figure class="photo sm"><img loading="lazy" data-img="sans" alt="黒い本体に黄色い文字の SansAmp Bass Driver DI。つまみが6つ並んでいる" width="640" height="491"><figcaption>SansAmp Bass Driver DI。通称サンズ。<small class="credit">写真: 6SN7／CC BY 2.0（<a href="https://commons.wikimedia.org/wiki/File:Tech_21_SansAmp_Bass_Driver_DI.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><strong>プリアンプは音色やレベルを整える。DIは楽器の信号をミキサーへ送りやすくする。両方入った製品もある。</strong><p>会場のDIを使うなら、持参したプリアンプの出力をどこに入れるかPAと相談。XLRの有無と出力仕様を確認する。</p><a href="#pa">関連ガイド →</a><a href="#pedal-0-5">この項目へのリンク</a></div></details><details id="pedal-0-6"><summary>オーバードライブ・歪み<span>サビで踏むと音が細いのは？</span></summary><figure class="photo"><img loading="lazy" data-img="fx_od" alt="黄色い BOSS のコンパクトエフェクター ODB-3" width="391" height="560"><figcaption><b>オーバードライブ</b> BOSS ODB-3<small class="credit">写真: Roadside guitars／CC BY-SA 2.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_ODB-3_Bass_overdrive_pedal.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><strong>歪みで倍音が増える一方、原音の芯が目立たなくなることがある。</strong><p>Driveを控えめに。Blendで原音を戻し、Levelでオンとオフの聞こえる大きさをそろえる。最後にドラムと合わせる。</p><a href="#board-pre">関連ガイド →</a><a href="#pedal-0-6">この項目へのリンク</a></div></details><details id="pedal-0-7"><summary>ファズ<span>激しく歪ませても音程を残すには？</span></summary><div class="tips"><strong>音の角がつぶれてザラッとした持続音になる。リフの一部から使う。</strong><p>Fuzzを下げ、原音を混ぜる。休符で音が残るなら両手のミュートを確認。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-7">この項目へのリンク</a></div></details><details id="pedal-0-8"><summary>EQ・イコライザー<span>ベースが埋もれるときは？</span></summary><div class="tips"><strong>低音を増やす前に中域を試す。音程が聞こえる位置を探す。</strong><p>伴奏ありで800 Hz付近を少し上げ、戻して比較。こもるなら250〜500 Hzを少し引いてみる。</p><a href="#lab">音で試す →</a><a href="#pedal-0-8">この項目へのリンク</a></div></details><details id="pedal-0-9"><summary>ブースター<span>踏んでも音量が上がらないのは？</span></summary><div class="tips"><strong>歪みの前では後段が飽和して、音量より歪みが増えることがある。</strong><p>ソロで前に出たいなら歪みの後ろに置いて小さく上げる。PAにも変化が届くかリハで確認。</p><a href="#board-boost">関連ガイド →</a><a href="#pedal-0-9">この項目へのリンク</a></div></details><details id="pedal-0-10"><summary>オクターバー<span>低い音が途切れるのは？</span></summary><figure class="photo"><img loading="lazy" data-img="fx_oct" alt="茶色い BOSS のコンパクトエフェクター OC-3" width="420" height="560"><figcaption><b>オクターバー</b> BOSS OC-3<small class="credit">写真: Kuriosatempel／CC BY-SA 4.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_OC-3_Super_Octave.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><strong>音程を読み取って下の音を足すタイプは、低すぎる音や重なった音が苦手なことがある。</strong><p>高めのポジションで単音を弾き、他の弦を止める。Dryを残してOctを少しずつ足す。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-10">この項目へのリンク</a></div></details><details id="pedal-0-11"><summary>コーラス<span>指弾きに広がりを出すには？</span></summary><figure class="photo"><img loading="lazy" data-img="fx_chorus" alt="水色の BOSS のコンパクトエフェクター CE-2" width="420" height="560"><figcaption><b>コーラス</b> BOSS CE-2<small class="credit">写真: Kuriosatempel（撮影 Johan Rosén）／CC BY-SA 4.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_CE-2_Chorus.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><strong>少し揺れる音を重ねる。静かなイントロや長い音で変化を聴き取りやすい。</strong><p>Rateは揺れる速さ、Depthは深さ。浅く遅く始め、低音まで揺れすぎたらMixを下げる。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-11">この項目へのリンク</a></div></details><details id="pedal-0-12"><summary>ワウ・オートワウ<span>弾いてもワウが反応しないのは？</span></summary><div class="tips"><strong>ペダルで動かすのがワウ。弾く強さで動くタイプは入力レベルが重要。</strong><p>Sensitivityを調整し弱音と強音で比較。コンプの前に移すと強弱を伝えやすい。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-12">この項目へのリンク</a></div></details><details id="pedal-0-13"><summary>ディレイ<span>テンポに合わせたい</span></summary><div class="tips"><strong>音を遅らせて繰り返す。休符の多いフレーズで使うと聞き取りやすい。</strong><p>四分音符の時間は60000÷BPMミリ秒。BPM120なら500 ms。Feedbackを低くし、Mixで反復音を小さく足す。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-13">この項目へのリンク</a></div></details><details id="pedal-0-14"><summary>リバーブ<span>低音がぼやけるときは？</span></summary><div class="tips"><strong>残響で奥行きを作る。速いフレーズでは前の音が残りやすい。</strong><p>Decayを短く、Mixを低く。休符が聞き取れるか確認する。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-14">この項目へのリンク</a></div></details><details id="pedal-0-15"><summary>ノイズゲート<span>伸ばした音まで切れるのは？</span></summary><div class="tips"><strong>小さな信号を抑えるため、設定によっては余韻も消える。演奏中のノイズは別途原因を探す。</strong><p>Thresholdを下げて弱い音を確認。Releaseがあれば少し長めに。ケーブルや電源も一つずつ切り分ける。</p><a href="#check">診断を開く →</a><a href="#pedal-0-15">この項目へのリンク</a></div></details><details id="pedal-0-16"><summary>ベースシンセ<span>電子音っぽいリフを作りたい</span></summary><div class="tips"><strong>弦の音を合成音のように加工する。低音を支えるなら原音も残す。</strong><p>まず単音で弾き、Filterで明るさを変える。発音が乱れたら他の弦の共振を止める。</p><a href="#digital">関連ガイド →</a><a href="#pedal-0-16">この項目へのリンク</a></div></details></div><div class="pSet"><h2>機種別ガイド</h2><details id="pedal-1-0"><summary>SansAmp Bass Driver DI V2・サンズ<span>ロックの歪みと芯を両立したい</span></summary><div class="tips"><strong>Driveを控え、Blendで加工音を足す。低音が膨らむならBassを戻してからMidを調整。旧型とつまみが違うので型番を確認。</strong><a href="https://www.tech21nyc.com/products/sansamp-2/bassdriver-di/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-0">この項目へのリンク</a></div></details><details id="pedal-1-1"><summary>MXR M80 Bass D.I.+<span>クリーンと歪みを踏み分けたい</span></summary><div class="tips"><strong>まずクリーンでEQを決める。次にDistortionを入れ、Blendで原音を残しながら両チャンネルの音量を合わせる。</strong><a href="https://www.jimdunlop.com/content/manuals/M80.pdf#page=2" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-1">この項目へのリンク</a></div></details><details id="pedal-1-2"><summary>Darkglass Microtubes B7K<span>硬いアタックと歪みを重ねたい</span></summary><div class="tips"><strong>Driveで粗さを作ってからBlendでクリーンを戻す。低い弦を伸ばし、歪みの中に音程が残るか確認。</strong><a href="https://www.darkglass.com/pages/microtubes-b7k-manual" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-2">この項目へのリンク</a></div></details><details id="pedal-1-3"><summary>EBS MultiComp<span>つまみを少なくして始めたい</span></summary><div class="tips"><strong>Compを弱めから上げてGainで音量を合わせる。マルチバンドでは低い弦を強く弾いた直後の高音を比較。</strong><a href="https://ebssweden.com/pedals/multicomp/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-3">この項目へのリンク</a></div></details><details id="pedal-1-4"><summary>MXR M87 Bass Compressor<span>圧縮のタイミングを自分で決めたい</span></summary><div class="tips"><strong>Ratioを低めにしてInputを調整。メーターが強い音に反応したらAttackを変え、出だしを比較。Outputで音量を戻す。</strong><a href="https://www.jimdunlop.com/mxr-bass-compressor/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-4">この項目へのリンク</a></div></details><details id="pedal-1-5"><summary>BOSS BC-1X Bass Comp<span>複数の帯域を自動処理しつつ効きを調整したい</span></summary><div class="tips"><strong>ThresholdとRatioで圧縮量を決め、Releaseで余韻を調整。スラップと指弾きの両方でメーターを確認。</strong><a href="https://www.boss.info/global/products/BC-1X/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-5">この項目へのリンク</a></div></details><details id="pedal-1-6"><summary>ZOOM MS-60B 旧型<span>中古で探すときの確認点は？</span></summary><div class="tips"><strong>型番末尾の＋を確認。目当てのエフェクトが旧型にあるか一覧で調べ、ライブ中の切り替え手順を試す。</strong><a href="https://zoomcorp.com/ja/jp/multi-effects/multistomp-pedals/ms-60b/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-6">この項目へのリンク</a></div></details><details id="pedal-1-7"><summary>ZOOM MS-60B+ プラス<span>小さなボードに音色を追加したい</span></summary><div class="tips"><strong>まずプリアンプ一つのパッチを作り、次に曲専用の効果を足す。旧型と同じ操作やデータ互換を前提にしない。</strong><a href="https://zoomcorp.com/ja/jp/multi-effects/multistomp-pedals/ms-60b-plus/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-7">この項目へのリンク</a></div></details><details id="pedal-1-8"><summary>ZOOM B1 FOUR<span>自宅でリズム練習もしたい</span></summary><div class="tips"><strong>RHYTHMで遅めのテンポを選び、同じリフをクリーンと加工音で録り比べる。録音にはスマホなどを使う。</strong><a href="https://zoomcorp.com/media/documents/J_B1FOUR_QuickGuide.pdf#page=8" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-8">この項目へのリンク</a></div></details><details id="pedal-1-9"><summary>ZOOM B2 FOUR<span>DIの音色の違いを試したい</span></summary><div class="tips"><strong>DIモデリングを切り替える間はほかの設定を固定。録音で比較し、低音の長さと弾き始めを聴く。</strong><a href="https://zoomcorp.com/ja/jp/multi-effects/bass-effects/b2-four/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-9">この項目へのリンク</a></div></details><details id="pedal-1-10"><summary>BOSS GT-1B<span>足元で音色を連続的に変えたい</span></summary><div class="tips"><strong>ペダルに音量などを割り当てる。曲順にパッチを並べて、切り替えた直後の音量も確認。</strong><a href="https://www.boss.info/jp/products/gt-1b/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-10">この項目へのリンク</a></div></details><details id="pedal-1-11"><summary>Line 6 HX Stomp<span>アンプやキャビまで含めて音を組みたい</span></summary><div class="tips"><strong>空のプリセットから一つずつブロックを追加。PA直送と部室アンプ用を分け、キャビのシミュレーション有無を比較。</strong><a href="https://line6.jp/hx-stomp/index.html" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-11">この項目へのリンク</a></div></details></div><div class="pSet"><h2>配線・電源と実践</h2><details id="pedal-2-0"><summary>接続順・配線<span>どの順番でつなげばいい？</span></summary><div class="tips"><strong>一例はベース → チューナー → コンプ → 歪み → コーラス → ディレイ → アンプのINPUT。</strong><p>最初は直結で音を確認。前の機器のOUTPUTから次のINPUTへ一台ずつ追加する。歪みの後で音を整えたいならプリアンプを歪みの後へ。</p><a href="#fx">関連ガイド →</a><a href="#pedal-2-0">この項目へのリンク</a></div></details><details id="pedal-2-1"><summary>電源・9V・12V・18V<span>同じ形のアダプターなら使える？</span></summary><div class="tips"><strong>端子が入るだけでは判断できない。指定のAC/DC、電圧、極性、プラグ寸法をすべて合わせる。</strong><p>9V DC専用に12V・18Vや9V ACをつながない。センターマイナスかプラスかも確認。不明なら接続せず、指定電源を使う。</p><a href="#board-rest">関連ガイド →</a><a href="https://www.truetone.com/FAQ/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-2-1">この項目へのリンク</a></div></details><details id="pedal-2-2"><summary>消費電流・mA<span>何台までつなげる？</span></summary><div class="tips"><strong>同じ出力を分岐する場合は、分岐対応を確認し、各機器の必要電流を合計。各出力の上限と電源全体の上限を両方確認する。</strong><p>例：80 mA＋120 mA＋250 mA＝450 mA。300 mAの出力では不足。500 mAなら電流条件は満たす。電圧・極性は別に確認。</p><a href="#board-rest">関連ガイド →</a><a href="https://www.truetone.com/FAQ/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-2-2">この項目へのリンク</a></div></details><details id="pedal-2-3"><summary>アイソレート・ノイズ<span>パワーサプライは最初から必要？</span></summary><div class="tips"><strong>一台なら指定アダプターや対応電池でも始められる。複数台で電源を共有してノイズが増えるなら、出力が電気的に独立した電源が候補。</strong><p>一台ずつ指定電源で試し、どの組み合わせでノイズが増えるか確認。出力端子の数だけでは独立しているか分からない。</p><a href="#check">診断を開く →</a><a href="https://www.truetone.com/FAQ/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-2-3">この項目へのリンク</a></div></details><details id="pedal-2-4"><summary>ボードのサイズ・パッチケーブル<span>買ったのに入らないのを防ぐには？</span></summary><div class="tips"><strong>机に実寸の枠を作る。本体の外寸に加えて横のプラグ、上の電源端子、踏む足の幅も確保。</strong><p>固定前に全配線して踏み替える。短いケーブルで端子を引っ張らず、ケースのふたがつまみに当たらないか確認。</p><a href="#gear">関連ガイド →</a><a href="https://www.truetone.com/FAQ/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-2-4">この項目へのリンク</a></div></details><details id="pedal-2-5"><summary>予算と優先順位<span>1万・2万・3万・5万・10万円なら？</span></summary><div class="tips"><strong>予算は上限。1万円なら調弦とシールド、2〜3万円なら入門マルチと対応電源を見積もる。</strong><p>5万円なら持ち運びと曲間の切り替えまで考える。10万円以上でも単体ペダルはマルチで不満が残った役割から。価格は購入時に確認する。</p><a href="#board-all">関連ガイド →</a><a href="#pedal-2-5">この項目へのリンク</a></div></details><details id="pedal-2-6"><summary>家とスタジオで音が違う<span>家で作った音がこもるのは？</span></summary><div class="tips"><strong>部屋、再生機器、他の楽器が変わる。自宅用を残し、合奏用の設定を別に保存する。</strong><p>同じリフを一人、ドラムと二人、全員の順で弾く。聞こえなくなる段階を探して一か所ずつ調整。</p><a href="#lab">音で試す →</a><a href="#pedal-2-6">この項目へのリンク</a></div></details><details id="pedal-2-7"><summary>ライブ前の準備<span>DIは持参？ リハで何を弾く？</span></summary><div class="tips"><strong>会場のDIとアンプを事前確認。シールド、予備、チューナー、指定電源、曲順メモを用意。</strong><p>一番大きい音と普段の音を順に出す。音色を変える場所も伝え、足元の返しを確認する。</p><a href="#pa">関連ガイド →</a><a href="#pedal-2-7">この項目へのリンク</a></div></details><details id="pedal-2-8"><summary>弦交換とメンテナンス<span>いつ替える？ ペチペチ鳴るのは？</span></summary><div class="tips"><strong>弦のくすみや手触り、調弦後の音程、欲しい明るさで判断。交換周期は一律ではない。</strong><p>ペチペチ鳴るなら弱く弾いて比較。特定のフレットだけで続く場合は場所を記録し、弦高やネックの状態を楽器店で相談する。</p><a href="#form">関連ガイド →</a><a href="#pedal-2-8">この項目へのリンク</a></div></details><details id="pedal-2-9"><summary>好きなバンドの音作り<span>コピー曲に近づけるには？</span></summary><div class="tips"><strong>まず曲の中からベースが聞き取りやすい数秒を選ぶ。弾き方、音の長さ、明るさ、歪みの順で寄せる。</strong><p>本人の使用機材はインタビューや機材紹介で確認。自分の設定は曲名と小節、アンプ、つまみの写真をセットで残す。</p><a href="#board-research">関連ガイド →</a><a href="#pedal-2-9">この項目へのリンク</a></div></details></div>
+<div class="pSet"><h2>選び方と図鑑</h2><details id="pedal-0-0"><summary>初めてのエフェクター<span>まず何を買う？ アンプ直でもいい？</span></summary><div class="tips"><strong>チューニングできて、必要な音がアンプで作れるなら直結で始める。</strong><p>まず一曲通して録音する。困るのが音量差ならコンプ、サビの迫力なら歪み、曲ごとの切り替えならマルチを借りて比較。</p><a href="#fx-first">関連ガイド →</a><a href="#pedal-0-0">この項目へのリンク</a></div></details><details id="pedal-0-1"><summary>マルチとコンパクト<span>どっちが安く済む？</span></summary><div class="tips"><strong>試したい音が多いならマルチ。決まった一音をすぐ調整したいなら単体ペダル。</strong><p>本体のほか、電源・短い接続ケーブル・ケースも含めて比較。ライブで隣の音色に一踏みで移れるか確認する。</p><a href="#board-rest">関連ガイド →</a><a href="#pedal-0-1">この項目へのリンク</a></div></details><details id="pedal-0-2"><summary>ギター用ペダル<span>ベースにつないでいい？</span></summary><div class="tips"><strong>楽器入力対応なら使えるものが多い。低い音が細くならないかを確認する。</strong><p>4弦開放と高いフレーズを交互に弾く。歪ませると低音だけ消えるなら原音を混ぜられる機種を試す。</p><a href="#tone">関連ガイド →</a><a href="#pedal-0-2">この項目へのリンク</a></div></details><details id="pedal-0-3"><summary>チューナー<span>クリップ式とペダル式の違いは？</span></summary><figure class="photo"><img loading="lazy" data-img="bosstuner" alt="暗いステージの床に置かれた BOSS のペダルチューナー。画面に F と表示されている" width="624" height="640"><figcaption><b>BOSS のチューナー</b> 暗いステージでも表示が読める。<small class="credit">写真: kate fisher／CC BY 2.0（切り抜き）（<a href="https://commons.wikimedia.org/wiki/File:The_xx_foot_pedal_during_performance_at_Brighton_Komedia_in_March_2010_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><p>内蔵チューナー。踏むと自動でミュートされる機種が多く、ステージ上でも音を出さずにチューニングできる。</p><strong>荷物を減らすならクリップ式。曲間に無音で合わせたいならミュート付きペダル。</strong><p>基準ピッチをバンドで合わせ、他の弦を止めて一音ずつ。合わせた後はミュート解除を忘れずに。</p><a href="#board-tuner">関連ガイド →</a><a href="#pedal-0-3">この項目へのリンク</a></div></details><details id="pedal-0-4"><summary>コンプレッサー・コンプ<span>指弾きの音量差に必要？</span></summary><figure class="photo"><img loading="lazy" data-img="fx_comp" alt="青い BOSS のコンパクトエフェクター CS-3" width="420" height="560"><figcaption><b>コンプレッサー</b> BOSS CS-3<small class="credit">写真: Kuriosatempel（撮影 Johan Rosén）／CC BY-SA 4.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_CS-3_Compression_Sustainer.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><p>音の粒を揃え、弱い音を持ち上げる。かけっぱなしにして常に薄く使うベーシストも多い。かけすぎると音の強弱がなくなる。</p><strong>強い音の飛び出しを抑える。弱い音が抜けるときは、先に左右の指の当たり方を確認。</strong><p>Thresholdは効き始め、Ratioは圧縮の強さ。Attackを遅くすると出だしが残りやすい。Releaseは戻る速さ。強く弾いた時だけ少し効かせ、次の音が引っ込むなら戻りを速くする。</p><a href="#board-comp">関連ガイド →</a><a href="#pedal-0-4">この項目へのリンク</a></div></details><details id="pedal-0-5"><summary>プリアンプとDI<span>どちらもPAに送れる？</span></summary><figure class="photo sm"><img loading="lazy" data-img="sans" alt="黒い本体に黄色い文字の SansAmp Bass Driver DI。つまみが6つ並んでいる" width="640" height="491"><figcaption>SansAmp Bass Driver DI。通称サンズ。<small class="credit">写真: 6SN7／CC BY 2.0（<a href="https://commons.wikimedia.org/wiki/File:Tech_21_SansAmp_Bass_Driver_DI.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><p>音色の土台を作る、帯域を整える機能。DI出力を内蔵している機種も多く、ライン録音やPAへの音質にも関わる。</p><strong>プリアンプは音色やレベルを整える。DIは楽器の信号をミキサーへ送りやすくする。両方入った製品もある。</strong><p>会場のDIを使うなら、持参したプリアンプの出力をどこに入れるかPAと相談。XLRの有無と出力仕様を確認する。</p><a href="#pa">関連ガイド →</a><a href="#pedal-0-5">この項目へのリンク</a></div></details><details id="pedal-0-6"><summary>オーバードライブ・歪み<span>サビで踏むと音が細いのは？</span></summary><figure class="photo"><img loading="lazy" data-img="fx_od" alt="黄色い BOSS のコンパクトエフェクター ODB-3" width="391" height="560"><figcaption><b>オーバードライブ</b> BOSS ODB-3<small class="credit">写真: Roadside guitars／CC BY-SA 2.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_ODB-3_Bass_overdrive_pedal.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><p>音を歪ませる。ベースでは原音に薄く混ぜて存在感やザラつきを足す使い方が定番。かけすぎると輪郭がぼやける。</p><strong>歪みで倍音が増える一方、原音の芯が目立たなくなることがある。</strong><p>Driveを控えめに。Blendで原音を戻し、Levelでオンとオフの聞こえる大きさをそろえる。最後にドラムと合わせる。</p><a href="#board-pre">関連ガイド →</a><a href="#pedal-0-6">この項目へのリンク</a></div></details><details id="pedal-0-7"><summary>ファズ<span>激しく歪ませても音程を残すには？</span></summary><div class="tips"><strong>音の角がつぶれてザラッとした持続音になる。リフの一部から使う。</strong><p>Fuzzを下げ、原音を混ぜる。休符で音が残るなら両手のミュートを確認。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-7">この項目へのリンク</a></div></details><details id="pedal-0-8"><summary>EQ・イコライザー<span>ベースが埋もれるときは？</span></summary><div class="tips"><strong>低音を増やす前に中域を試す。音程が聞こえる位置を探す。</strong><p>伴奏ありで800 Hz付近を少し上げ、戻して比較。こもるなら250〜500 Hzを少し引いてみる。</p><a href="#lab">音で試す →</a><a href="#pedal-0-8">この項目へのリンク</a></div></details><details id="pedal-0-9"><summary>ブースター<span>踏んでも音量が上がらないのは？</span></summary><div class="tips"><strong>歪みの前では後段が飽和して、音量より歪みが増えることがある。</strong><p>ソロで前に出たいなら歪みの後ろに置いて小さく上げる。PAにも変化が届くかリハで確認。</p><a href="#board-boost">関連ガイド →</a><a href="#pedal-0-9">この項目へのリンク</a></div></details><details id="pedal-0-10"><summary>オクターバー<span>低い音が途切れるのは？</span></summary><figure class="photo"><img loading="lazy" data-img="fx_oct" alt="茶色い BOSS のコンパクトエフェクター OC-3" width="420" height="560"><figcaption><b>オクターバー</b> BOSS OC-3<small class="credit">写真: Kuriosatempel／CC BY-SA 4.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_OC-3_Super_Octave.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><p>弾いた音の1オクターブ下や上を重ねる。シンセベースのような音や、迫力を足したいフレーズで使う。</p><strong>音程を読み取って下の音を足すタイプは、低すぎる音や重なった音が苦手なことがある。</strong><p>高めのポジションで単音を弾き、他の弦を止める。Dryを残してOctを少しずつ足す。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-10">この項目へのリンク</a></div></details><details id="pedal-0-11"><summary>コーラス<span>指弾きに広がりを出すには？</span></summary><figure class="photo"><img loading="lazy" data-img="fx_chorus" alt="水色の BOSS のコンパクトエフェクター CE-2" width="420" height="560"><figcaption><b>コーラス</b> BOSS CE-2<small class="credit">写真: Kuriosatempel（撮影 Johan Rosén）／CC BY-SA 4.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_CE-2_Chorus.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><p>音を揺らして重ねることで、広がりと厚みを出す。バラードやフュージョン系のフレーズで映える。</p><strong>少し揺れる音を重ねる。静かなイントロや長い音で変化を聴き取りやすい。</strong><p>Rateは揺れる速さ、Depthは深さ。浅く遅く始め、低音まで揺れすぎたらMixを下げる。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-11">この項目へのリンク</a></div></details><details id="pedal-0-12"><summary>ワウ・オートワウ<span>弾いてもワウが反応しないのは？</span></summary><div class="tips"><strong>ペダルで動かすのがワウ。弾く強さで動くタイプは入力レベルが重要。</strong><p>Sensitivityを調整し弱音と強音で比較。コンプの前に移すと強弱を伝えやすい。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-12">この項目へのリンク</a></div></details><details id="pedal-0-13"><summary>ディレイ<span>テンポに合わせたい</span></summary><div class="tips"><strong>音を遅らせて繰り返す。休符の多いフレーズで使うと聞き取りやすい。</strong><p>四分音符の時間は60000÷BPMミリ秒。BPM120なら500 ms。Feedbackを低くし、Mixで反復音を小さく足す。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-13">この項目へのリンク</a></div></details><details id="pedal-0-14"><summary>リバーブ<span>低音がぼやけるときは？</span></summary><div class="tips"><strong>残響で奥行きを作る。速いフレーズでは前の音が残りやすい。</strong><p>Decayを短く、Mixを低く。休符が聞き取れるか確認する。</p><a href="#fx">関連ガイド →</a><a href="#pedal-0-14">この項目へのリンク</a></div></details><details id="pedal-0-15"><summary>ノイズゲート<span>伸ばした音まで切れるのは？</span></summary><div class="tips"><strong>小さな信号を抑えるため、設定によっては余韻も消える。演奏中のノイズは別途原因を探す。</strong><p>Thresholdを下げて弱い音を確認。Releaseがあれば少し長めに。ケーブルや電源も一つずつ切り分ける。</p><a href="#check">診断を開く →</a><a href="#pedal-0-15">この項目へのリンク</a></div></details><details id="pedal-0-16"><summary>ベースシンセ<span>電子音っぽいリフを作りたい</span></summary><div class="tips"><strong>弦の音を合成音のように加工する。低音を支えるなら原音も残す。</strong><p>まず単音で弾き、Filterで明るさを変える。発音が乱れたら他の弦の共振を止める。</p><a href="#digital">関連ガイド →</a><a href="#pedal-0-16">この項目へのリンク</a></div></details><details id="pedal-0-17"><summary>ルーパー<span>1人で音を重ねて練習したい</span></summary><figure class="photo"><img loading="lazy" data-img="fx_loop" alt="赤い BOSS のコンパクトエフェクター RC-1" width="420" height="560"><figcaption><b>ルーパー</b> BOSS RC-1<small class="credit">写真: Kuriosatempel（撮影 Johan Rosén）／CC BY-SA 4.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_RC-1_Loop_Station.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><div class="tips"><p>弾いたフレーズを録音して重ねる機能。練習や一人での作曲、ライブでの一発芸的な使い方もされる。</p><a href="#pedal-0-17">この項目へのリンク</a></div></details><details id="pedal-0-18"><summary>つまみの読み方<span>Drive・Blend・Level は何を変える？</span></summary><div class="tips"><div class="knobs"><span><i style="--turn:-60deg"></i>Drive<br>10時</span><span><i style="--turn:0deg"></i>Blend<br>12時</span><span><i style="--turn:-30deg"></i>Level<br>11時</span></div><p style="margin-top:12px">Drive で歪みの量、Blend で原音との割合、Level で最後の音量を決める。名前は機種で変わり、BOSS ODB-3 では原音との割合が BALANCE。実機では出力を絞って始める。</p><a href="#sound">つまみを動かして聴く →</a><a href="#pedal-0-18">この項目へのリンク</a></div></details></div><div class="pSet"><h2>機種別ガイド</h2><details id="pedal-1-0"><summary>SansAmp Bass Driver DI V2・サンズ<span>ロックの歪みと芯を両立したい</span></summary><div class="tips"><strong>Driveを控え、Blendで加工音を足す。低音が膨らむならBassを戻してからMidを調整。旧型とつまみが違うので型番を確認。</strong><p>最初の設定：Drive低め・Blend半分<br>比べるところ：M80と比べて原音の残り方を聴く</p><a href="https://www.tech21nyc.com/products/sansamp-2/bassdriver-di/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-0">この項目へのリンク</a></div></details><details id="pedal-1-1"><summary>MXR M80 Bass D.I.+<span>クリーンと歪みを踏み分けたい</span></summary><div class="tips"><strong>まずクリーンでEQを決める。次にDistortionを入れ、Blendで原音を残しながら両チャンネルの音量を合わせる。</strong><p>最初の設定：Colorオフ・歪みオフ<br>比べるところ：2チャンネルの音量をそろえる</p><a href="https://www.jimdunlop.com/content/manuals/M80.pdf#page=2" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-1">この項目へのリンク</a></div></details><details id="pedal-1-2"><summary>Darkglass Microtubes B7K<span>硬いアタックと歪みを重ねたい</span></summary><div class="tips"><strong>Driveで粗さを作ってからBlendでクリーンを戻す。低い弦を伸ばし、歪みの中に音程が残るか確認。</strong><p>最初の設定：Drive低め・Blend半分<br>比べるところ：4弦の音程とアタックを両方聴く</p><a href="https://www.darkglass.com/pages/microtubes-b7k-manual" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-2">この項目へのリンク</a></div></details><details id="pedal-1-3"><summary>EBS MultiComp<span>つまみを少なくして始めたい</span></summary><div class="tips"><strong>Compを弱めから上げてGainで音量を合わせる。マルチバンドでは低い弦を強く弾いた直後の高音を比較。</strong><p>最初の設定：Comp弱め<br>比べるところ：指弾きから強い打音に移る</p><a href="https://ebssweden.com/pedals/multicomp/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-3">この項目へのリンク</a></div></details><details id="pedal-1-4"><summary>MXR M87 Bass Compressor<span>圧縮のタイミングを自分で決めたい</span></summary><div class="tips"><strong>Ratioを低めにしてInputを調整。メーターが強い音に反応したらAttackを変え、出だしを比較。Outputで音量を戻す。</strong><p>最初の設定：4:1・Input低め<br>比べるところ：メーターと出だしを比較</p><a href="https://www.jimdunlop.com/mxr-bass-compressor/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-4">この項目へのリンク</a></div></details><details id="pedal-1-5"><summary>BOSS BC-1X Bass Comp<span>複数の帯域を自動処理しつつ効きを調整したい</span></summary><div class="tips"><strong>ThresholdとRatioで圧縮量を決め、Releaseで余韻を調整。スラップと指弾きの両方でメーターを確認。</strong><p>最初の設定：Ratio低め・Threshold高め<br>比べるところ：しきい値を下げて余韻を確認</p><a href="https://www.boss.info/global/products/BC-1X/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-5">この項目へのリンク</a></div></details><details id="pedal-1-6"><summary>ZOOM MS-60B 旧型<span>中古で探すときの確認点は？</span></summary><div class="tips"><strong>型番末尾の＋を確認。目当てのエフェクトが旧型にあるか一覧で調べ、ライブ中の切り替え手順を試す。</strong><p>最初の設定：単体のEQのみ<br>比べるところ：足元での呼び出しを試す</p><a href="https://zoomcorp.com/ja/jp/multi-effects/multistomp-pedals/ms-60b/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-6">この項目へのリンク</a></div></details><details id="pedal-1-7"><summary>ZOOM MS-60B+ プラス<span>小さなボードに音色を追加したい</span></summary><div class="tips"><strong>まずプリアンプ一つのパッチを作り、次に曲専用の効果を足す。旧型と同じ操作やデータ互換を前提にしない。</strong><p>最初の設定：プリアンプのみ<br>比べるところ：歪みの有無を2音色で保存</p><a href="https://zoomcorp.com/ja/jp/multi-effects/multistomp-pedals/ms-60b-plus/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-7">この項目へのリンク</a></div></details><details id="pedal-1-8"><summary>ZOOM B1 FOUR<span>自宅でリズム練習もしたい</span></summary><div class="tips"><strong>RHYTHMで遅めのテンポを選び、同じリフをクリーンと加工音で録り比べる。録音にはスマホなどを使う。</strong><p>最初の設定：クリーン＋リズム<br>比べるところ：テンポを落として音の長さを確認</p><a href="https://zoomcorp.com/media/documents/J_B1FOUR_QuickGuide.pdf#page=8" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-8">この項目へのリンク</a></div></details><details id="pedal-1-9"><summary>ZOOM B2 FOUR<span>DIの音色の違いを試したい</span></summary><div class="tips"><strong>DIモデリングを切り替える間はほかの設定を固定。録音で比較し、低音の長さと弾き始めを聴く。</strong><p>最初の設定：DIモデル一つ<br>比べるところ：同じ音量でモデルを変更</p><a href="https://zoomcorp.com/ja/jp/multi-effects/bass-effects/b2-four/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-9">この項目へのリンク</a></div></details><details id="pedal-1-10"><summary>BOSS GT-1B<span>足元で音色を連続的に変えたい</span></summary><div class="tips"><strong>ペダルに音量などを割り当てる。曲順にパッチを並べて、切り替えた直後の音量も確認。</strong><p>最初の設定：音量ペダルを設定<br>比べるところ：最大位置で他の曲と音量を合わせる</p><a href="https://www.boss.info/jp/products/gt-1b/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-10">この項目へのリンク</a></div></details><details id="pedal-1-11"><summary>Line 6 HX Stomp<span>アンプやキャビまで含めて音を組みたい</span></summary><div class="tips"><strong>空のプリセットから一つずつブロックを追加。PA直送と部室アンプ用を分け、キャビのシミュレーション有無を比較。</strong><p>最初の設定：アンプ一つ<br>比べるところ：キャビの有無を出力先別に比較</p><a href="https://line6.jp/hx-stomp/index.html" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-1-11">この項目へのリンク</a></div></details></div><div class="pSet"><h2>配線・電源と実践</h2><details id="pedal-2-0"><summary>接続順・配線<span>どの順番でつなげばいい？</span></summary><div class="tips"><strong>一例はベース → チューナー → コンプ → 歪み → コーラス → ディレイ → アンプのINPUT。</strong><p>最初は直結で音を確認。前の機器のOUTPUTから次のINPUTへ一台ずつ追加する。歪みの後で音を整えたいならプリアンプを歪みの後へ。</p><a href="#fx">関連ガイド →</a><a href="#pedal-2-0">この項目へのリンク</a></div></details><details id="pedal-2-1"><summary>電源・9V・12V・18V<span>同じ形のアダプターなら使える？</span></summary><div class="tips"><strong>端子が入るだけでは判断できない。指定のAC/DC、電圧、極性、プラグ寸法をすべて合わせる。</strong><p>9V DC専用に12V・18Vや9V ACをつながない。センターマイナスかプラスかも確認。不明なら接続せず、指定電源を使う。</p><a href="#board-rest">関連ガイド →</a><a href="https://www.truetone.com/FAQ/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-2-1">この項目へのリンク</a></div></details><details id="pedal-2-2"><summary>消費電流・mA<span>何台までつなげる？</span></summary><div class="tips"><strong>同じ出力を分岐する場合は、分岐対応を確認し、各機器の必要電流を合計。各出力の上限と電源全体の上限を両方確認する。</strong><p>例：80 mA＋120 mA＋250 mA＝450 mA。300 mAの出力では不足。500 mAなら電流条件は満たす。電圧・極性は別に確認。</p><a href="#board-rest">関連ガイド →</a><a href="https://www.truetone.com/FAQ/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-2-2">この項目へのリンク</a></div></details><details id="pedal-2-3"><summary>アイソレート・ノイズ<span>パワーサプライは最初から必要？</span></summary><div class="tips"><strong>一台なら指定アダプターや対応電池でも始められる。複数台で電源を共有してノイズが増えるなら、出力が電気的に独立した電源が候補。</strong><p>一台ずつ指定電源で試し、どの組み合わせでノイズが増えるか確認。出力端子の数だけでは独立しているか分からない。</p><a href="#check">診断を開く →</a><a href="https://www.truetone.com/FAQ/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-2-3">この項目へのリンク</a></div></details><details id="pedal-2-4"><summary>ボードのサイズ・パッチケーブル<span>買ったのに入らないのを防ぐには？</span></summary><div class="tips"><strong>机に実寸の枠を作る。本体の外寸に加えて横のプラグ、上の電源端子、踏む足の幅も確保。</strong><p>固定前に全配線して踏み替える。短いケーブルで端子を引っ張らず、ケースのふたがつまみに当たらないか確認。</p><a href="#gear">関連ガイド →</a><a href="https://www.truetone.com/FAQ/" target="_blank" rel="noopener">メーカー資料 ↗</a><a href="#pedal-2-4">この項目へのリンク</a></div></details><details id="pedal-2-5"><summary>予算と優先順位<span>1万・2万・3万・5万・10万円なら？</span></summary><div class="tips"><strong>予算は上限。1万円なら調弦とシールド、2〜3万円なら入門マルチと対応電源を見積もる。</strong><p>5万円なら持ち運びと曲間の切り替えまで考える。10万円以上でも単体ペダルはマルチで不満が残った役割から。価格は購入時に確認する。</p><a href="#board-all">関連ガイド →</a><a href="#pedal-2-5">この項目へのリンク</a></div></details><details id="pedal-2-6"><summary>家とスタジオで音が違う<span>家で作った音がこもるのは？</span></summary><div class="tips"><strong>部屋、再生機器、他の楽器が変わる。自宅用を残し、合奏用の設定を別に保存する。</strong><p>同じリフを一人、ドラムと二人、全員の順で弾く。聞こえなくなる段階を探して一か所ずつ調整。</p><a href="#lab">音で試す →</a><a href="#pedal-2-6">この項目へのリンク</a></div></details><details id="pedal-2-7"><summary>ライブ前の準備<span>DIは持参？ リハで何を弾く？</span></summary><div class="tips"><strong>会場のDIとアンプを事前確認。シールド、予備、チューナー、指定電源、曲順メモを用意。</strong><p>一番大きい音と普段の音を順に出す。音色を変える場所も伝え、足元の返しを確認する。</p><a href="#pa">関連ガイド →</a><a href="#pedal-2-7">この項目へのリンク</a></div></details><details id="pedal-2-8"><summary>弦交換とメンテナンス<span>いつ替える？ ペチペチ鳴るのは？</span></summary><div class="tips"><strong>弦のくすみや手触り、調弦後の音程、欲しい明るさで判断。交換周期は一律ではない。</strong><p>ペチペチ鳴るなら弱く弾いて比較。特定のフレットだけで続く場合は場所を記録し、弦高やネックの状態を楽器店で相談する。</p><a href="#form">関連ガイド →</a><a href="#pedal-2-8">この項目へのリンク</a></div></details><details id="pedal-2-9"><summary>好きなバンドの音作り<span>コピー曲に近づけるには？</span></summary><div class="tips"><strong>まず曲の中からベースが聞き取りやすい数秒を選ぶ。弾き方、音の長さ、明るさ、歪みの順で寄せる。</strong><p>本人の使用機材はインタビューや機材紹介で確認。自分の設定は曲名と小節、アンプ、つまみの写真をセットで残す。</p><a href="#board-research">関連ガイド →</a><a href="#pedal-2-9">この項目へのリンク</a></div></details></div>
 </div></div>
 <style>
 .bplus{margin:24px auto 70px;line-height:1.75;overflow-wrap:anywhere}
@@ -1643,7 +1683,7 @@ window.addEventListener('hashchange',stop);window.addEventListener('pagehide',st
 .bplus article h3{margin:0 0 6px}
 .bplus .chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0}
 .chain b{border:1px solid var(--line);background:var(--bg);padding:5px 9px;border-radius:6px}
-.bplus .knobs{display:flex;justify-content:space-around;background:#18241f;color:white;border-radius:12px;padding:14px 4px;text-align:center;font:13px monospace}
+.bplus .knobs{display:flex;justify-content:space-around;background:#18241f;color:white;border-radius:12px;padding:14px 4px;text-align:center;font:14px var(--body)}
 .knobs i{display:block;width:46px;height:46px;border-radius:50%;border:2px solid #ffd074;margin:0 auto 9px;background:linear-gradient(#ffd074,#ffd074) center top/4px 18px no-repeat;transform:rotate(var(--turn))}
 .bplus [hidden],.rows a[hidden],.group[hidden],#searchnone[hidden]{display:none!important}
 .bplus figure.photo img,#pedals figure.photo img{max-height:240px;object-fit:contain}
@@ -1651,12 +1691,7 @@ window.addEventListener('hashchange',stop);window.addEventListener('pagehide',st
 .bplus .btable td,.bplus .btable th{padding:9px 5px;white-space:normal;overflow-wrap:anywhere}
 .bplus input[type=range]{width:100%;accent-color:var(--accent);padding:0}
 @media(max-width:520px){.rows{grid-template-columns:1fr}.bplus .btable{min-width:0}.bplus h1{font-size:26px}}
-</style><div class="page" data-page="faq" hidden><div class="bplus"><div class="eyebrow">Bass Dojo / Practice</div><h1>ベース初心者の100問</h1><div class="quick"><a href="#home">一覧</a><a href="#pedals">図鑑</a><a href="#compare">機種比較・配線</a><a href="#songs">曲別</a><a href="#care">弦交換</a><a href="#faq">100問</a><a href="#sound">耳トレ</a><a href="#tools">メトロノーム</a></div><input type="search" id="fqSearch" placeholder="例：半音下げ、返し、指弾き" aria-label="100問を検索"><select id="fqCat" aria-label="分野"><option value="all">全分野</option><option value="0">楽器選び</option><option value="1">チューニング</option><option value="2">構えと右手</option><option value="3">左手と練習</option><option value="4">アンプと部室</option><option value="5">エフェクターの操作</option><option value="6">マルチとボード</option><option value="7">自宅練習と録音</option><option value="8">合奏とライブ</option><option value="9">弦と日常の手入れ</option></select> <label class="fqtodo"><input type="checkbox" id="fqTodo">まだの問だけ</label> <span id="fqN" role="status"></span><div class="fqgroup"><h2>楽器選び</h2><details id="ask-1"><summary>4弦と5弦で迷う</summary><p>演奏する曲の最低音を確認。標準の4弦より低い音が頻繁に出るなら5弦を試し、太い弦を止めながら弾けるか確かめる。</p><a href="#bass">関連ガイド →</a></details><details id="ask-2"><summary>プレベとジャズベはどう選ぶ？</summary><p>プレベの太い一音と、ジャズベの前後ピックアップを混ぜた音を同じアンプで比較。ネックの握り心地も比べる。</p><a href="#bass">関連ガイド →</a></details><details id="ask-3"><summary>パッシブとアクティブの見分け方は？</summary><p>型番の仕様で内蔵プリアンプを確認。電池があっても切り替え式があるので、スイッチの役割も調べる。</p><a href="#bass">関連ガイド →</a></details><details id="ask-4"><summary>高いベースの方が弾きやすい？</summary><p>同じフレーズを低い位置と高い位置で弾き、押さえる力や音量差を比較。弦高の調整でも印象は変わる。</p><a href="#bass">関連ガイド →</a></details><details id="ask-5"><summary>ショートスケールは手が小さい人向け？</summary><p>フレット間隔が狭い。立って1フレットに届くか、弦の張りが好みかをレギュラーサイズと比べる。</p><a href="#bass">関連ガイド →</a></details><details id="ask-6"><summary>中古品はどこを見る？</summary><p>全フレットを一音ずつ鳴らし、ジャックやつまみのガリ、ペグの動き、修理歴と返品条件を確認。</p><a href="#bass">関連ガイド →</a></details><details id="ask-7"><summary>試奏で何を弾けばいい？</summary><p>開放弦、よく弾くリフ、12フレット付近のロングトーンの順。比較する間は同じアンプ設定を使う。</p><a href="#bass">関連ガイド →</a></details><details id="ask-8"><summary>重さは何kgまで？</summary><p>数字だけでは決めにくい。普段のストラップで立ち、左手でヘッドを支え続けずに弾けるかを見る。</p><a href="#bass">関連ガイド →</a></details><details id="ask-9"><summary>最初に付属品をそろえるなら？</summary><p>ケース、調弦手段、シールド、立奏用ストラップから。自宅の音出し方法と部室で借りられる物も確認。</p><a href="#bass">関連ガイド →</a></details><details id="ask-10"><summary>借り物のベースで触ってよい場所は？</summary><p>つまみの初期位置を撮り、持ち主と確認。ネジや弦、ストラップピンを変える前は必ず相談する。</p><a href="#bass">関連ガイド →</a></details></div><div class="fqgroup"><h2>チューニング</h2><details id="ask-11"><summary>開放弦の音名は？</summary><p>標準4弦は太い方からE・A・D・G。一般的な低音側5弦なら一番太い弦にBが加わる。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-12"><summary>何Hzに合わせる？</summary><p>基準音Aを440 Hzにするのがよくある出発点。鍵盤やバンドに指定があれば全員で合わせる。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-13"><summary>チューナーの針が左にあるときは？</summary><p>表示に♭やマイナスが出れば低い。目的の音名も確認し、ペグを少しずつ回す。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-14"><summary>針がふらつくのは？</summary><p>他の弦を止め、強く叩かず一音だけ鳴らす。弾いた瞬間から少し待って安定した表示を読む。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-15"><summary>低いEを拾わないときは？</summary><p>ベース対応モードと電池を確認。12フレットの真上で軽く触れてハーモニクスを鳴らし、同じ音名で確認。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-16"><summary>半音下げの音名は？</summary><p>太い方からE♭・A♭・D♭・G♭。クロマチック表示ではD♯・G♯・C♯・F♯と出ることもある。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-17"><summary>ドロップDと全音下げの違いは？</summary><p>ドロップDは4弦だけDにしてD・A・D・G。全音下げは全部を下げてD・G・C・F。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-18"><summary>曲間に無音で調弦するには？</summary><p>ミュート出力のチューナーを使い、リハで客席側も消えるか確認。DIが前にあると信号が残る場合がある。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-19"><summary>開放は合うのに高い位置でずれる</summary><p>12フレットの実音とハーモニクスを比較。押しすぎを直してもずれるならオクターブ調整を相談する。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-20"><summary>新しい弦がすぐ狂うのは？</summary><p>巻きやブリッジの収まりを確認し、少し弾いて再調弦。繰り返し大幅にずれる弦は巻き方を見直す。</p><a href="#board-tuner">関連ガイド →</a></details></div><div class="fqgroup"><h2>構えと右手</h2><details id="ask-21"><summary>座るときはどこに載せる？</summary><p>右利きならまず右太ももに置く。左手を離してもネックが大きく落ちない位置を探す。</p><a href="#form">関連ガイド →</a></details><details id="ask-22"><summary>立つと急に弾きにくい</summary><p>座った姿勢でストラップのたるみを取る。立ち上がったときの手首と1フレットへの距離を比べる。</p><a href="#form">関連ガイド →</a></details><details id="ask-23"><summary>ネックが下がるのは？</summary><p>滑りにくい幅広のストラップを試す。肩で支えやすい位置にボディを少し移動する。</p><a href="#form">関連ガイド →</a></details><details id="ask-24"><summary>右手の親指はどこに置く？</summary><p>まずピックアップに置き、高い弦に移るときは弾き終えた太い弦に移して消音にも使う。</p><a href="#form">関連ガイド →</a></details><details id="ask-25"><summary>人差し指と中指で音が違う</summary><p>一本の弦で交互に弾き、触れる深さと抜ける方向を合わせる。録音して強い方だけ軽くする。</p><a href="#form">関連ガイド →</a></details><details id="ask-26"><summary>弦移動で余計な音がする</summary><p>低音側を右手、高音側を左手の余った指で止める。二弦だけを往復して鳴り残りを探す。</p><a href="#form">関連ガイド →</a></details><details id="ask-27"><summary>ピック弾きは初心者っぽい？</summary><p>奏法は曲で選ぶ。輪郭が必要な8分音符をピックと指で録り、ドラムに合う方を使う。</p><a href="#form">関連ガイド →</a></details><details id="ask-28"><summary>ピックが引っかかる</summary><p>先端を短く出し、弦の奥まで入れない。まず小さな振り幅で開放弦を往復する。</p><a href="#form">関連ガイド →</a></details><details id="ask-29"><summary>ブリッジ寄りで弾くとどうなる？</summary><p>弦が動きにくく輪郭が出やすい。ネック寄りと同じ音量になるよう力を調整して比較。</p><a href="#form">関連ガイド →</a></details><details id="ask-30"><summary>ゴーストノートはどう出す？</summary><p>左手の複数の指で軽く触れ、フレットまで押し込まず弾く。音程が残るなら触れる位置をずらす。</p><a href="#form">関連ガイド →</a></details></div><div class="fqgroup"><h2>左手と練習</h2><details id="ask-31"><summary>どこを押さえるとビビりにくい？</summary><p>鳴らすフレットの金属のすぐ手前に指を置く。音が濁らない最小限まで力を抜く。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-32"><summary>指が届かないときは？</summary><p>低い位置で無理に4フレットを覆わず、手ごと小さく移動する。3フレットを人差し指・中指・小指で試す。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-33"><summary>親指で握り込んでしまう</summary><p>一音伸ばしながら親指の力を少し抜き、音が保てる指の位置へ移動する。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-34"><summary>スライドのキュッという音を減らすには？</summary><p>音を切って移動するときだけ押弦をゆるめ、右手でも消音。音をつなぐスライドと区別する。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-35"><summary>ハンマリングが小さい</summary><p>次のフレットのすぐ手前に指先を落とす。まず隣のフレットで普通に弾いた音と比べる。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-36"><summary>プリングで隣の弦が鳴る</summary><p>先に低い方の指を押さえ、引く幅を小さくする。隣の弦をほかの指で止める。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-37"><summary>速い8分が走ってしまう</summary><p>メトロノームを遅くし、1拍の中の二音を均等に。録音でクリックより前に出る場所を見つける。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-38"><summary>一日10分なら何をする？</summary><p>調弦1分、消音2分、苦手な2小節5分、通して録音2分。翌日は録音の気になる場所から。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-39"><summary>TAB譜の0や数字は？</summary><p>0は開放、数字はフレット。一般的な4弦譜では下の線が太い4弦。リズムは原曲や音符でも確認。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-40"><summary>一曲を最後まで覚えられない</summary><p>イントロ、A、B、サビの順番と繰り返し回数を紙に書く。区切りの前後二小節をつなぐ練習をする。</p><a href="#roadmap">関連ガイド →</a></details></div><div class="fqgroup"><h2>アンプと部室</h2><details id="ask-41"><summary>GAINとMASTERの違いは？</summary><p>GAINは主に入力側、MASTERは全体の出力側。出力を絞った状態で入力を決め、最後に聞こえる大きさへ。</p><a href="#club">関連ガイド →</a></details><details id="ask-42"><summary>EQの真ん中は必ずフラット？</summary><p>機種による。説明書の基準位置と音色スイッチを確認し、そこから一つだけ動かす。</p><a href="#club">関連ガイド →</a></details><details id="ask-43"><summary>ACTIVEとPASSIVEのどちらに挿す？</summary><p>機種の表示と説明書に従う。入力が大きく割れるときは減衰付き入力やPADの有無を確認する。</p><a href="#club">関連ガイド →</a></details><details id="ask-44"><summary>PADを押すと小さくなるのは？</summary><p>強すぎる入力を弱める機能。オンとオフを試す前に出力を下げ、歪みが減るか確認する。</p><a href="#club">関連ガイド →</a></details><details id="ask-45"><summary>ヘッドとキャビの違いは？</summary><p>ヘッドが信号を増幅し、キャビのスピーカーが空気を振動させる。一体型はコンボ。</p><a href="#club">関連ガイド →</a></details><details id="ask-46"><summary>キャビに普通のシールドを使える？</summary><p>ヘッドのスピーカー出力には適合するスピーカーケーブルを使う。端子が同じでも楽器用は使わない。</p><a href="#club">関連ガイド →</a></details><details id="ask-47"><summary>アンプの前だけ低音が聞こえない</summary><p>近すぎる位置から数歩離れて比較。部屋の場所で変わるので、離れたメンバーにも確認する。</p><a href="#club">関連ガイド →</a></details><details id="ask-48"><summary>つまみが多すぎて戻せない</summary><p>許可を得て最初の設定を写真に残す。変更は一個ずつ。部室を出る前に決められた状態に戻す。</p><a href="#club">関連ガイド →</a></details><details id="ask-49"><summary>RH450で突然無音になった</summary><p>MUTE表示、ヘッドホンの挿し忘れ、入力までの経路を確認。音量を下げてから解除する。</p><a href="#club">関連ガイド →</a></details><details id="ask-50"><summary>SVT-3 PROのFREQUENCYは何を変える？</summary><p>MIDRANGEが効く周波数を選ぶ。中域を少し上げ、同じリフで位置を切り替える。</p><a href="#club">関連ガイド →</a></details></div><div class="fqgroup"><h2>エフェクターの操作</h2><details id="ask-51"><summary>バイパスって何？</summary><p>効果を外した状態。まずバイパスの音を覚え、オンにしたときの音量と音色を別々に比べる。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-52"><summary>LevelとDriveはどちらから？</summary><p>出力を控えめにしてDriveで歪みを決め、最後にLevelでバイパスと音量を合わせる。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-53"><summary>MixとBlendは同じ？</summary><p>原音と加工音の割合に使われる名前。機種により片側だけ増える場合もあるので説明書と両端の音で確認。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-54"><summary>ユニティゲインって何？</summary><p>入出力のレベルが同じ状態。練習では同じリフでオンとオフの音量差が目立たない位置を探す。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-55"><summary>コンプでノイズが増えた</summary><p>出力を上げすぎていないか確認。圧縮を弱め、前段の歪みを一度外して無音時の変化を比べる。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-56"><summary>コンプと歪みはどちらが先？</summary><p>歪みの量を安定させるならコンプを先に。弾き方で歪ませたいなら歪みを先にして比較する。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-57"><summary>オクターバーはどこにつなぐ？</summary><p>まず歪みや空間系の前で試す。単音のまま入力すると音程を拾いやすい。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-58"><summary>エフェクトを重ねたら音が遠い</summary><p>全て外し、リバーブとディレイを最後に少量ずつ戻す。音の出だしが聞こえるMixを探す。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-59"><summary>曲の途中で踏み間違える</summary><p>本番と同じ靴で、前の小節から踏む練習をする。よく使うスイッチを手前に置く。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-60"><summary>ペダルのつまみが運搬中に動く</summary><p>曲ごとに真上から写真を残す。ケースのふたやケーブルが押していないか閉じる前に確認する。</p><a href="#pedals">関連ガイド →</a></details></div><div class="fqgroup"><h2>マルチとボード</h2><details id="ask-61"><summary>パッチとバンクって何？</summary><p>一つの音作りを保存したものがパッチ。複数のパッチをまとめて呼び出す単位がバンク。</p><a href="#board">関連ガイド →</a></details><details id="ask-62"><summary>プリセットを変えたら音量が跳ねた</summary><p>出力を下げ、実際に使う全パッチを同じリフで比較。パッチごとの最終音量を調整し保存する。</p><a href="#board">関連ガイド →</a></details><details id="ask-63"><summary>保存したはずの音が消える</summary><p>機種の保存方式を確認し、別のパッチへ移動して戻る。上書き前には元の音を別枠へ複製する。</p><a href="#board">関連ガイド →</a></details><details id="ask-64"><summary>キャビシミュは常にオン？</summary><p>ヘッドホンやPA直送ではオンから試し、実キャビ経由ではオフとも比較。出力先別に保存する。</p><a href="#board">関連ガイド →</a></details><details id="ask-65"><summary>マルチの後に単体ペダルを足せる？</summary><p>出力と入力のレベルが合うか確認。後から全体を調整したいならEQを最後に置いてみる。</p><a href="#board">関連ガイド →</a></details><details id="ask-66"><summary>ステレオ出力を一本だけ使うなら？</summary><p>L/MONOなどモノ接続用の端子を説明書で確認。左右に振る効果は実際の一本接続で聴き直す。</p><a href="#board">関連ガイド →</a></details><details id="ask-67"><summary>電池がすぐ減るのはなぜ？</summary><p>入力プラグで通電する機種がある。使い終わったら説明書に従って抜き、長期保管は電池を外す。</p><a href="#board">関連ガイド →</a></details><details id="ask-68"><summary>電源ケーブルと音声ケーブルはどう見分ける？</summary><p>DC INや電圧表示は電源側、INPUTとOUTPUTは音声側。端子名を見て両端に目印を付ける。</p><a href="#board">関連ガイド →</a></details><details id="ask-69"><summary>パッチケーブルはL字がいい？</summary><p>省スペースだが隣の端子をふさぐことがある。差し込み方向とプラグの幅を実測する。</p><a href="#board">関連ガイド →</a></details><details id="ask-70"><summary>ボードを固定する前にすることは？</summary><p>全ケーブルを挿し、踏み替えと収納を試す。電池交換口・通気口・型番表示をふさがないようにする。</p><a href="#board">関連ガイド →</a></details></div><div class="fqgroup"><h2>自宅練習と録音</h2><details id="ask-71"><summary>家でアンプなしで練習できる？</summary><p>ヘッドホン対応マルチやベース用ヘッドホンアンプを使う。生音だけでは消音ミスを見落としやすい。</p><a href="#video">関連ガイド →</a></details><details id="ask-72"><summary>ヘッドホンはどこに挿す？</summary><p>PHONESなど専用端子を使い音量は最小から。スピーカー出力には接続しない。</p><a href="#video">関連ガイド →</a></details><details id="ask-73"><summary>スマホの曲と一緒に弾くには？</summary><p>AUX IN付き機材なら対応ケーブルで伴奏を入力。まず伴奏を小さくし、自分の音が聞こえる位置まで上げる。</p><a href="#video">関連ガイド →</a></details><details id="ask-74"><summary>Bluetoothで弾くと遅れる</summary><p>演奏のモニターには有線を試す。映像や伴奏の遅れと、自分の音が返る遅れを分けて確認する。</p><a href="#video">関連ガイド →</a></details><details id="ask-75"><summary>PCにベースを録るには？</summary><p>楽器入力のあるオーディオインターフェースを使い、録音ソフトでその入力を選ぶ。強い音でも赤くならないよう調整。</p><a href="#video">関連ガイド →</a></details><details id="ask-76"><summary>録音だけ音が割れる</summary><p>一番強い部分を弾き、録音入力のピークを確認。再生側の音量を下げても直らなければ入力を下げて再録する。</p><a href="#video">関連ガイド →</a></details><details id="ask-77"><summary>録音で左右片方しか鳴らない</summary><p>一本の楽器入力ならモノラルトラックを選び、パンを中央に。ステレオ入力の片側だけを録っていないか確認。</p><a href="#video">関連ガイド →</a></details><details id="ask-78"><summary>モニター音が二重になる</summary><p>機器の直接モニターと録音ソフトのモニターが両方有効なら片方を切る。</p><a href="#video">関連ガイド →</a></details><details id="ask-79"><summary>動画と音を合わせるには？</summary><p>最初に手を叩き、映像の瞬間と録音波形の山を合わせる。最後のフレーズでもずれを確認。</p><a href="#video">関連ガイド →</a></details><details id="ask-80"><summary>録音して何を聴けばいい？</summary><p>一回目はタイミング、二回目は音の長さ、三回目は休符。次の練習で直す点を一つ選ぶ。</p><a href="#video">関連ガイド →</a></details></div><div class="fqgroup"><h2>合奏とライブ</h2><details id="ask-81"><summary>スタジオに何を持っていく？</summary><p>本体、ストラップ、シールドと予備、調弦手段、電源、譜面、曲順。アンプの有無は予約時に確認。</p><a href="#pa">関連ガイド →</a></details><details id="ask-82"><summary>サウンドチェックで何を弾く？</summary><p>普段の音と最も大きい音を短く弾く。低い音、よく使う高音、歪みの切り替えも伝える。</p><a href="#pa">関連ガイド →</a></details><details id="ask-83"><summary>返しとは何？</summary><p>演奏者がステージで聴くためのモニター。客席の音とは別なので、自分の位置と必要な楽器を伝える。</p><a href="#pa">関連ガイド →</a></details><details id="ask-84"><summary>返しをどう頼む？</summary><p>「下手のベースです。足元にキックを少しください」のように位置・楽器・量を一つずつ伝える。</p><a href="#pa">関連ガイド →</a></details><details id="ask-85"><summary>アンプを上げても客席が変わらない</summary><p>アンプより前のDIでPAへ送っていれば別経路。客席側はPA担当に確認する。</p><a href="#pa">関連ガイド →</a></details><details id="ask-86"><summary>キックとベースが重なる</summary><p>キックの直後に低音が残りすぎていないか録音。まず音の長さを変え、それでも濁るなら低域を少し引く。</p><a href="#pa">関連ガイド →</a></details><details id="ask-87"><summary>ギターが入ると音程が消える</summary><p>ギターと二人だけで弾き、中域を少し動かす。お互いの低音の量と音域の重なりも相談する。</p><a href="#pa">関連ガイド →</a></details><details id="ask-88"><summary>本番中に音が消えたら？</summary><p>PAへ合図し、ミュートと足元の電源を確認。配線変更前は消音し、事前に試した直結経路へ戻す。</p><a href="#pa">関連ガイド →</a></details><details id="ask-89"><summary>転換を早くするには？</summary><p>ボードを配線済みにして、入力と出力を色分け。前のバンドの撤収を待ち、スタッフの指示で設置する。</p><a href="#pa">関連ガイド →</a></details><details id="ask-90"><summary>終演後に何を確認する？</summary><p>PAと消音を確認してから自分のケーブルを回収。電源、変換アダプター、譜面、借り物の返却を確認。</p><a href="#pa">関連ガイド →</a></details></div><div class="fqgroup"><h2>弦と日常の手入れ</h2><details id="ask-91"><summary>弦のゲージはどこを見る？</summary><p>パッケージの数字は各弦の太さ。現在のセットを記録し、最初の交換は同じ太さから始める。</p><a href="#care">関連ガイド →</a></details><details id="ask-92"><summary>ロングスケールならどの弦でも合う？</summary><p>裏通しやペグ位置で必要な巻線長が変わる。ボールエンドからナットまでの長さとメーカーの対応表を照合。</p><a href="#care">関連ガイド →</a></details><details id="ask-93"><summary>ラウンドとフラットの違いは？</summary><p>ラウンドは表面の凹凸と明るい倍音、フラットは滑らかな手触りが特徴。同じリフで指の移動音も比べる。</p><a href="#care">関連ガイド →</a></details><details id="ask-94"><summary>弦は何カ月で替える？</summary><p>使用頻度と好みで変わる。さび、傷、調弦後の違和感、必要な明るさが戻らないことを目安にする。</p><a href="#care">関連ガイド →</a></details><details id="ask-95"><summary>弦を全部外していい？</summary><p>慣れないうちは一本ずつ。残った弦を巻き方向やブリッジの通し方の見本にできる。</p><a href="#care">関連ガイド →</a></details><details id="ask-96"><summary>弦高は何mmが正解？</summary><p>測るフレットと調弦をそろえ、メーカーの基準値から比較。弾く強さで必要な高さも変わる。</p><a href="#care">関連ガイド →</a></details><details id="ask-97"><summary>ネックの反りはどう見る？</summary><p>調弦後、同じ弦の最初と最終付近を押さえ、中間のフレットとの隙間を見る。調整値は機種別に確認する。</p><a href="#care">関連ガイド →</a></details><details id="ask-98"><summary>指板にオイルを塗っていい？</summary><p>塗装や材で手入れが異なる。材と仕上げを確認できるまでは柔らかい乾いた布で拭く。</p><a href="#care">関連ガイド →</a></details><details id="ask-99"><summary>ジャックが緩んだら？</summary><p>無理に回すと内部配線をねじることがある。使用を止めて、所有者か楽器店に相談する。</p><a href="#care">関連ガイド →</a></details><details id="ask-100"><summary>練習後はどう保管する？</summary><p>弦とボディの汗を拭き、シールドを外す。直射日光や車内の高温を避け、倒れないケースやスタンドへ。</p><a href="#care">関連ガイド →</a></details></div></div></div><div class="page" data-page="compare" hidden><div class="bplus"><div class="eyebrow">Bass Dojo / Practice</div><h1>機種比較とボードの配線</h1><div class="quick"><a href="#home">一覧</a><a href="#pedals">図鑑</a><a href="#compare">機種比較・配線</a><a href="#songs">曲別</a><a href="#care">弦交換</a><a href="#faq">100問</a><a href="#sound">耳トレ</a><a href="#tools">メトロノーム</a></div><p>まずは音を一つ決めて、オンとオフの音量を合わせる。機種名を押すと図鑑とメーカー資料に移動できる。</p><table class="btable"><thead><tr><th>機種</th><th>最初の設定例</th><th>比較ポイント</th></tr></thead><tbody><tr><td><a href="#pedal-1-0">サンズ V2</a></td><td>Drive低め・Blend半分</td><td>M80と比べて原音の残り方を聴く</td></tr><tr><td><a href="#pedal-1-1">M80</a></td><td>Colorオフ・歪みオフ</td><td>2チャンネルの音量をそろえる</td></tr><tr><td><a href="#pedal-1-2">B7K</a></td><td>Drive低め・Blend半分</td><td>4弦の音程とアタックを両方聴く</td></tr><tr><td><a href="#pedal-1-3">MultiComp</a></td><td>Comp弱め</td><td>指弾きから強い打音に移る</td></tr><tr><td><a href="#pedal-1-4">M87</a></td><td>4:1・Input低め</td><td>メーターと出だしを比較</td></tr><tr><td><a href="#pedal-1-5">BC-1X</a></td><td>Ratio低め・Threshold高め</td><td>しきい値を下げて余韻を確認</td></tr><tr><td><a href="#pedal-1-6">MS-60B</a></td><td>単体のEQのみ</td><td>足元での呼び出しを試す</td></tr><tr><td><a href="#pedal-1-7">MS-60B+</a></td><td>プリアンプのみ</td><td>歪みの有無を2音色で保存</td></tr><tr><td><a href="#pedal-1-8">B1 FOUR</a></td><td>クリーン＋リズム</td><td>テンポを落として音の長さを確認</td></tr><tr><td><a href="#pedal-1-9">B2 FOUR</a></td><td>DIモデル一つ</td><td>同じ音量でモデルを変更</td></tr><tr><td><a href="#pedal-1-10">GT-1B</a></td><td>音量ペダルを設定</td><td>最大位置で他の曲と音量を合わせる</td></tr><tr><td><a href="#pedal-1-11">HX Stomp</a></td><td>アンプ一つ</td><td>キャビの有無を出力先別に比較</td></tr></tbody></table>
-<h2>歪みペダルのつまみを読む</h2><figure class="photo"><img loading="lazy" data-img="fx_od" alt="黄色い BOSS のコンパクトエフェクター ODB-3" width="391" height="560"><figcaption><b>オーバードライブ</b> BOSS ODB-3<small class="credit">写真: Roadside guitars／CC BY-SA 2.0（<a href="https://commons.wikimedia.org/wiki/File:Boss_ODB-3_Bass_overdrive_pedal.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure>
-<div class="knobs"><span><i style="--turn:-60deg"></i>Drive<br>10時</span><span><i style="--turn:0deg"></i>Blend<br>12時</span><span><i style="--turn:-30deg"></i>Level<br>11時</span></div><p>図は一般的な3つの役割を示す例。写真のODB-3では原音と歪みの調整はBALANCE。Driveで歪み、Blendで原音との比率、Levelで最終音量を決める。実機では出力を絞って始める。</p><a href="#sound">つまみを動かして聴く →</a>
-<h2>予算別に見る信号の通り道</h2><p>矢印は音声の向き。予算は手持ち品を使う場合の目安で、実売価格の合計ではない。</p><article><strong>1万円以内</strong><div class="chain"><b>ベース</b> → <b>アンプ</b></div>クリップ式で調弦。まず予備のシールドを確保。</article><article><strong>2万円</strong><div class="chain"><b>ベース</b> → <b>入門マルチ</b> → <b>アンプ</b></div>チューナー内蔵なら一台にまとめる。</article><article><strong>3万円</strong><div class="chain"><b>ベース</b> → <b>マルチ</b> → <b>アンプ</b></div>ケースと指定アダプターも予算に含める。</article><article><strong>5万円</strong><div class="chain"><b>ベース</b> → <b>チューナー</b> → <b>マルチ</b> → <b>アンプ</b></div>無音で調弦してからパッチを切り替える。</article><article><strong>10万円</strong><div class="chain"><b>ベース</b> → <b>チューナー</b> → <b>コンプ</b> → <b>プリアンプ</b> → <b>アンプ</b></div>音量差と音色を別々に調整する。</article><article><strong>15万円以上</strong><div class="chain"><b>ベース</b> → <b>チューナー</b> → <b>コンプ</b> → <b>歪み</b> → <b>コーラス</b> → <b>DI</b></div>DIのTHRUからアンプへ、XLR出力からPAへ。端子の有無を確認。</article>
-<h2>音声と電源は別に配線する</h2><div class="bgrid"><figure class="photo"><img loading="lazy" data-img="pedalboard" alt="板の上にエフェクターが8台ほど並び、短いケーブルでつながれている" width="640" height="427"><figcaption>完成するとこうなる。最初はチューナーとマルチの2台で十分。<small class="credit">写真: Michael Morel from Barcelona, Spain／CC BY 2.0（<a href="https://commons.wikimedia.org/wiki/File:Pedalboard_(995939579).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure><figure class="photo"><img loading="lazy" data-img="psu" alt="まだ何も載っていないエフェクターボードの端にパワーサプライが置かれ、短い電源ケーブルが数本伸びている" width="640" height="476"><figcaption>左の黒い箱がパワーサプライ、右の板がエフェクターボード。<small class="credit">写真: Guitar Chalk（guitarchalk.com）／CC BY 2.0（<a href="https://commons.wikimedia.org/wiki/File:Voodoo_Lab_ISO_5_Power_Supply.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>）</small></figcaption></figure></div>
-<div class="chain"><b>電源の独立出力1</b> → <b>チューナーの電源端子</b></div><div class="chain"><b>電源の独立出力2</b> → <b>コンプの電源端子</b></div><div class="chain"><b>電源の独立出力3</b> → <b>マルチの電源端子</b></div><a href="#pedal-2-1">接続前に電圧・極性を確認 →</a></div></div><div class="page" data-page="songs" hidden><div class="bplus"><div class="eyebrow">Bass Dojo / Practice</div><h1>10曲で試す音作り</h1><div class="quick"><a href="#home">一覧</a><a href="#pedals">図鑑</a><a href="#compare">機種比較・配線</a><a href="#songs">曲別</a><a href="#care">弦交換</a><a href="#faq">100問</a><a href="#sound">耳トレ</a><a href="#tools">メトロノーム</a></div><p>コピー練習用の提案。本人の機材や設定は未確認。ボタンで共通の合成フレーズに3帯域のEQだけを適用する。原曲は流れない。</p><div class="bgrid"><article><small>King Gnu</small><h3>白日</h3><strong>余白と低音の両立</strong><p>指で短く切る音と伸ばす音を分ける。低音を足す前に休符を録音で確認。</p>低・中・高 0 / 2 / 0 dB<br><button data-song="0">このEQを試す →</button></article><article><small>ずっと真夜中でいいのに。</small><h3>秒針を噛む</h3><strong>細かい音の粒</strong><p>指を弦に浅く当て、コンプは強い音にだけ。速い部分で一音ずつ聞こえるか試す。</p>低・中・高 -1 / 3 / 2 dB<br><button data-song="1">このEQを試す →</button></article><article><small>東京事変</small><h3>群青日和</h3><strong>ギターに隠れない芯</strong><p>ブリッジ寄りで弾き、軽く歪ませる。荒れすぎたら原音を増やす。</p>低・中・高 0 / 4 / 1 dB<br><button data-song="2">このEQを試す →</button></article><article><small>ヨルシカ</small><h3>ただ君に晴れ</h3><strong>軽い立ち上がり</strong><p>クリーンで8分音符の終わりをそろえる。弦の擦れが気になれば高域を戻す。</p>低・中・高 -1 / 2 / 2 dB<br><button data-song="3">このEQを試す →</button></article><article><small>Mrs. GREEN APPLE</small><h3>青と夏</h3><strong>サビで音程を残す</strong><p>低い音を長くしすぎず、ドラムに合わせる。中域の有無を聴き比べる。</p>低・中・高 0 / 3 / 1 dB<br><button data-song="4">このEQを試す →</button></article><article><small>ONE OK ROCK</small><h3>完全感覚Dreamer</h3><strong>歪みの中の輪郭</strong><p>ピックで均等に刻む。歪みは原音半分から試し、キックの頭を残す。</p>低・中・高 1 / 3 / 2 dB<br><button data-song="5">このEQを試す →</button></article><article><small>マキシマム ザ ホルモン</small><h3>恋のメガラバ</h3><strong>打音と低音の対比</strong><p>強い打音で入力が割れないか確認。低音が薄ければ歪みを減らす。</p>低・中・高 3 / -2 / 3 dB<br><button data-song="6">このEQを試す →</button></article><article><small>結束バンド</small><h3>青春コンプレックス</h3><strong>リフの切れ</strong><p>休符で両手を使って消音。歪みを少し足し、低い弦の音程が残るか確認。</p>低・中・高 0 / 3 / 3 dB<br><button data-song="7">このEQを試す →</button></article><article><small>RADWIMPS</small><h3>前前前世</h3><strong>速いフレーズの明瞭さ</strong><p>クリーンから始め、伸ばしすぎた音を短く。中域を足して小さい音を聴く。</p>低・中・高 -1 / 3 / 1 dB<br><button data-song="8">このEQを試す →</button></article><article><small>BUMP OF CHICKEN</small><h3>天体観測</h3><strong>歌を支える太さ</strong><p>指弾きとピックを録り比べ、ギターとぶつからない長さを選ぶ。</p>低・中・高 2 / 1 / 0 dB<br><button data-song="9">このEQを試す →</button></article></div></div></div><div class="page" data-page="care" hidden><div class="bplus"><div class="eyebrow">Bass Dojo / Practice</div><h1>初めての弦交換</h1><div class="quick"><a href="#home">一覧</a><a href="#pedals">図鑑</a><a href="#compare">機種比較・配線</a><a href="#songs">曲別</a><a href="#care">弦交換</a><a href="#faq">100問</a><a href="#sound">耳トレ</a><a href="#tools">メトロノーム</a></div><p>一般的な割り溝付きペグの4弦ベースを想定。部の楽器は担当者と一緒に作業し、特殊なブリッジやロック式はメーカーの手順を優先する。</p><figure class="photo sm"><img loading="lazy" data-img="strwound" alt="弦の断面の図が上下に2つ。上は丸い線が巻かれて表面がでこぼこ、下は平たい線が巻かれて表面が平ら" width="640" height="420"><figcaption>弦の断面の図。上がラウンドワウンドで、表面がでこぼこしている。下がフラットワウンドで、表面が平ら。ふつうのベース弦は上。<small class="credit">図: GreyCat／CC BY-SA 3.0（2枚を上下に並べた。<a href="https://commons.wikimedia.org/wiki/File:Roundwound_strings.png" target="_blank" rel="noopener">上</a>・<a href="https://commons.wikimedia.org/wiki/File:Flatwound_strings.png" target="_blank" rel="noopener">下</a>、Wikimedia Commons）</small></figcaption></figure><h2>用意するもの</h2><p>対応する弦、ベース弦用のニッパー、クロス、チューナー、安定した作業台。交換前にヘッドとブリッジの写真を撮る。</p><article><b>01　外す前に確認</b><p>弦の太さ、スケール、裏通しの有無を照合。袋の番号を確認して一本ずつ交換する。</p></article><article><b>02　張力を抜く</b><p>アンプから外し、ペグで十分にゆるめて巻きをほどく。張ったまま切らない。古い弦をブリッジからゆっくり抜く。</p></article><article><b>03　拭いて通す</b><p>乾いた布で汚れを取り、元と同じ側から新しい弦を通す。ボールエンドが奥まで収まったか見る。</p></article><article><b>04　長さを決める</b><p>同じ構造の交換弦なら古い弦の巻き数と長さを参考にする。切断前の折り曲げが必要な製品もあるので、弦の説明書を先に確認。端は鋭いので顔から離す。</p></article><article><b>05　巻く</b><p>切った先端をポスト中央の穴に収め、溝に沿わせる。写真と同じ回転方向で、重ねず上から下へ。ナットとサドルの溝を確認する。</p></article><article><b>06　調弦して点検</b><p>太い順にE・A・D・Gへ少しずつ近づける。全弦を数回合わせ直し、開放と12フレットを確認。異常な抵抗があれば止める。</p></article><p>練習後は弦の裏とネックの汗も拭き取る。ビビりが続いたら、どの弦の何フレットかをメモして楽器店へ。</p><a href="https://www.studybass.com/gear/bass-strings/how-to-change-bass-guitar-strings/7">StudyBassの交換手順</a> ／ <a href="https://www.fender.com/articles/setup/how-to-tune-your-bass">Fenderの調弦ガイド</a></div></div><div class="page" data-page="sound" hidden><div class="bplus"><div class="eyebrow">Bass Dojo / Practice</div><h1>エフェクター試聴と耳トレ</h1><div class="quick"><a href="#home">一覧</a><a href="#pedals">図鑑</a><a href="#compare">機種比較・配線</a><a href="#songs">曲別</a><a href="#care">弦交換</a><a href="#faq">100問</a><a href="#sound">耳トレ</a><a href="#tools">メトロノーム</a></div><p>合成ベースの同じ4秒を比較する。実機の録音とは音が異なる。小音量から始める。</p>
+</style><div class="page" data-page="faq" hidden><div class="bplus"><div class="eyebrow">Bass Dojo / Practice</div><h1>ベース初心者の100問</h1><div class="quick"><a href="#home">一覧</a><a href="#pedals">図鑑</a><a href="#board-wire">つなぎ方</a><a href="#songs">曲別</a><a href="#care">弦交換</a><a href="#faq">100問</a><a href="#sound">耳トレ</a><a href="#tools">メトロノーム</a></div><input type="search" id="fqSearch" placeholder="例：半音下げ、返し、指弾き" aria-label="100問を検索"><select id="fqCat" aria-label="分野"><option value="all">全分野</option><option value="0">楽器選び</option><option value="1">チューニング</option><option value="2">構えと右手</option><option value="3">左手と練習</option><option value="4">アンプと部室</option><option value="5">エフェクターの操作</option><option value="6">マルチとボード</option><option value="7">自宅練習と録音</option><option value="8">合奏とライブ</option><option value="9">弦と日常の手入れ</option></select> <label class="fqtodo"><input type="checkbox" id="fqTodo">まだの問だけ</label> <span id="fqN" role="status"></span><div class="fqgroup"><h2>楽器選び</h2><details id="ask-1"><summary>4弦と5弦で迷う</summary><p>演奏する曲の最低音を確認。標準の4弦より低い音が頻繁に出るなら5弦を試し、太い弦を止めながら弾けるか確かめる。</p><a href="#bass">関連ガイド →</a></details><details id="ask-2"><summary>プレベとジャズベはどう選ぶ？</summary><p>プレベの太い一音と、ジャズベの前後ピックアップを混ぜた音を同じアンプで比較。ネックの握り心地も比べる。</p><a href="#bass">関連ガイド →</a></details><details id="ask-3"><summary>パッシブとアクティブの見分け方は？</summary><p>型番の仕様で内蔵プリアンプを確認。電池があっても切り替え式があるので、スイッチの役割も調べる。</p><a href="#bass">関連ガイド →</a></details><details id="ask-4"><summary>高いベースの方が弾きやすい？</summary><p>同じフレーズを低い位置と高い位置で弾き、押さえる力や音量差を比較。弦高の調整でも印象は変わる。</p><a href="#bass">関連ガイド →</a></details><details id="ask-5"><summary>ショートスケールは手が小さい人向け？</summary><p>フレット間隔が狭い。立って1フレットに届くか、弦の張りが好みかをレギュラーサイズと比べる。</p><a href="#bass">関連ガイド →</a></details><details id="ask-6"><summary>中古品はどこを見る？</summary><p>全フレットを一音ずつ鳴らし、ジャックやつまみのガリ、ペグの動き、修理歴と返品条件を確認。</p><a href="#bass">関連ガイド →</a></details><details id="ask-7"><summary>試奏で何を弾けばいい？</summary><p>開放弦、よく弾くリフ、12フレット付近のロングトーンの順。比較する間は同じアンプ設定を使う。</p><a href="#bass">関連ガイド →</a></details><details id="ask-8"><summary>重さは何kgまで？</summary><p>数字だけでは決めにくい。普段のストラップで立ち、左手でヘッドを支え続けずに弾けるかを見る。</p><a href="#bass">関連ガイド →</a></details><details id="ask-9"><summary>最初に付属品をそろえるなら？</summary><p>ケース、調弦手段、シールド、立奏用ストラップから。自宅の音出し方法と部室で借りられる物も確認。</p><a href="#bass">関連ガイド →</a></details><details id="ask-10"><summary>借り物のベースで触ってよい場所は？</summary><p>つまみの初期位置を撮り、持ち主と確認。ネジや弦、ストラップピンを変える前は必ず相談する。</p><a href="#bass">関連ガイド →</a></details></div><div class="fqgroup"><h2>チューニング</h2><details id="ask-11"><summary>開放弦の音名は？</summary><p>標準4弦は太い方からE・A・D・G。一般的な低音側5弦なら一番太い弦にBが加わる。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-12"><summary>何Hzに合わせる？</summary><p>基準音Aを440 Hzにするのがよくある出発点。鍵盤やバンドに指定があれば全員で合わせる。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-13"><summary>チューナーの針が左にあるときは？</summary><p>表示に♭やマイナスが出れば低い。目的の音名も確認し、ペグを少しずつ回す。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-14"><summary>針がふらつくのは？</summary><p>他の弦を止め、強く叩かず一音だけ鳴らす。弾いた瞬間から少し待って安定した表示を読む。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-15"><summary>低いEを拾わないときは？</summary><p>ベース対応モードと電池を確認。12フレットの真上で軽く触れてハーモニクスを鳴らし、同じ音名で確認。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-16"><summary>半音下げの音名は？</summary><p>太い方からE♭・A♭・D♭・G♭。クロマチック表示ではD♯・G♯・C♯・F♯と出ることもある。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-17"><summary>ドロップDと全音下げの違いは？</summary><p>ドロップDは4弦だけDにしてD・A・D・G。全音下げは全部を下げてD・G・C・F。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-18"><summary>曲間に無音で調弦するには？</summary><p>ミュート出力のチューナーを使い、リハで客席側も消えるか確認。DIが前にあると信号が残る場合がある。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-19"><summary>開放は合うのに高い位置でずれる</summary><p>12フレットの実音とハーモニクスを比較。押しすぎを直してもずれるならオクターブ調整を相談する。</p><a href="#board-tuner">関連ガイド →</a></details><details id="ask-20"><summary>新しい弦がすぐ狂うのは？</summary><p>巻きやブリッジの収まりを確認し、少し弾いて再調弦。繰り返し大幅にずれる弦は巻き方を見直す。</p><a href="#board-tuner">関連ガイド →</a></details></div><div class="fqgroup"><h2>構えと右手</h2><details id="ask-21"><summary>座るときはどこに載せる？</summary><p>右利きならまず右太ももに置く。左手を離してもネックが大きく落ちない位置を探す。</p><a href="#form">関連ガイド →</a></details><details id="ask-22"><summary>立つと急に弾きにくい</summary><p>座った姿勢でストラップのたるみを取る。立ち上がったときの手首と1フレットへの距離を比べる。</p><a href="#form">関連ガイド →</a></details><details id="ask-23"><summary>ネックが下がるのは？</summary><p>滑りにくい幅広のストラップを試す。肩で支えやすい位置にボディを少し移動する。</p><a href="#form">関連ガイド →</a></details><details id="ask-24"><summary>右手の親指はどこに置く？</summary><p>まずピックアップに置き、高い弦に移るときは弾き終えた太い弦に移して消音にも使う。</p><a href="#form">関連ガイド →</a></details><details id="ask-25"><summary>人差し指と中指で音が違う</summary><p>一本の弦で交互に弾き、触れる深さと抜ける方向を合わせる。録音して強い方だけ軽くする。</p><a href="#form">関連ガイド →</a></details><details id="ask-26"><summary>弦移動で余計な音がする</summary><p>低音側を右手、高音側を左手の余った指で止める。二弦だけを往復して鳴り残りを探す。</p><a href="#form">関連ガイド →</a></details><details id="ask-27"><summary>ピック弾きは初心者っぽい？</summary><p>奏法は曲で選ぶ。輪郭が必要な8分音符をピックと指で録り、ドラムに合う方を使う。</p><a href="#form">関連ガイド →</a></details><details id="ask-28"><summary>ピックが引っかかる</summary><p>先端を短く出し、弦の奥まで入れない。まず小さな振り幅で開放弦を往復する。</p><a href="#form">関連ガイド →</a></details><details id="ask-29"><summary>ブリッジ寄りで弾くとどうなる？</summary><p>弦が動きにくく輪郭が出やすい。ネック寄りと同じ音量になるよう力を調整して比較。</p><a href="#form">関連ガイド →</a></details><details id="ask-30"><summary>ゴーストノートはどう出す？</summary><p>左手の複数の指で軽く触れ、フレットまで押し込まず弾く。音程が残るなら触れる位置をずらす。</p><a href="#form">関連ガイド →</a></details></div><div class="fqgroup"><h2>左手と練習</h2><details id="ask-31"><summary>どこを押さえるとビビりにくい？</summary><p>鳴らすフレットの金属のすぐ手前に指を置く。音が濁らない最小限まで力を抜く。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-32"><summary>指が届かないときは？</summary><p>低い位置で無理に4フレットを覆わず、手ごと小さく移動する。3フレットを人差し指・中指・小指で試す。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-33"><summary>親指で握り込んでしまう</summary><p>一音伸ばしながら親指の力を少し抜き、音が保てる指の位置へ移動する。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-34"><summary>スライドのキュッという音を減らすには？</summary><p>音を切って移動するときだけ押弦をゆるめ、右手でも消音。音をつなぐスライドと区別する。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-35"><summary>ハンマリングが小さい</summary><p>次のフレットのすぐ手前に指先を落とす。まず隣のフレットで普通に弾いた音と比べる。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-36"><summary>プリングで隣の弦が鳴る</summary><p>先に低い方の指を押さえ、引く幅を小さくする。隣の弦をほかの指で止める。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-37"><summary>速い8分が走ってしまう</summary><p>メトロノームを遅くし、1拍の中の二音を均等に。録音でクリックより前に出る場所を見つける。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-38"><summary>一日10分なら何をする？</summary><p>調弦1分、消音2分、苦手な2小節5分、通して録音2分。翌日は録音の気になる場所から。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-39"><summary>TAB譜の0や数字は？</summary><p>0は開放、数字はフレット。一般的な4弦譜では下の線が太い4弦。リズムは原曲や音符でも確認。</p><a href="#roadmap">関連ガイド →</a></details><details id="ask-40"><summary>一曲を最後まで覚えられない</summary><p>イントロ、A、B、サビの順番と繰り返し回数を紙に書く。区切りの前後二小節をつなぐ練習をする。</p><a href="#roadmap">関連ガイド →</a></details></div><div class="fqgroup"><h2>アンプと部室</h2><details id="ask-41"><summary>GAINとMASTERの違いは？</summary><p>GAINは主に入力側、MASTERは全体の出力側。出力を絞った状態で入力を決め、最後に聞こえる大きさへ。</p><a href="#club">関連ガイド →</a></details><details id="ask-42"><summary>EQの真ん中は必ずフラット？</summary><p>機種による。説明書の基準位置と音色スイッチを確認し、そこから一つだけ動かす。</p><a href="#club">関連ガイド →</a></details><details id="ask-43"><summary>ACTIVEとPASSIVEのどちらに挿す？</summary><p>機種の表示と説明書に従う。入力が大きく割れるときは減衰付き入力やPADの有無を確認する。</p><a href="#club">関連ガイド →</a></details><details id="ask-44"><summary>PADを押すと小さくなるのは？</summary><p>強すぎる入力を弱める機能。オンとオフを試す前に出力を下げ、歪みが減るか確認する。</p><a href="#club">関連ガイド →</a></details><details id="ask-45"><summary>ヘッドとキャビの違いは？</summary><p>ヘッドが信号を増幅し、キャビのスピーカーが空気を振動させる。一体型はコンボ。</p><a href="#club">関連ガイド →</a></details><details id="ask-46"><summary>キャビに普通のシールドを使える？</summary><p>ヘッドのスピーカー出力には適合するスピーカーケーブルを使う。端子が同じでも楽器用は使わない。</p><a href="#club">関連ガイド →</a></details><details id="ask-47"><summary>アンプの前だけ低音が聞こえない</summary><p>近すぎる位置から数歩離れて比較。部屋の場所で変わるので、離れたメンバーにも確認する。</p><a href="#club">関連ガイド →</a></details><details id="ask-48"><summary>つまみが多すぎて戻せない</summary><p>許可を得て最初の設定を写真に残す。変更は一個ずつ。部室を出る前に決められた状態に戻す。</p><a href="#club">関連ガイド →</a></details><details id="ask-49"><summary>RH450で突然無音になった</summary><p>MUTE表示、ヘッドホンの挿し忘れ、入力までの経路を確認。音量を下げてから解除する。</p><a href="#club">関連ガイド →</a></details><details id="ask-50"><summary>SVT-3 PROのFREQUENCYは何を変える？</summary><p>MIDRANGEが効く周波数を選ぶ。中域を少し上げ、同じリフで位置を切り替える。</p><a href="#club">関連ガイド →</a></details></div><div class="fqgroup"><h2>エフェクターの操作</h2><details id="ask-51"><summary>バイパスって何？</summary><p>効果を外した状態。まずバイパスの音を覚え、オンにしたときの音量と音色を別々に比べる。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-52"><summary>LevelとDriveはどちらから？</summary><p>出力を控えめにしてDriveで歪みを決め、最後にLevelでバイパスと音量を合わせる。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-53"><summary>MixとBlendは同じ？</summary><p>原音と加工音の割合に使われる名前。機種により片側だけ増える場合もあるので説明書と両端の音で確認。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-54"><summary>ユニティゲインって何？</summary><p>入出力のレベルが同じ状態。練習では同じリフでオンとオフの音量差が目立たない位置を探す。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-55"><summary>コンプでノイズが増えた</summary><p>出力を上げすぎていないか確認。圧縮を弱め、前段の歪みを一度外して無音時の変化を比べる。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-56"><summary>コンプと歪みはどちらが先？</summary><p>歪みの量を安定させるならコンプを先に。弾き方で歪ませたいなら歪みを先にして比較する。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-57"><summary>オクターバーはどこにつなぐ？</summary><p>まず歪みや空間系の前で試す。単音のまま入力すると音程を拾いやすい。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-58"><summary>エフェクトを重ねたら音が遠い</summary><p>全て外し、リバーブとディレイを最後に少量ずつ戻す。音の出だしが聞こえるMixを探す。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-59"><summary>曲の途中で踏み間違える</summary><p>本番と同じ靴で、前の小節から踏む練習をする。よく使うスイッチを手前に置く。</p><a href="#pedals">関連ガイド →</a></details><details id="ask-60"><summary>ペダルのつまみが運搬中に動く</summary><p>曲ごとに真上から写真を残す。ケースのふたやケーブルが押していないか閉じる前に確認する。</p><a href="#pedals">関連ガイド →</a></details></div><div class="fqgroup"><h2>マルチとボード</h2><details id="ask-61"><summary>パッチとバンクって何？</summary><p>一つの音作りを保存したものがパッチ。複数のパッチをまとめて呼び出す単位がバンク。</p><a href="#board">関連ガイド →</a></details><details id="ask-62"><summary>プリセットを変えたら音量が跳ねた</summary><p>出力を下げ、実際に使う全パッチを同じリフで比較。パッチごとの最終音量を調整し保存する。</p><a href="#board">関連ガイド →</a></details><details id="ask-63"><summary>保存したはずの音が消える</summary><p>機種の保存方式を確認し、別のパッチへ移動して戻る。上書き前には元の音を別枠へ複製する。</p><a href="#board">関連ガイド →</a></details><details id="ask-64"><summary>キャビシミュは常にオン？</summary><p>ヘッドホンやPA直送ではオンから試し、実キャビ経由ではオフとも比較。出力先別に保存する。</p><a href="#board">関連ガイド →</a></details><details id="ask-65"><summary>マルチの後に単体ペダルを足せる？</summary><p>出力と入力のレベルが合うか確認。後から全体を調整したいならEQを最後に置いてみる。</p><a href="#board">関連ガイド →</a></details><details id="ask-66"><summary>ステレオ出力を一本だけ使うなら？</summary><p>L/MONOなどモノ接続用の端子を説明書で確認。左右に振る効果は実際の一本接続で聴き直す。</p><a href="#board">関連ガイド →</a></details><details id="ask-67"><summary>電池がすぐ減るのはなぜ？</summary><p>入力プラグで通電する機種がある。使い終わったら説明書に従って抜き、長期保管は電池を外す。</p><a href="#board">関連ガイド →</a></details><details id="ask-68"><summary>電源ケーブルと音声ケーブルはどう見分ける？</summary><p>DC INや電圧表示は電源側、INPUTとOUTPUTは音声側。端子名を見て両端に目印を付ける。</p><a href="#board">関連ガイド →</a></details><details id="ask-69"><summary>パッチケーブルはL字がいい？</summary><p>省スペースだが隣の端子をふさぐことがある。差し込み方向とプラグの幅を実測する。</p><a href="#board">関連ガイド →</a></details><details id="ask-70"><summary>ボードを固定する前にすることは？</summary><p>全ケーブルを挿し、踏み替えと収納を試す。電池交換口・通気口・型番表示をふさがないようにする。</p><a href="#board">関連ガイド →</a></details></div><div class="fqgroup"><h2>自宅練習と録音</h2><details id="ask-71"><summary>家でアンプなしで練習できる？</summary><p>ヘッドホン対応マルチやベース用ヘッドホンアンプを使う。生音だけでは消音ミスを見落としやすい。</p><a href="#video">関連ガイド →</a></details><details id="ask-72"><summary>ヘッドホンはどこに挿す？</summary><p>PHONESなど専用端子を使い音量は最小から。スピーカー出力には接続しない。</p><a href="#video">関連ガイド →</a></details><details id="ask-73"><summary>スマホの曲と一緒に弾くには？</summary><p>AUX IN付き機材なら対応ケーブルで伴奏を入力。まず伴奏を小さくし、自分の音が聞こえる位置まで上げる。</p><a href="#video">関連ガイド →</a></details><details id="ask-74"><summary>Bluetoothで弾くと遅れる</summary><p>演奏のモニターには有線を試す。映像や伴奏の遅れと、自分の音が返る遅れを分けて確認する。</p><a href="#video">関連ガイド →</a></details><details id="ask-75"><summary>PCにベースを録るには？</summary><p>楽器入力のあるオーディオインターフェースを使い、録音ソフトでその入力を選ぶ。強い音でも赤くならないよう調整。</p><a href="#video">関連ガイド →</a></details><details id="ask-76"><summary>録音だけ音が割れる</summary><p>一番強い部分を弾き、録音入力のピークを確認。再生側の音量を下げても直らなければ入力を下げて再録する。</p><a href="#video">関連ガイド →</a></details><details id="ask-77"><summary>録音で左右片方しか鳴らない</summary><p>一本の楽器入力ならモノラルトラックを選び、パンを中央に。ステレオ入力の片側だけを録っていないか確認。</p><a href="#video">関連ガイド →</a></details><details id="ask-78"><summary>モニター音が二重になる</summary><p>機器の直接モニターと録音ソフトのモニターが両方有効なら片方を切る。</p><a href="#video">関連ガイド →</a></details><details id="ask-79"><summary>動画と音を合わせるには？</summary><p>最初に手を叩き、映像の瞬間と録音波形の山を合わせる。最後のフレーズでもずれを確認。</p><a href="#video">関連ガイド →</a></details><details id="ask-80"><summary>録音して何を聴けばいい？</summary><p>一回目はタイミング、二回目は音の長さ、三回目は休符。次の練習で直す点を一つ選ぶ。</p><a href="#video">関連ガイド →</a></details></div><div class="fqgroup"><h2>合奏とライブ</h2><details id="ask-81"><summary>スタジオに何を持っていく？</summary><p>本体、ストラップ、シールドと予備、調弦手段、電源、譜面、曲順。アンプの有無は予約時に確認。</p><a href="#pa">関連ガイド →</a></details><details id="ask-82"><summary>サウンドチェックで何を弾く？</summary><p>普段の音と最も大きい音を短く弾く。低い音、よく使う高音、歪みの切り替えも伝える。</p><a href="#pa">関連ガイド →</a></details><details id="ask-83"><summary>返しとは何？</summary><p>演奏者がステージで聴くためのモニター。客席の音とは別なので、自分の位置と必要な楽器を伝える。</p><a href="#pa">関連ガイド →</a></details><details id="ask-84"><summary>返しをどう頼む？</summary><p>「下手のベースです。足元にキックを少しください」のように位置・楽器・量を一つずつ伝える。</p><a href="#pa">関連ガイド →</a></details><details id="ask-85"><summary>アンプを上げても客席が変わらない</summary><p>アンプより前のDIでPAへ送っていれば別経路。客席側はPA担当に確認する。</p><a href="#pa">関連ガイド →</a></details><details id="ask-86"><summary>キックとベースが重なる</summary><p>キックの直後に低音が残りすぎていないか録音。まず音の長さを変え、それでも濁るなら低域を少し引く。</p><a href="#pa">関連ガイド →</a></details><details id="ask-87"><summary>ギターが入ると音程が消える</summary><p>ギターと二人だけで弾き、中域を少し動かす。お互いの低音の量と音域の重なりも相談する。</p><a href="#pa">関連ガイド →</a></details><details id="ask-88"><summary>本番中に音が消えたら？</summary><p>PAへ合図し、ミュートと足元の電源を確認。配線変更前は消音し、事前に試した直結経路へ戻す。</p><a href="#pa">関連ガイド →</a></details><details id="ask-89"><summary>転換を早くするには？</summary><p>ボードを配線済みにして、入力と出力を色分け。前のバンドの撤収を待ち、スタッフの指示で設置する。</p><a href="#pa">関連ガイド →</a></details><details id="ask-90"><summary>終演後に何を確認する？</summary><p>PAと消音を確認してから自分のケーブルを回収。電源、変換アダプター、譜面、借り物の返却を確認。</p><a href="#pa">関連ガイド →</a></details></div><div class="fqgroup"><h2>弦と日常の手入れ</h2><details id="ask-91"><summary>弦のゲージはどこを見る？</summary><p>パッケージの数字は各弦の太さ。現在のセットを記録し、最初の交換は同じ太さから始める。</p><a href="#care">関連ガイド →</a></details><details id="ask-92"><summary>ロングスケールならどの弦でも合う？</summary><p>裏通しやペグ位置で必要な巻線長が変わる。ボールエンドからナットまでの長さとメーカーの対応表を照合。</p><a href="#care">関連ガイド →</a></details><details id="ask-93"><summary>ラウンドとフラットの違いは？</summary><p>ラウンドは表面の凹凸と明るい倍音、フラットは滑らかな手触りが特徴。同じリフで指の移動音も比べる。</p><a href="#care">関連ガイド →</a></details><details id="ask-94"><summary>弦は何カ月で替える？</summary><p>使用頻度と好みで変わる。さび、傷、調弦後の違和感、必要な明るさが戻らないことを目安にする。</p><a href="#care">関連ガイド →</a></details><details id="ask-95"><summary>弦を全部外していい？</summary><p>慣れないうちは一本ずつ。残った弦を巻き方向やブリッジの通し方の見本にできる。</p><a href="#care">関連ガイド →</a></details><details id="ask-96"><summary>弦高は何mmが正解？</summary><p>測るフレットと調弦をそろえ、メーカーの基準値から比較。弾く強さで必要な高さも変わる。</p><a href="#care">関連ガイド →</a></details><details id="ask-97"><summary>ネックの反りはどう見る？</summary><p>調弦後、同じ弦の最初と最終付近を押さえ、中間のフレットとの隙間を見る。調整値は機種別に確認する。</p><a href="#care">関連ガイド →</a></details><details id="ask-98"><summary>指板にオイルを塗っていい？</summary><p>塗装や材で手入れが異なる。材と仕上げを確認できるまでは柔らかい乾いた布で拭く。</p><a href="#care">関連ガイド →</a></details><details id="ask-99"><summary>ジャックが緩んだら？</summary><p>無理に回すと内部配線をねじることがある。使用を止めて、所有者か楽器店に相談する。</p><a href="#care">関連ガイド →</a></details><details id="ask-100"><summary>練習後はどう保管する？</summary><p>弦とボディの汗を拭き、シールドを外す。直射日光や車内の高温を避け、倒れないケースやスタンドへ。</p><a href="#care">関連ガイド →</a></details></div></div></div><div class="page" data-page="songs" hidden><div class="bplus"><div class="eyebrow">Bass Dojo / Practice</div><h1>10曲で試す音作り</h1><div class="quick"><a href="#home">一覧</a><a href="#pedals">図鑑</a><a href="#board-wire">つなぎ方</a><a href="#songs">曲別</a><a href="#care">弦交換</a><a href="#faq">100問</a><a href="#sound">耳トレ</a><a href="#tools">メトロノーム</a></div><p>コピー練習用の提案。本人の機材や設定は未確認。ボタンで共通の合成フレーズに3帯域のEQだけを適用する。原曲は流れない。</p><div class="bgrid"><article><small>King Gnu</small><h3>白日</h3><strong>余白と低音の両立</strong><p>指で短く切る音と伸ばす音を分ける。低音を足す前に休符を録音で確認。</p>低・中・高 0 / 2 / 0 dB<br><button data-song="0">このEQを試す →</button></article><article><small>ずっと真夜中でいいのに。</small><h3>秒針を噛む</h3><strong>細かい音の粒</strong><p>指を弦に浅く当て、コンプは強い音にだけ。速い部分で一音ずつ聞こえるか試す。</p>低・中・高 -1 / 3 / 2 dB<br><button data-song="1">このEQを試す →</button></article><article><small>東京事変</small><h3>群青日和</h3><strong>ギターに隠れない芯</strong><p>ブリッジ寄りで弾き、軽く歪ませる。荒れすぎたら原音を増やす。</p>低・中・高 0 / 4 / 1 dB<br><button data-song="2">このEQを試す →</button></article><article><small>ヨルシカ</small><h3>ただ君に晴れ</h3><strong>軽い立ち上がり</strong><p>クリーンで8分音符の終わりをそろえる。弦の擦れが気になれば高域を戻す。</p>低・中・高 -1 / 2 / 2 dB<br><button data-song="3">このEQを試す →</button></article><article><small>Mrs. GREEN APPLE</small><h3>青と夏</h3><strong>サビで音程を残す</strong><p>低い音を長くしすぎず、ドラムに合わせる。中域の有無を聴き比べる。</p>低・中・高 0 / 3 / 1 dB<br><button data-song="4">このEQを試す →</button></article><article><small>ONE OK ROCK</small><h3>完全感覚Dreamer</h3><strong>歪みの中の輪郭</strong><p>ピックで均等に刻む。歪みは原音半分から試し、キックの頭を残す。</p>低・中・高 1 / 3 / 2 dB<br><button data-song="5">このEQを試す →</button></article><article><small>マキシマム ザ ホルモン</small><h3>恋のメガラバ</h3><strong>打音と低音の対比</strong><p>強い打音で入力が割れないか確認。低音が薄ければ歪みを減らす。</p>低・中・高 3 / -2 / 3 dB<br><button data-song="6">このEQを試す →</button></article><article><small>結束バンド</small><h3>青春コンプレックス</h3><strong>リフの切れ</strong><p>休符で両手を使って消音。歪みを少し足し、低い弦の音程が残るか確認。</p>低・中・高 0 / 3 / 3 dB<br><button data-song="7">このEQを試す →</button></article><article><small>RADWIMPS</small><h3>前前前世</h3><strong>速いフレーズの明瞭さ</strong><p>クリーンから始め、伸ばしすぎた音を短く。中域を足して小さい音を聴く。</p>低・中・高 -1 / 3 / 1 dB<br><button data-song="8">このEQを試す →</button></article><article><small>BUMP OF CHICKEN</small><h3>天体観測</h3><strong>歌を支える太さ</strong><p>指弾きとピックを録り比べ、ギターとぶつからない長さを選ぶ。</p>低・中・高 2 / 1 / 0 dB<br><button data-song="9">このEQを試す →</button></article></div></div></div><div class="page" data-page="care" hidden><div class="bplus"><div class="eyebrow">Bass Dojo / Practice</div><h1>初めての弦交換</h1><div class="quick"><a href="#home">一覧</a><a href="#pedals">図鑑</a><a href="#board-wire">つなぎ方</a><a href="#songs">曲別</a><a href="#care">弦交換</a><a href="#faq">100問</a><a href="#sound">耳トレ</a><a href="#tools">メトロノーム</a></div><p>一般的な割り溝付きペグの4弦ベースを想定。部の楽器は担当者と一緒に作業し、特殊なブリッジやロック式はメーカーの手順を優先する。</p><figure class="photo sm"><img loading="lazy" data-img="strwound" alt="弦の断面の図が上下に2つ。上は丸い線が巻かれて表面がでこぼこ、下は平たい線が巻かれて表面が平ら" width="640" height="420"><figcaption>弦の断面の図。上がラウンドワウンドで、表面がでこぼこしている。下がフラットワウンドで、表面が平ら。ふつうのベース弦は上。<small class="credit">図: GreyCat／CC BY-SA 3.0（2枚を上下に並べた。<a href="https://commons.wikimedia.org/wiki/File:Roundwound_strings.png" target="_blank" rel="noopener">上</a>・<a href="https://commons.wikimedia.org/wiki/File:Flatwound_strings.png" target="_blank" rel="noopener">下</a>、Wikimedia Commons）</small></figcaption></figure><h2>用意するもの</h2><p>対応する弦、ベース弦用のニッパー、クロス、チューナー、安定した作業台。</p><h2>交換の6手順</h2><article class="cstep"><b>01　外す前に写真を撮る</b><p>ヘッドとブリッジを撮る。巻く向き、通し方、巻き数があとで分かる。弦の太さ、スケール、裏通しの有無を袋の表示と照らし合わせ、<b>1本ずつ</b>替える。</p></article><article class="cstep"><b>02　ゆるめて外す</b><p>アンプから外し、ペグで弦がだらんとするまでゆるめる。<b>張ったまま切らない。</b>巻きをほどき、古い弦をブリッジ側へゆっくり抜く。</p></article><article class="cstep"><b>03　拭いて、新しい弦を通す</b><p>乾いた布で汚れを取り、元と同じ道で新しい弦を通す。</p><div class="cfigs"><figure class="cfig"><svg viewBox="0 0 320 214" role="img" aria-label="弦の通し方。後ろのブリッジから通す型と、ボディの裏から通す型"><text x="4" y="16" text-anchor="start" class="b">ブリッジの後ろから通す型</text><rect x="10" y="72" width="300" height="22" class="wd"/><path d="M40 72h110v-8H52V34H40z" class="mt"/><path d="M104 64v-20h16v20z" class="mt"/><circle cx="33" cy="52" r="6" class="ba"/><path d="M38 52L108 43 H310" class="st"/><text x="112" y="34" text-anchor="middle" class="s">サドル</text><text x="230" y="34" text-anchor="middle" class="s">ネック側 →</text><text x="6" y="30" text-anchor="start" class="s">金具の玉</text><text x="4" y="122" text-anchor="start" class="b">ボディの裏から通す型</text><rect x="10" y="166" width="300" height="34" class="wd"/><path d="M40 166h110v-8H40z" class="mt"/><path d="M104 158v-20h16v20z" class="mt"/><path d="M58 158v42" class="hl"/><circle cx="58" cy="203" r="6" class="ba"/><path d="M58 197V156L108 137H310" class="st"/><text x="72" y="209" text-anchor="start" class="s">金具の玉</text></svg><figcaption>横から見た図。玉が奥で止まるまで引く。どちらの型かは、外す前に見ておく。</figcaption></figure></div></article><article class="cstep"><b>04　長さを決めて切る</b><p>同じ種類の弦なら、古い弦の長さに合わせるのが確実。<b>短く切ると使えない</b>ので、迷ったら長めに残す。切り方の指定がある弦は、袋の説明を先に読む。端は鋭いので顔から離す。</p><div class="cfigs"><figure class="cfig"><svg viewBox="0 0 320 190" role="img" aria-label="切る長さ。巻くペグの1.5個分先で折り、その1cm先で切る"><path d="M4 52H36V128H4z" class="wd"/><path d="M36 44H300Q314 90 300 136H36z" class="wd"/><rect x="34" y="44" width="7" height="92" class="nt"/><path d="M88 79V34" class="sh"/><rect x="76" y="18" width="24" height="18" rx="6" class="mt"/><circle cx="88" cy="92" r="13" class="pt"/><circle cx="88" cy="92" r="4" class="ho"/><path d="M158 79V34" class="sh"/><rect x="146" y="18" width="24" height="18" rx="6" class="mt"/><circle cx="158" cy="92" r="13" class="pt"/><circle cx="158" cy="92" r="4" class="ho"/><path d="M228 79V34" class="sh"/><rect x="216" y="18" width="24" height="18" rx="6" class="mt"/><circle cx="228" cy="92" r="13" class="pt"/><circle cx="228" cy="92" r="4" class="ho"/><path d="M288 79V34" class="sh"/><rect x="276" y="18" width="24" height="18" rx="6" class="mt"/><circle cx="288" cy="92" r="13" class="pt"/><circle cx="288" cy="92" r="4" class="ho"/><path d="M0 106H193" class="st"/><path d="M193 106v14" class="st"/><path d="M193 106v14" class="ac"/><path d="M88 146V152H193V146" class="dm"/><text x="140" y="170" text-anchor="middle" class="a">ペグ 約1.5個分</text><text x="88" y="186" text-anchor="middle" class="s">巻くペグ</text><text x="204" y="124" text-anchor="start" class="a">ここで折る</text><text x="20" y="40" text-anchor="middle" class="s">ナット</text></svg><figcaption>上から見た図（4弦）。ぴんと張って、巻くペグから約1.5個分先で直角に折る。折った所から約1cm残して切る。先に折ると、切ったあとに巻きがほどけにくい。</figcaption></figure></div></article><article class="cstep"><b>05　差して巻く</b><p>折った先をポストに差し、弦を指で軽く張りながら巻く。</p><div class="cfigs"><figure class="cfig"><svg viewBox="0 0 320 150" role="img" aria-label="折った先をポストの中央の穴に差し、溝から横に出す"><path d="M36 30h28v84H36zM76 30h28v84H76zM36 114h68v14H36z" class="mt"/><path d="M190 44H76Q70 44 70 50V96" class="st"/><text x="120" y="82" text-anchor="start" class="s">中央の穴に</text><text x="120" y="100" text-anchor="start" class="a">先を差し込む</text><text x="120" y="32" text-anchor="start" class="a">溝から横に出す</text><text x="70" y="146" text-anchor="middle" class="s">ポスト（断面）</text><circle cx="270" cy="78" r="28" class="mt"/><path d="M242 78h56" class="sl"/><circle cx="270" cy="78" r="6" class="ho"/><path d="M270 78H316" class="st"/><text x="270" y="124" text-anchor="middle" class="s">上から見た形</text></svg><figcaption>ポストの上に溝と穴がある型の場合。先は穴の底まで入れて、外に飛び出させない。</figcaption></figure><figure class="cfig"><svg viewBox="0 0 320 176" role="img" aria-label="弦はペグのつまみと反対の側を通す"><path d="M44 172V150L30 128V14Q75 -2 116 14V128L104 150V172z" class="wd"/><rect x="42" y="146" width="64" height="6" class="nt"/><path d="M48 100H12" class="sh"/><rect x="2" y="91" width="12" height="18" rx="4" class="mt"/><circle cx="48" cy="100" r="10" class="pt"/><circle cx="48" cy="100" r="4" class="ho"/><path d="M48 48H12" class="sh"/><rect x="2" y="39" width="12" height="18" rx="4" class="mt"/><circle cx="48" cy="48" r="10" class="pt"/><circle cx="48" cy="48" r="4" class="ho"/><path d="M98 48H134" class="sh"/><rect x="134" y="39" width="12" height="18" rx="4" class="mt"/><circle cx="98" cy="48" r="10" class="pt"/><circle cx="98" cy="48" r="4" class="ho"/><path d="M98 100H134" class="sh"/><rect x="134" y="91" width="12" height="18" rx="4" class="mt"/><circle cx="98" cy="100" r="10" class="pt"/><circle cx="98" cy="100" r="4" class="ho"/><path d="M54 172V146L58 100M64 172V146L58 48" class="st"/><path d="M94 172V146L88 100M84 172V146L88 48" class="st"/><text x="162" y="60" text-anchor="start" class="a">つまみと反対の側</text><text x="162" y="80" text-anchor="start" class="a">（内側）を通す</text><text x="162" y="112" text-anchor="start" class="s">ペグが片側に4つ並ぶ</text><text x="162" y="130" text-anchor="start" class="s">ベースも同じ</text></svg><figcaption>正面から見た図。ふつうのペグの場合。逆向きに巻く楽器もあるので、外す前の写真が優先。</figcaption></figure><figure class="cfig"><svg viewBox="0 0 320 172" role="img" aria-label="良い巻き方は上から下へ重ねない。悪い巻き方は弦が重なる"><path d="M40 24h44v14h-6q-8 34 0 70h14v12h-60v-12h14q8 -36 0 -70h-6z" class="mt"/><path d="M45 46q17 10 34 0" class="st"/><path d="M45 60q17 10 34 0" class="st"/><path d="M45 74q17 10 34 0" class="st"/><path d="M79 74L134 98" class="st"/><path d="M200 24h44v14h-6q-8 34 0 70h14v12h-60v-12h14q8 -36 0 -70h-6z" class="mt"/><path d="M204 50L240 72" class="st"/><path d="M204 72L240 50" class="st"/><path d="M204 58L240 64" class="st"/><path d="M240 50L294 60" class="st"/><text x="70" y="144" text-anchor="middle" class="ok">○ 上から下へ</text><text x="70" y="164" text-anchor="middle" class="s">重ねない</text><text x="230" y="144" text-anchor="middle" class="ng">× 重なる</text><text x="230" y="164" text-anchor="middle" class="s">音程が狂いやすい</text></svg><figcaption>横から見た図。下へ巻くほど、弦がナットにしっかり押しつけられる。</figcaption></figure></div></article><article class="cstep"><b>06　調弦して点検</b><p>太い順に E・A・D・G へ少しずつ近づける。新しい弦は伸びるので、4本を数回合わせ直す。開放と12フレットを鳴らし、異常な抵抗があれば止める。</p></article><p>練習後は弦の裏とネックの汗も拭き取る。ビビりが続いたら、どの弦の何フレットかをメモして楽器店へ。</p><a href="https://www.studybass.com/gear/bass-strings/how-to-change-bass-guitar-strings/7">StudyBassの交換手順</a> ／ <a href="https://www.soundhouse.co.jp/en/howto/bass/strings-maintenance">サウンドハウスの交換手順（英語）</a> ／ <a href="https://www.fender.com/articles/setup/how-to-tune-your-bass">Fenderの調弦ガイド</a></div></div><div class="page" data-page="sound" hidden><div class="bplus"><div class="eyebrow">Bass Dojo / Practice</div><h1>エフェクター試聴と耳トレ</h1><div class="quick"><a href="#home">一覧</a><a href="#pedals">図鑑</a><a href="#board-wire">つなぎ方</a><a href="#songs">曲別</a><a href="#care">弦交換</a><a href="#faq">100問</a><a href="#sound">耳トレ</a><a href="#tools">メトロノーム</a></div><p>合成ベースの同じ4秒を比較する。実機の録音とは音が異なる。小音量から始める。</p>
 <div class="bpbox"><h2>音を作る</h2><label>効果 <select id="effectX"></select></label>
 <div id="paramsX"></div><p id="descX"></p>
 <button id="cleanX">原音を聴く</button> <button class="bpgo" id="wetX">加工音を聴く</button> <button id="stopX">停止</button>
@@ -1744,48 +1779,48 @@ $('question').onclick=()=>{heard=true;listen(answer,'出題音')};$('next').oncl
 window.addEventListener('hashchange',halt);window.addEventListener('pagehide',halt);document.addEventListener('visibilitychange',()=>{if(document.hidden)halt()})
 })()
 </script><style>
-:root:root:root{color-scheme:dark;--bg:#101113;--panel:#1a1c1f;--ink:#f6f3e9;--line:#36373b;--mute:#b0b1b4;--accent:#ff833f;--accent-ink:#16120e;--ok:#76d8a4;--warn:#ff9387;--hartke:#ffc166;--tc:#83cefa;--knob:#0a0b0d;--knob-ink:#f3efdf}
+:root:root:root{color-scheme:dark;--bg:#101113;--panel:#1a1c1f;--ink:#f6f3e9;--line:#36373b;--mute:#c4c5c9;--accent:#ff833f;--accent-ink:#16120e;--ok:#76d8a4;--warn:#ff9387;--hartke:#ffc166;--tc:#83cefa;--knob:#0a0b0d;--knob-ink:#f3efdf}
 body{background:var(--bg);padding-inline:clamp(14px,4vw,48px)}
 .wrap{max-width:1090px}
 .page:not([data-page=home]),footer{max-width:860px;margin-inline:auto}
 .topnav{margin-inline:0;padding:15px 0;gap:12px;background:#101113f5;backdrop-filter:blur(15px)}
 .topnav .brand{display:flex;align-items:center;gap:9px;font:italic 1000 20px Arial,sans-serif;letter-spacing:-1px}
 .brand svg{width:34px;height:30px}
-.topnav .links{font:700 13px var(--body);gap:clamp(10px,2vw,26px)}
+.topnav .links{font:700 14px var(--body);gap:clamp(10px,2vw,26px)}
 .topnav .links a{color:#deddda}
 .page[data-page=home] .bdhero{isolation:isolate;position:relative;overflow:hidden;margin:22px 0 14px;border:1px solid #3b3b3b;border-radius:20px;background:linear-gradient(110deg,#1d1f22 45%,transparent 85%),linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px),radial-gradient(ellipse at 83% 60%,#543320,#191a1c 58%);background-size:auto,22px 22px,22px 22px,auto;padding:clamp(25px,4vw,48px)}
 .bdart{position:absolute;width:45%;height:100%;top:0;right:-1%;z-index:-1}
-.bdhero .eyebrow{font-size:11px;font-weight:bold;letter-spacing:.17em}
+.bdhero .eyebrow{font-size:13px;font-weight:bold;letter-spacing:.17em}
 .bdhero .eyebrow:before{content:'';display:inline-block;background:#ff8138;width:20px;height:3px;vertical-align:middle;margin-right:10px}
 .bdhero h1{margin:14px 0 10px;line-height:1.2;font:400 clamp(32px,5vw,60px)/1.25 var(--disp);letter-spacing:.005em}
 .bdhero h1 span{color:var(--accent)}
-.bdhero .lead{color:#d3d2cf;font-size:15px;line-height:1.8;margin:0 0 23px;max-width:55%}
+.bdhero .lead{color:#d3d2cf;font-size:16px;line-height:1.8;margin:0 0 23px;max-width:55%}
 .bdsearch{display:flex;align-items:center;border-radius:11px;border:1px solid #525356;background:#101113;max-width:54%;padding:0 14px;gap:11px;margin:0}
 .bdsearch:focus-within{border-color:var(--accent)}
 .bdsearch svg{width:21px;flex:none;color:var(--accent)}
-#sitesearch{width:100%;min-width:0;line-height:52px;font:inherit;background:none;border:none;outline:none;padding:13px 0;color:white;font-size:16px}
-#sitesearch::placeholder{color:#b4b5b7;font-size:14px}
+#sitesearch{width:100%;min-width:0;line-height:52px;font:inherit;background:none;border:none;outline:none;padding:13px 0;color:white;font-size:17px}
+#sitesearch::placeholder{color:#b4b5b7;font-size:15px}
 .bdjumps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.bdjumps a{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:14px;background:#222428;border:1px solid #3b3c40;text-decoration:none;color:var(--ink);font-weight:700;font-size:17px}
+.bdjumps a{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:14px;background:#222428;border:1px solid #3b3c40;text-decoration:none;color:var(--ink);font-weight:700;font-size:18px}
 .bdjumps a:first-child{background:#ff8038;color:#1b130d;border-color:#ff8038}
-.bdjumps small{display:block;font:700 10px var(--mono);letter-spacing:.12em;opacity:.78}
+.bdjumps small{display:block;font:700 12px var(--mono);letter-spacing:.12em;opacity:.78}
 .bdjumps svg{width:29px;height:29px;flex:none}
 .bdjumps a:after,.rows a:after{content:'↗';margin-left:auto;font:19px var(--mono);opacity:.68}
 .bdjumps a:hover{filter:brightness(1.18)}
 .quick a,.bplus button,.bplus select,.bplus input,#pedals details,.dojo .desk{border-radius:12px}
-.quick a{font-size:13px;border-radius:30px;padding:6px 13px}
+.quick a{font-size:14px;border-radius:30px;padding:6px 13px}
 .quick{margin-top:16px}
 .group-h{border-top:1px solid var(--line);padding-top:20px;gap:14px;margin-bottom:16px}
 .group-h h2{font-size:22px;letter-spacing:-.03em}
-.group-h b{font-size:11px}
+.group-h b{font-size:13px}
 .rows{gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
 .rows a{border-radius:13px;position:relative;padding:19px 32px 19px 19px;transition:background .16s,border-color .16s}
-.rows a:after{position:absolute;right:12px;top:14px;color:var(--mute);font-size:16px}
+.rows a:after{position:absolute;right:12px;top:14px;color:var(--mute);font-size:17px}
 .rows a:hover{background:#252322;border-color:var(--accent)}
 .rows a:hover:after{color:var(--accent)}
-.rows h3{font-family:var(--body);font-size:17px;font-weight:700;margin-bottom:4px}
-.rows p{font-size:14px}
-#levels .rows a:before{display:block;content:'01  /  START';color:var(--accent);font:600 11px var(--mono);letter-spacing:.09em;margin-bottom:8px}
+.rows h3{font-family:var(--body);font-size:18px;font-weight:700;margin-bottom:4px}
+.rows p{font-size:15px}
+#levels .rows a:before{display:block;content:'01  /  START';color:var(--accent);font:600 13px var(--mono);letter-spacing:.09em;margin-bottom:8px}
 #levels .rows a:nth-child(2):before{content:'02  /  BAND'}
 #levels .rows a:nth-child(3):before{content:'03  /  ADVANCED'}
 .bdresults .rows:not(:empty){margin-block:14px}
@@ -1795,45 +1830,45 @@ body{background:var(--bg);padding-inline:clamp(14px,4vw,48px)}
 .dojo input{accent-color:#ff883e}
 .bplus button.bpgo,#pedals button[aria-pressed=true],.bplus button[aria-pressed=true]{background:var(--accent);color:#151310}
 .bplus button:disabled{opacity:.68}
-@media(max-width:840px){.bdjumps a{padding:15px 12px;font-size:15px;gap:10px}.bdjumps svg{width:23px}.bdjumps a:after{display:none}.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.bdhero .lead{font-size:14px}}
+@media(max-width:840px){.bdjumps a{padding:15px 12px;font-size:16px;gap:10px}.bdjumps svg{width:23px}.bdjumps a:after{display:none}.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.bdhero .lead{font-size:15px}}
 @media(max-width:680px){
 .topnav{gap:5px;padding:9px 0}.topnav .links{width:100%;justify-content:space-between;gap:2px;font-size:clamp(10px,3.1vw,12px)}
 .page[data-page=home] .bdhero{padding:22px 16px 16px;margin:14px 0 10px;border-radius:15px}
 .bdhero h1{font-size:clamp(21px,6.7vw,37px);max-width:65%;margin:10px 0}.bdhero h1 span{display:block}
-.bdhero .eyebrow{font-size:9px;letter-spacing:.08em}.bdhero .eyebrow:before{width:12px;margin-right:5px}
+.bdhero .eyebrow{font-size:12px;letter-spacing:.08em}.bdhero .eyebrow:before{width:12px;margin-right:5px}
 .bdart{width:56%;right:-9%;height:75%;top:0}
-.bdhero .lead{font-size:12px;line-height:1.6;max-width:57%;margin-bottom:15px}
+.bdhero .lead{font-size:13px;line-height:1.6;max-width:57%;margin-bottom:15px}
 .bdsearch{max-width:none;padding-inline:11px}.bdsearch input{height:46px}
-#sitesearch::placeholder{font-size:12px}
+#sitesearch::placeholder{font-size:13px}
 .bdjumps{gap:6px}.bdjumps a{flex-direction:column;gap:4px;padding:12px 0 10px;font-size:clamp(10px,3.15vw,15px);text-align:center;border-radius:11px}.bdjumps small{display:none}.bdjumps svg{width:24px;height:24px}
-.quick{gap:6px}.quick a{font-size:12px;padding:6px 10px}.quick-h{width:100%;font-size:11px}
+.quick{gap:6px}.quick a{font-size:13px;padding:6px 10px}.quick-h{width:100%;font-size:13px}
 .group{padding-top:12px}.group-h{padding-top:14px;margin-bottom:10px}.group-h h2{font-size:19px}
-.rows{grid-template-columns:1fr;gap:8px}.rows a{padding:14px 32px 14px 15px}.rows h3{font-size:16px}.rows p{font-size:13px}
-#levels .rows a:before{margin-bottom:4px;font-size:10px}
+.rows{grid-template-columns:1fr;gap:8px}.rows a{padding:14px 32px 14px 15px}.rows h3{font-size:17px}.rows p{font-size:14px}
+#levels .rows a:before{margin-bottom:4px;font-size:12px}
 }
 .bdnews{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--panel);padding:12px 16px;margin:18px 0 6px}
-.bdnews b{font:700 12px var(--mono);color:var(--accent)}
-.bdnews ul{list-style:none;margin:4px 0 0;padding:0;font-size:14px;line-height:1.7}
+.bdnews b{font:700 13px var(--mono);color:var(--accent)}
+.bdnews ul{list-style:none;margin:4px 0 0;padding:0;font-size:15px;line-height:1.7}
 .bdnews li{display:flex;gap:12px}
 .bdnews time{font-family:var(--mono);color:var(--mute);flex:none}
 .searching .groups,.searching .bdjumps,.searching .bdnews,.searching .page[data-page=home]>.quick{display:none}
 .bdresults .hits{display:grid;gap:8px;margin:16px 0}
 .bdresults .hits a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;text-decoration:none}
 .bdresults .hits a:hover{border-color:var(--accent)}
-.bdresults .hits small{display:block;font-size:12px;color:var(--accent)}
-.bdresults .hits strong{display:block;font-size:16px;line-height:1.5}
-.bdresults .hits span{display:block;font-size:13px;line-height:1.6;color:var(--mute);overflow-wrap:anywhere}
+.bdresults .hits small{display:block;font-size:13px;color:var(--accent)}
+.bdresults .hits strong{display:block;font-size:17px;line-height:1.5}
+.bdresults .hits span{display:block;font-size:14px;line-height:1.6;color:var(--mute);overflow-wrap:anywhere}
 .bdresults mark{background:none;color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
-.bdresults p{color:var(--mute);font-size:14px;margin:12px 0}
+.bdresults p{color:var(--mute);font-size:15px;margin:12px 0}
 .toc{margin:0 0 20px}
 details[id],.pgroup,.pcard[id],article[id],h2[id],.bpbox[id]{scroll-margin-top:96px}
 .fqtodo{display:inline-flex;align-items:center;gap:8px;margin:0 10px;min-height:44px;cursor:pointer}
 .bplus .fqtodo input{min-height:0;width:20px;height:20px;margin:0;accent-color:var(--accent)}
-.bplus .fqknow{display:block;margin-top:10px;padding:8px 16px;font-size:14px}
+.bplus .fqknow{display:block;margin-top:10px;padding:8px 16px;font-size:15px}
 .known>summary{color:var(--mute)}
 .known>summary::after{content:'✓';color:var(--ok);margin-left:8px}
 .bigbpm{font:600 52px/1.1 var(--mono);text-align:center}
-.bigbpm small{font-size:15px;color:var(--mute);margin-left:6px}
+.bigbpm small{font-size:16px;color:var(--mute);margin-left:6px}
 .beats{display:flex;justify-content:center;gap:12px;margin:14px 0}
 .beats i{width:18px;height:18px;border-radius:50%;border:2px solid var(--mute)}
 .beats i.skip{border-style:dashed;opacity:.6}
@@ -1841,16 +1876,65 @@ details[id],.pgroup,.pcard[id],article[id],h2[id],.bpbox[id]{scroll-margin-top:9
 .btns{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
 .bplus .btns button{margin:0;min-width:48px}
 .fretwrap{overflow-x:auto;margin:12px 0;padding-bottom:6px}
-.fret{display:grid;grid-template-columns:20px repeat(var(--n),minmax(34px,1fr));min-width:calc(20px + var(--n)*34px);font:12px var(--mono);text-align:center;align-items:center}
+.fret{display:grid;grid-template-columns:20px repeat(var(--n),minmax(34px,1fr));min-width:calc(20px + var(--n)*34px);font:13px var(--mono);text-align:center;align-items:center}
 .fret>span{color:var(--mute)}
 .bplus .fret button{all:unset;box-sizing:border-box;height:44px;cursor:pointer;position:relative;border-right:2px solid #6d6f75;background:linear-gradient(var(--w),var(--w)) center/100% var(--t) no-repeat,#2a211c;--w:#c9c6bd}
 .bplus .fret button.open{border-right:5px solid #ece6d4;background-color:var(--panel)}
 .bplus .fret button:focus-visible{outline:3px solid var(--accent);z-index:1}
-.bplus .fret button b{position:absolute;inset:7px 0;margin:auto;width:30px;height:30px;line-height:30px;border-radius:50%;font-size:13px;background:var(--mute);color:#111}
+.bplus .fret button b{position:absolute;inset:7px 0;margin:auto;width:30px;height:30px;line-height:30px;border-radius:50%;font-size:14px;background:var(--mute);color:#111}
 .bplus .fret button b.ok{background:var(--ok)}.bplus .fret button b.ng{background:var(--warn)}.bplus .fret button b.ask{background:var(--accent)}
 #tl-metro h3,#tl-fret h3{margin-top:24px}
 .fretq{font-size:20px;font-weight:700;margin:10px 0 0}
 .fretans{min-height:5.4em;margin:6px 0}
+/* 読みやすさ */
+h1,h2,h3,.group-h h2,.brand-blk h3,.pgroup h3{font-family:var(--body);font-weight:700;letter-spacing:0}
+h1{font-size:clamp(27px,6.4vw,40px);line-height:1.35}
+h2{font-size:clamp(21px,4.8vw,27px);line-height:1.45}
+.pgroup h3,.brand-blk h3{font-size:21px;line-height:1.5}
+.bdhero h1{font-family:var(--disp);font-weight:400}
+.eyebrow{letter-spacing:.08em}
+.homelink{font-size:14px;color:#deddda;text-decoration:none;white-space:nowrap}
+.homelink:hover{color:var(--accent)}
+@media(max-width:680px){.topnav .links{font-size:14px;gap:4px}.homelink{font-size:13px}.bdjumps a{font-size:clamp(12px,3.5vw,15px)}}
+/* 信号の道順 */
+.route{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}
+.route b{border:1px solid var(--line);background:var(--panel);padding:6px 12px;border-radius:8px;font-size:15px}
+.route b.x{border-color:var(--accent)}
+/* エフェクターの読む順 */
+.fxguide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 24px;counter-reset:g}
+.fxguide a{display:block;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:12px 14px;text-decoration:none;font-weight:700;line-height:1.5}
+.fxguide a:not(:last-child)::before,.fxguide a:last-child::before{color:var(--accent);margin-right:8px}
+.fxguide a:nth-child(1)::before{content:'1'}.fxguide a:nth-child(2)::before{content:'2'}.fxguide a:nth-child(3)::before{content:'辞書'}
+.fxguide small{display:block;font-weight:400;font-size:14px;color:var(--mute)}
+.fxguide a[aria-current]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+#pedals .fxguide{margin-top:16px}
+@media(max-width:680px){.fxguide{grid-template-columns:1fr}}
+.knobs{display:flex;justify-content:space-around;background:#18241f;color:#fff;border-radius:12px;padding:14px 4px;text-align:center;font-size:15px}
+#pedals details figure.photo{margin:0 16px 12px}
+/* 診断 */
+.dojo .desk h2{font-size:21px;margin:4px 0 6px}
+.dojo .desk .go{min-width:110px;margin:6px 8px 6px 0}
+.ckstep{color:var(--accent);font-size:14px;font-weight:700}
+.ckhint{color:#c9cacd;margin:0 0 12px}
+.ckdo{margin:8px 0 12px;padding-left:1.5em}.ckdo li{padding:5px 0}
+.ckback{border-top:1px solid #4a4c50;margin-top:14px;padding-top:10px}
+.dojo .desk[id=answerB]{scroll-margin-top:96px}
+#issuesB button{scroll-margin-top:200px}
+#issuesB{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+#issuesB button{margin:0;padding:8px 6px;font-size:15px;line-height:1.4}
+.bdnews summary{cursor:pointer;font-size:14px;color:var(--mute);margin-top:6px}
+.homelink{margin-right:10px}
+@media(max-width:680px){.homelink{margin-right:0}.bdhero .eyebrow{font-size:11px;letter-spacing:0}}
+/* 弦交換の図 */
+.cfigs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:12px}
+.cfig{margin:0;max-width:440px}
+.cfig svg{display:block;width:100%;height:auto;background:#101113;border:1px solid var(--line);border-radius:10px;padding:8px}
+.cfig figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:6px}
+.cfig text{font:14px var(--body);fill:#f6f3e9}.cfig .s{fill:#c8c9cc;font-size:13px}.cfig .b,.cfig .a,.cfig .ok,.cfig .ng{font-weight:700}
+.cfig .a{fill:#ff9a60}.cfig .ok{fill:#76d8a4}.cfig .ng{fill:#ff9387}
+.cfig .wd{fill:#4a3527;stroke:#7a5a43}.cfig .mt{fill:#6d7078;stroke:#a4a7ae}.cfig .pt{fill:#8b8e96;stroke:#d0d2d6}.cfig .ho{fill:#141517}.cfig .nt{fill:#ece6d4}
+.cfig .st{fill:none;stroke:#ffd27a;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}.cfig .ba{fill:#ffd27a;stroke:#7a5c1c}
+.cfig .sh{stroke:#8b8e96;stroke-width:4}.cfig .sl{stroke:#141517;stroke-width:9}.cfig .hl{stroke:#141517;stroke-width:8}.cfig .dm{fill:none;stroke:#ff9a60;stroke-width:2}.cfig .ac{fill:none;stroke:#ff7a3a;stroke-width:4}
 </style><div class="page" data-page="tools" hidden><div class="bplus"><div class="eyebrow">Bass Dojo / Practice</div><h1>メトロノームと指板の練習</h1><div class="quick"><a href="#tl-metro">メトロノーム</a><a href="#tl-fret">指板クイズ</a><a href="#tl-tone">開放弦の音</a><a href="#roadmap">ロードマップ</a></div>
 <div class="bpbox" id="tl-metro"><h2>メトロノーム</h2>
 <div class="bigbpm"><span id="bpmT">60</span><small>BPM</small></div>
@@ -1892,8 +1976,8 @@ details[id],.pgroup,.pcard[id],article[id],h2[id],.bpbox[id]{scroll-margin-top:9
   var $=function(id){return document.getElementById(id)};
 
   // --- page router ---
-  var pages=['home','tools','compare','faq','songs','care','sound','pedals','lab','check','form','roadmap','video','slap','bass','amp','club','tone','digital','fx','board','gear','pa','players'];
-  var catOf={tools:'cat-play',songs:'cat-amp',compare:'cat-gear',sound:'cat-gear',care:'cat-gear',faq:'cat-first',pedals:'cat-gear',lab:'cat-amp',check:'cat-amp',form:'cat-play',roadmap:'cat-play',video:'cat-play',slap:'cat-play',club:'cat-amp',tone:'cat-amp',digital:'cat-amp',amp:'cat-amp',bass:'cat-gear',fx:'cat-gear',board:'cat-gear',gear:'cat-gear',pa:'cat-stage',players:'cat-stage'};
+  var pages=['home','tools','faq','songs','care','sound','pedals','lab','check','form','roadmap','video','slap','bass','amp','club','tone','digital','fx','board','gear','pa','players'];
+  var catOf={tools:'cat-play',songs:'cat-amp',sound:'cat-gear',care:'cat-gear',faq:'cat-first',pedals:'cat-gear',lab:'cat-amp',check:'cat-amp',form:'cat-play',roadmap:'cat-play',video:'cat-play',slap:'cat-play',club:'cat-amp',tone:'cat-amp',digital:'cat-amp',amp:'cat-amp',bass:'cat-gear',fx:'cat-gear',board:'cat-gear',gear:'cat-gear',pa:'cat-stage',players:'cat-stage'};
   var pageEls={};
   pages.forEach(function(p){pageEls[p]=document.querySelector('.page[data-page="'+p+'"]')});
   var navLinks=$('navlinks').querySelectorAll('a');
@@ -1927,12 +2011,14 @@ details[id],.pgroup,.pcard[id],article[id],h2[id],.bpbox[id]{scroll-margin-top:9
     var nav=document.createElement('nav'); nav.className='quick toc'; nav.setAttribute('aria-label','このページの内容');
     var l=document.createElement('span'); l.className='quick-h'; l.textContent='このページ'; nav.appendChild(l);
     items.forEach(function(it){var a=document.createElement('a'); a.href='#'+it[0]; a.textContent=it[1]; nav.appendChild(a)});
-    (pg.querySelector('.pagehead')||pg.querySelector('.quick')).after(nav);
+    (pg.querySelector('.fxguide')||pg.querySelector('.pagehead')||pg.querySelector('.quick')).after(nav);
   });
 
   // ページ名でも、ページ内の見出しのidでも開ける
   function syncFromHash(){
-    var id=(location.hash||'#home').slice(1), el=null, page=id;
+    var id=(location.hash||'#home').slice(1), el=null, page;
+    if(id==='compare') id='pedals'; // 前のページ名
+    page=id;
     if(pages.indexOf(id)===-1){
       el=document.getElementById(id);
       var pg=el&&el.closest('.page');
