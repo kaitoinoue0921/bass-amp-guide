@@ -166,7 +166,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
 <div class="wrap">
 
 <nav class="topnav" aria-label="サイト内移動">
-  <a class="brand" href="#home">ベースアンプ道場</a>
+  <a class="brand" href="#home" aria-label="ベースアンプ道場 ホーム"><svg viewBox="0 0 38 30" aria-hidden="true"><path fill="#ff8038" d="M1 23L9 7h6L7 23zm10 0L19 7h6l-8 16zm10 0L29 7h6l-8 16z"/></svg>BASS DOJO</a>
   <div class="links" id="navlinks">
     <a href="#cat-play">演奏する</a>
     <a href="#cat-amp">アンプと音作り</a>
@@ -177,24 +177,32 @@ code,.m{font-family:var(--mono);font-size:.92em}
 
 <!-- ============ HOME ============ -->
 <div class="page" data-page="home">
-<header class="pagehead">
-  <div class="eyebrow">Bass Dojo — for juniors</div>
-  <h1>ベースアンプ道場</h1>
-  <p class="lead">構え方と練習の進め方から、部室のアンプの触り方、機材選び、本番でのPAとのやり取りまで。スタジオやライブの前に読み返せる、後輩向けのページ集。</p>
-</header>
-
-<div class="quick" aria-label="いま困っていること">
-  <a href="#faq">初心者の100問</a><a href="#pedals">エフェクター図鑑</a><a href="#lab">▶ 音作りを試す</a><span class="quick-h">いま困っている</span>
-  <a href="#form-pain">指や手首が痛い</a>
-  <a href="#check">音のトラブル診断</a>
-  <a href="#digital">音が電子音っぽい</a>
-  <a href="#rm-stuck">伸びが止まった</a>
-  <a href="#fx-first">何を買えばいい</a>
-  <a href="#pa">返しが聞こえない</a>
-  <a href="#slap">スラップを始めたい</a>
-</div>
-
-<nav class="groups" aria-label="ページ一覧">
+<header class="bdhero"><svg class="bdart" viewBox="0 0 460 350" fill="none" aria-hidden="true">
+<defs>
+<linearGradient id="bdpaint" x2=".7" y2="1"><stop stop-color="#ffad5a"/><stop offset=".5" stop-color="#ff712d"/><stop offset="1" stop-color="#ee4a14"/></linearGradient>
+<linearGradient id="bdsteel"><stop stop-color="#555"/><stop offset=".18" stop-color="#eee"/><stop offset=".36" stop-color="#777"/><stop offset=".7" stop-color="#eee"/><stop offset="1" stop-color="#444"/></linearGradient>
+<radialGradient id="bdcap" cx=".38" cy=".25" r=".8"><stop stop-color="#555557"/><stop offset=".8" stop-color="#18181a"/><stop offset="1" stop-color="#080809"/></radialGradient>
+<filter id="bdshade" x="-60%" y="-50%" width="230%" height="230%"><feDropShadow dx="5" dy="12" stdDeviation="10" flood-opacity=".65"/></filter>
+<pattern id="bdrib" width="5" height="5" patternUnits="userSpaceOnUse"><path stroke="#ffffff" opacity=".23" d="M1 0V5"/></pattern>
+<g id="bdknob"><circle r="29" stroke="#30221d" stroke-width="3" stroke-dasharray="1 5"/><circle cy="4" r="24" fill="#151211"/><circle r="23" fill="url(#bdcap)" stroke="#080808" stroke-width="2"/><circle r="21" stroke="#666" stroke-dasharray="1 3" stroke-width="3"/><circle r="17" fill="url(#bdcap)" stroke="#626262"/><path d="M0 -6V-21" stroke="#fff3d6" stroke-width="3.5"/></g>
+</defs>
+<g transform="translate(234 176) rotate(12)" filter="url(#bdshade)">
+<path d="M-95 -26H-160Q-207 -26 -207 25T-280 120M95 -26H165Q206 -26 206 -85T275 -188" stroke="#070708" stroke-width="14"/>
+<path d="M-95 -29H-160Q-210 -29 -210 25T-280 117M95 -29H165Q203 -29 203 -85T275 -191" stroke="#414245" stroke-width="2"/>
+<g transform="scale(1 1)"><rect x="94" y="-39" width="53" height="26" rx="4" fill="url(#bdsteel)"/><rect x="115" y="-38" width="29" height="24" fill="#333"/><rect x="115" y="-38" width="29" height="24" fill="url(#bdrib)"/></g><g transform="scale(-1 1)"><rect x="94" y="-39" width="53" height="26" rx="4" fill="url(#bdsteel)"/><rect x="115" y="-38" width="29" height="24" fill="#333"/><rect x="115" y="-38" width="29" height="24" fill="url(#bdrib)"/></g>
+<rect x="-106" y="-138" width="212" height="297" rx="15" fill="#69240e"/><rect x="-106" y="-145" width="212" height="293" rx="14" fill="url(#bdpaint)" stroke="#ffa158" stroke-width="2"/>
+<path d="M-93 -132H93V135H-93Z" stroke="#1a1612" stroke-width="1.6"/>
+<g fill="#201a17" font-family="monospace" font-weight="bold" text-anchor="middle" font-size="10">
+<text x="-60" y="-111">DRIVE</text><use href="#bdknob" transform="translate(-60 -75) rotate(-54)"/><text x="0" y="-111">BLEND</text><use href="#bdknob" transform="translate(0 -75) rotate(28)"/><text x="60" y="-111">LEVEL</text><use href="#bdknob" transform="translate(60 -75) rotate(0)"/>
+<text x="-75" y="-22">OUT</text><text x="77" y="-22">IN</text>
+<path d="M-83 0H83V51H-83Z" fill="#191817"/><text y="35" fill="#ff8135" font-family="Arial,sans-serif" font-weight="1000" font-style="italic" font-size="31" letter-spacing="-1.5">BASS OD</text>
+<text y="68" letter-spacing="2">DOJO • BD–01</text>
+<circle cy="-26" r="8" fill="#333"/><circle cy="-26" r="5" fill="#fff4ab" stroke="#fc4136" stroke-width="3"/>
+<circle cy="101" r="23" fill="#1a1513"/><circle cy="100" r="20" fill="url(#bdsteel)"/><circle cy="100" r="15" fill="#333"/><circle cy="97" r="13" fill="url(#bdsteel)" stroke="#eee"/>
+<circle cx="-77" cy="117" r="5" fill="url(#bdsteel)"/><path stroke="#111" d="M-80 117h6"/><circle cx="77" cy="117" r="5" fill="url(#bdsteel)"/><path stroke="#111" d="M74 117h6"/></g></g></svg><div class="eyebrow">Bass Dojo / Field Guide</div><h1>ベースアンプ<span>道場</span></h1><p class="lead">初めての一音から、ライブ本番まで。<br>部室で使えるベースの実践ガイド。</p><label class="bdsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></svg><input id="sitesearch" type="search" placeholder="機材名や悩みを検索（例：サンズ）" aria-label="ページを探す"></label></header>
+<div class="bdresults"><span id="bdtarget"></span><p id="searchnone" hidden>見つかりませんでした。短い言葉で検索してみてください。</p></div>
+<div class="bdjumps"><a href="#pedals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18H5zM9 7h.1M15 7h.1M8 11h8v6H8z"/></svg><div><small>PEDALS</small>エフェクター図鑑</div></a><a href="#lab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10v4M6 6v12M10 2v20M14 8v8M18 4v16M22 10v4"/></svg><div><small>SOUND LAB</small>音作りを試す</div></a><a href="#check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 1 18 0 9 9 0 1 1-18 0M1 12h6l2-5 4 10 2-5h8"/></svg><div><small>SOUND CHECK</small>トラブル診断</div></a></div>
+<div class="quick" aria-label="いま困っていること"><span class="quick-h">すぐ調べる</span><a href="#faq">初心者の100問</a><a href="#sound">試聴・耳トレ</a><a href="#compare">機種比較・配線</a><a href="#songs">曲別EQ</a><a href="#club">部室のアンプ</a><a href="#trouble">音が出ない</a><a href="#pa">返しが聞こえない</a><a href="#form-pain">指や手首が痛い</a></div><nav class="groups" aria-label="ページ一覧">
 <section class="group" id="levels">
   <div class="group-h"><b>Level</b><h2>あなたのレベルは？</h2></div>
   <div class="rows">
@@ -202,8 +210,7 @@ code,.m{font-family:var(--mono);font-size:.92em}
     <a href="#tone"><h3>バンドで弾いている</h3><p>音作り、PAと返し、機材選びへ</p></a>
     <a href="#slap"><h3>上級者・次の奏法へ</h3><p>スラップ、上級編のロードマップへ</p></a>
   </div>
-  <p style="margin-top:12px"><input id="sitesearch" type="search" placeholder="ページを探す（例：返し、シールド、スラップ）" aria-label="ページを探す" style="width:100%;max-width:420px;font:inherit;padding:8px 10px;background:var(--bg);color:var(--ink);border:1px solid var(--line)"></p>
-  <p id="searchnone" hidden style="color:var(--mute);font-size:14px">見つかりませんでした。</p>
+  
 </section>
 
   <section class="group" id="cat-first">
@@ -1721,7 +1728,75 @@ $('choices').append(b)}}
 $('question').onclick=()=>{heard=true;listen(answer,'出題音')};$('next').onclick=()=>quiz(false);$('retry').onclick=()=>quiz(true);quiz(false)
 window.addEventListener('hashchange',halt);window.addEventListener('pagehide',halt);document.addEventListener('visibilitychange',()=>{if(document.hidden)halt()})
 })()
-</script><footer>
+</script><style>
+:root:root:root{color-scheme:dark;--bg:#101113;--panel:#1a1c1f;--ink:#f6f3e9;--line:#36373b;--mute:#b0b1b4;--accent:#ff833f;--accent-ink:#16120e;--ok:#76d8a4;--warn:#ff9387;--hartke:#ffc166;--tc:#83cefa;--knob:#0a0b0d;--knob-ink:#f3efdf}
+body{background:var(--bg);padding-inline:clamp(14px,4vw,48px)}
+.wrap{max-width:1090px}
+.page:not([data-page=home]),footer{max-width:860px;margin-inline:auto}
+.topnav{padding:15px 0;gap:12px;background:#101113f5;backdrop-filter:blur(15px)}
+.topnav .brand{display:flex;align-items:center;gap:9px;font:italic 1000 20px Arial,sans-serif;letter-spacing:-1px}
+.brand svg{width:34px;height:30px}
+.topnav .links{font:700 13px var(--body);gap:clamp(10px,2vw,26px)}
+.topnav .links a{color:#deddda}
+.page[data-page=home] .bdhero{isolation:isolate;position:relative;overflow:hidden;margin:22px 0 14px;border:1px solid #3b3b3b;border-radius:20px;background:linear-gradient(110deg,#1d1f22 45%,transparent 85%),linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px),radial-gradient(ellipse at 83% 60%,#543320,#191a1c 58%);background-size:auto,22px 22px,22px 22px,auto;padding:clamp(25px,4vw,48px)}
+.bdart{position:absolute;width:45%;height:100%;top:0;right:-1%;z-index:-1}
+.bdhero .eyebrow{font-size:11px;font-weight:bold;letter-spacing:.17em}
+.bdhero .eyebrow:before{content:'';display:inline-block;background:#ff8138;width:20px;height:3px;vertical-align:middle;margin-right:10px}
+.bdhero h1{margin:14px 0 10px;line-height:1.2;font:400 clamp(32px,5vw,60px)/1.25 var(--disp);letter-spacing:-.055em}
+.bdhero h1 span{color:var(--accent)}
+.bdhero .lead{color:#d3d2cf;font-size:15px;line-height:1.8;margin:0 0 23px;max-width:55%}
+.bdsearch{display:flex;align-items:center;border-radius:11px;border:1px solid #525356;background:#101113;max-width:54%;padding:0 14px;gap:11px;margin:0}
+.bdsearch:focus-within{border-color:var(--accent)}
+.bdsearch svg{width:21px;flex:none;color:var(--accent)}
+#sitesearch{width:100%;min-width:0;line-height:52px;font:inherit;background:none;border:none;outline:none;padding:13px 0;color:white;font-size:16px}
+#sitesearch::placeholder{color:#b4b5b7;font-size:14px}
+.bdjumps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.bdjumps a{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:14px;background:#222428;border:1px solid #3b3c40;text-decoration:none;color:var(--ink);font-weight:700;font-size:17px}
+.bdjumps a:first-child{background:#ff8038;color:#1b130d;border-color:#ff8038}
+.bdjumps small{display:block;font:700 10px var(--mono);letter-spacing:.12em;opacity:.78}
+.bdjumps svg{width:29px;height:29px;flex:none}
+.bdjumps a:after,.rows a:after{content:'↗';margin-left:auto;font:19px var(--mono);opacity:.68}
+.bdjumps a:hover{filter:brightness(1.18)}
+.quick a,.bplus button,.bplus select,.bplus input,#pedals details,.dojo .desk{border-radius:12px}
+.quick a{font-size:13px;border-radius:30px;padding:6px 13px}
+.quick{margin-top:16px}
+.group-h{border-top:1px solid var(--line);padding-top:20px;gap:14px;margin-bottom:16px}
+.group-h h2{font-size:22px;letter-spacing:-.03em}
+.group-h b{font-size:11px}
+.rows{gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.rows a{border-radius:13px;position:relative;padding:19px 32px 19px 19px;transition:background .16s,border-color .16s}
+.rows a:after{position:absolute;right:12px;top:14px;color:var(--mute);font-size:16px}
+.rows a:hover{background:#252322;border-color:var(--accent)}
+.rows a:hover:after{color:var(--accent)}
+.rows h3{font-family:var(--body);font-size:17px;font-weight:700;margin-bottom:4px}
+.rows p{font-size:14px}
+#levels .rows a:before{display:block;content:'01  /  START';color:var(--accent);font:600 11px var(--mono);letter-spacing:.09em;margin-bottom:8px}
+#levels .rows a:nth-child(2):before{content:'02  /  BAND'}
+#levels .rows a:nth-child(3):before{content:'03  /  ADVANCED'}
+.bdresults .rows:not(:empty){margin-block:14px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.dojo .desk{background:linear-gradient(135deg,#25272a,#141517);border:1px solid #444}
+.dojo button[aria-pressed=true],.dojo .go{background:#ff883e;border-color:#ff883e}
+.dojo input{accent-color:#ff883e}
+.bplus button.bpgo,#pedals button[aria-pressed=true],.bplus button[aria-pressed=true]{background:var(--accent);color:#151310}
+.bplus button:disabled{opacity:.68}
+@media(max-width:840px){.bdjumps a{padding:15px 12px;font-size:15px;gap:10px}.bdjumps svg{width:23px}.bdjumps a:after{display:none}.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.bdhero .lead{font-size:14px}}
+@media(max-width:680px){
+.topnav{gap:5px;padding:9px 0}.topnav .links{width:100%;justify-content:space-between;gap:2px;font-size:12px}
+.page[data-page=home] .bdhero{padding:22px 16px 16px;margin:14px 0 10px;border-radius:15px}
+.bdhero h1{font-size:clamp(26px,7vw,37px);max-width:61%;margin:10px 0}.bdhero h1 span{display:block}
+.bdhero .eyebrow{font-size:9px;letter-spacing:.08em}.bdhero .eyebrow:before{width:12px;margin-right:5px}
+.bdart{width:58%;right:-10%;height:72%;top:0}
+.bdhero .lead{font-size:12px;line-height:1.6;max-width:57%;margin-bottom:15px}
+.bdsearch{max-width:none;padding-inline:11px}.bdsearch input{height:46px}
+#sitesearch::placeholder{font-size:12px}
+.bdjumps{gap:6px}.bdjumps a{flex-direction:column;gap:4px;padding:12px 0 10px;font-size:clamp(11px,3.35vw,15px);text-align:center;border-radius:11px}.bdjumps small{display:none}.bdjumps svg{width:24px;height:24px}
+.quick{gap:6px}.quick a{font-size:12px;padding:6px 10px}.quick-h{width:100%;font-size:11px}
+.group{padding-top:12px}.group-h{padding-top:14px;margin-bottom:10px}.group-h h2{font-size:19px}
+.rows{grid-template-columns:1fr;gap:8px}.rows a{padding:14px 32px 14px 15px}.rows h3{font-size:16px}.rows p{font-size:13px}
+#levels .rows a:before{margin-bottom:4px;font-size:10px}
+}
+</style><footer>
 <p style="margin-bottom:8px">値段は2026年10月ごろの相場の目安。通販サイトでの確認はしていないので、買う前に最新の価格を見る。</p>
   <p id="backlink" hidden><a href="#home">← ページ一覧に戻る</a></p>
   <p>部室のアンプ以外の写真は Wikimedia Commons と Flickr で再利用が認められているものを縮小・トリミングして使い、それぞれに撮影者とライセンスを記している。再利用できる写真が見つからなかった人は写真なし。</p>
@@ -1939,7 +2014,7 @@ q.oninput=filter
 function link(){const el=document.getElementById(location.hash.slice(1));if(all.includes(el)){tab=0;q.value='';filter();el.open=true;requestAnimationFrame(()=>el.scrollIntoView())}}
 filter();window.addEventListener('hashchange',link);window.addEventListener('load',link)
 const home=document.getElementById('sitesearch'),out=document.createElement('div')
-out.className='rows';home.parentElement.after(out)
+out.className='rows';document.getElementById('bdtarget').after(out)
 home.addEventListener('input',()=>{
 out.replaceChildren()
 if(home.value.trim())find(home.value).forEach(el=>{const a=document.createElement('a'),h=document.createElement('h3');a.href='#'+el.id;h.textContent=el.querySelector('summary').firstChild.textContent;a.append(h);out.append(a)})
@@ -1956,7 +2031,7 @@ document.getElementById('fqN').textContent=n?n+' / 100 件':'該当なし。分�
 q.oninput=cat.onchange=filter;filter()
 function jump(){const d=document.getElementById(location.hash.slice(1));if(entries.includes(d)){q.value='';cat.value='all';filter();d.open=true;requestAnimationFrame(()=>d.scrollIntoView())}}
 addEventListener('hashchange',jump);jump()
-const out=document.createElement('div');out.className='rows';home.parentElement.after(out)
+const out=document.createElement('div');out.className='rows';document.getElementById('bdtarget').after(out)
 home.addEventListener('input',()=>{out.replaceChildren();if(!home.value.trim())return
 for(let d of [...entries,...document.querySelectorAll('[data-page="songs"] article')]){
 if(!match(d.textContent,home.value))continue
